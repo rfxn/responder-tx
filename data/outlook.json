@@ -1,10 +1,10 @@
 {
-  "generated": "2026-11-28T13:41:41Z",
-  "validUntil": "2026-11-28T17:41:41Z",
+  "generated": "2026-11-28T18:11:44Z",
+  "validUntil": "2026-11-28T22:11:44Z",
   "author": "steward",
   "headline": {
-    "en": "A quiet weekend for Texas with no severe storms forecast today, then a chance of strong storms in East Texas next Thursday and warm, wet odds into early December.",
-    "es": "Un fin de semana tranquilo en Texas, sin tormentas severas pronosticadas hoy, luego posibles tormentas fuertes en el este de Texas el jueves y probabilidades de clima cálido y húmedo a inicios de diciembre."
+    "en": "Warmer and wetter than normal odds for Texas into early December, with a chance of severe storms in East Texas next Thursday.",
+    "es": "Probabilidades de clima más cálido y lluvioso de lo normal en Texas hasta principios de diciembre, con posibles tormentas fuertes en el este de Texas el próximo jueves."
   },
   "items": [
     {
@@ -12,12 +12,12 @@
       "kind": "rain",
       "level": "low",
       "title": {
-        "en": "Odds favor a wetter than normal start to December",
-        "es": "Probabilidades favorecen un inicio de diciembre más húmedo de lo normal"
+        "en": "Odds favor a wetter than normal early December",
+        "es": "Probabilidades de un inicio de diciembre más lluvioso de lo normal"
       },
       "body": {
-        "en": "For about Dec 3 to Dec 11, odds favor above normal rainfall across North, South and West Texas. This is a tilt in the odds, not a forecast of heavy rain. The product has above average confidence in the pattern.",
-        "es": "Del 3 al 11 de diciembre aproximadamente, las probabilidades favorecen más lluvia de lo normal en el norte, sur y oeste de Texas. Es una inclinación en las probabilidades, no un pronóstico de lluvia fuerte. El producto tiene confianza arriba del promedio."
+        "en": "For December 3 to 11, odds favor above normal rain for North, South and West Texas. This is a tilt in the odds, not a forecast of heavy rain. Forecaster confidence is above average.",
+        "es": "Del 3 al 11 de diciembre, las probabilidades favorecen más lluvia de lo normal en el norte, el sur y el oeste de Texas. Es una inclinación de las probabilidades, no un pronóstico de lluvia fuerte. La confianza es superior al promedio."
       },
       "window": {
         "start": "2026-12-03T06:00:00Z",
@@ -35,11 +35,11 @@
       "level": "elevated",
       "title": {
         "en": "Severe storm chance in East Texas next Thursday",
-        "es": "Posibles tormentas severas en el este de Texas el próximo jueves"
+        "es": "Posibilidad de tormentas fuertes en el este de Texas el próximo jueves"
       },
       "body": {
-        "en": "A 15 percent severe storm area is outlined for Thursday, Dec 3, from East Texas into Louisiana and parts of Mississippi and Arkansas. Timing of the system is still uncertain this far out.",
-        "es": "Se marcó un área de 15 por ciento de tormentas severas para el jueves 3 de diciembre, del este de Texas a Luisiana y partes de Misisipi y Arkansas. El momento exacto del sistema aún es incierto."
+        "en": "A 15% severe storm area is outlined for Thursday, December 3, from East Texas into Louisiana and parts of Mississippi and Arkansas. Timing of the system is still uncertain.",
+        "es": "Se marca un área con 15% de probabilidad de tormentas fuertes para el jueves 3 de diciembre, desde el este de Texas hasta Luisiana y partes de Misisipi y Arkansas. El momento exacto del sistema aún es incierto."
       },
       "window": {
         "start": "2026-12-03T12:00:00Z",
@@ -52,29 +52,7 @@
       "issued": "2026-11-28T09:59:00Z"
     },
     {
-      "id": "spc-d1",
-      "kind": "severe",
-      "level": "none",
-      "title": {
-        "en": "No severe thunderstorms forecast today",
-        "es": "No se pronostican tormentas severas hoy"
-      },
-      "body": {
-        "en": "Severe thunderstorms are not forecast anywhere in the country today or tonight, including Texas.",
-        "es": "No se pronostican tormentas severas en ninguna parte del país hoy ni esta noche, incluido Texas."
-      },
-      "window": {
-        "start": "2026-11-28T13:00:00Z",
-        "end": "2026-11-29T12:00:00Z"
-      },
-      "source": {
-        "name": "NWS Storm Prediction Center",
-        "url": "https://www.spc.noaa.gov/products/outlook/day1otlk.html"
-      },
-      "issued": "2026-11-28T12:37:00Z"
-    },
-    {
-      "id": "nhc-atlantic",
+      "id": "nhc-atlantic-7d",
       "kind": "tropical",
       "level": "none",
       "title": {
@@ -82,30 +60,52 @@
         "es": "No se espera formación tropical en el Golfo"
       },
       "body": {
-        "en": "Tropical cyclone formation is not expected during the next 7 days in the Atlantic, Caribbean Sea and Gulf of America.",
-        "es": "No se espera la formación de ciclones tropicales en los próximos 7 días en el Atlántico, el Mar Caribe y el Golfo de América."
+        "en": "The Hurricane Center says tropical cyclone formation is not expected in the next 7 days across the Atlantic, Caribbean Sea and Gulf.",
+        "es": "El Centro Nacional de Huracanes indica que no se espera la formación de ciclones tropicales en los próximos 7 días en el Atlántico, el Caribe y el Golfo."
       },
       "window": {
-        "start": "2026-11-28T12:00:00Z",
-        "end": "2026-12-05T12:00:00Z"
+        "start": "2026-11-28T18:00:00Z",
+        "end": "2026-12-05T18:00:00Z"
       },
       "source": {
         "name": "NWS National Hurricane Center",
         "url": "https://www.nhc.noaa.gov/text/MIATWOAT.shtml"
       },
-      "issued": "2026-11-28T12:00:00Z"
+      "issued": "2026-11-28T18:00:00Z"
+    },
+    {
+      "id": "spc-fire-d1",
+      "kind": "fire",
+      "level": "low",
+      "title": {
+        "en": "Locally elevated fire weather in West Texas today",
+        "es": "Condiciones de incendio localmente elevadas hoy en el oeste de Texas"
+      },
+      "body": {
+        "en": "No critical fire areas are outlined. Ahead of a cold front, west winds of 20 to 30 mph and humidity near 20% may briefly raise fire danger in West Texas. After the front, north winds gust 40 to 60 mph.",
+        "es": "No se marcan áreas críticas de incendio. Antes de un frente frío, vientos del oeste de 20 a 30 mph y humedad cerca de 20% podrían elevar el peligro en el oeste de Texas. Tras el frente, rachas del norte de 40 a 60 mph."
+      },
+      "window": {
+        "start": "2026-11-28T17:00:00Z",
+        "end": "2026-11-29T12:00:00Z"
+      },
+      "source": {
+        "name": "NWS Storm Prediction Center",
+        "url": "https://www.spc.noaa.gov/products/fire_wx/fwdy1.html"
+      },
+      "issued": "2026-11-28T16:26:00Z"
     },
     {
       "id": "cpc-6-14-temp",
       "kind": "temperature",
       "level": "low",
       "title": {
-        "en": "Odds favor warmer than normal temperatures",
-        "es": "Probabilidades favorecen temperaturas más cálidas de lo normal"
+        "en": "Odds favor above normal temperatures",
+        "es": "Probabilidades de temperaturas por encima de lo normal"
       },
       "body": {
-        "en": "For about Dec 3 to Dec 11, odds favor above normal temperatures across North, South and West Texas. This is a tilt in the odds, not a forecast of heat.",
-        "es": "Del 3 al 11 de diciembre aproximadamente, las probabilidades favorecen temperaturas arriba de lo normal en el norte, sur y oeste de Texas. Es una inclinación en las probabilidades, no un pronóstico de calor."
+        "en": "For December 3 to 11, odds favor above normal temperatures across North, South and West Texas. This is a tilt in the odds, with above average forecaster confidence.",
+        "es": "Del 3 al 11 de diciembre, las probabilidades favorecen temperaturas por encima de lo normal en el norte, el sur y el oeste de Texas. Es una inclinación de las probabilidades, con confianza superior al promedio."
       },
       "window": {
         "start": "2026-12-03T06:00:00Z",
@@ -122,12 +122,12 @@
       "kind": "drought",
       "level": "low",
       "title": {
-        "en": "Drought still covers part of Texas",
-        "es": "La sequía aún cubre parte de Texas"
+        "en": "Drought covers about 37% of Texas, easing",
+        "es": "La sequía cubre cerca del 37% de Texas, y va mejorando"
       },
       "body": {
-        "en": "The Nov 24 map shows about 37 percent of Texas in drought, 13 percent in severe drought or worse, and 5 percent in extreme drought or worse. Coverage is down from a week earlier.",
-        "es": "El mapa del 24 de noviembre muestra cerca de 37 por ciento de Texas en sequía, 13 por ciento en sequía severa o peor y 5 por ciento en sequía extrema o peor. La cobertura bajó respecto a la semana anterior."
+        "en": "The Drought Monitor map of November 24 shows about 37% of Texas in drought, down from 43% a week earlier. Severe to exceptional drought covers about 13%, down from about 19%.",
+        "es": "El mapa del Monitor de Sequía del 24 de noviembre muestra cerca del 37% de Texas en sequía, menos que el 43% de la semana anterior. La sequía severa a excepcional cubre cerca del 13%, antes cerca del 19%."
       },
       "window": {
         "start": "2026-11-24T12:00:00Z",

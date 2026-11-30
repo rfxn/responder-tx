@@ -1,23 +1,23 @@
 {
-  "generated": "2026-11-28T22:41:46Z",
-  "validUntil": "2026-11-29T12:00:00Z",
+  "generated": "2026-11-30T15:11:54Z",
+  "validUntil": "2026-12-01T06:11:54Z",
   "author": "steward",
   "headline": {
-    "en": "Quiet for Texas this weekend, with a cold front and strong winds today, then a chance of severe storms in East Texas on Thursday.",
-    "es": "Fin de semana tranquilo en Texas, con un frente frío y vientos fuertes hoy, y posibles tormentas fuertes en el este de Texas el jueves."
+    "en": "Parts of Texas may see storms Wednesday night and Thursday, with some severe potential Thursday, and odds favor a warmer, wetter than normal pattern December 5 to 13.",
+    "es": "Partes de Texas podrían tener tormentas el miércoles por la noche y el jueves, con posible tiempo severo el jueves, y se favorece un patrón más cálido y lluvioso de lo normal del 5 al 13 de diciembre."
   },
   "items": [
     {
-      "id": "spc-d48-d6",
+      "id": "spc-d48-thu",
       "kind": "severe",
       "level": "elevated",
       "title": {
-        "en": "Severe storm chance in East Texas Thursday",
-        "es": "Posibles tormentas fuertes en el este de Texas el jueves"
+        "en": "Thursday: severe storms possible in the region",
+        "es": "Jueves: posibles tormentas severas en la región"
       },
       "body": {
-        "en": "A 15 percent severe storm area is drawn for Thursday from East Texas into Louisiana. Timing of the system is still uncertain, so confidence in the details is limited.",
-        "es": "Se marca un área de 15 por ciento de tormentas fuertes para el jueves, del este de Texas a Luisiana. El momento del sistema aún es incierto, así que hay poca confianza en los detalles."
+        "en": "Storms may be ongoing in parts of Texas Thursday morning and increase by evening. A 15% severe area is outlined for the system; tornado and damaging wind threats depend on uncertain conditions.",
+        "es": "Puede haber tormentas en partes de Texas el jueves por la mañana, en aumento hacia la noche. Hay un área severa de 15% para este sistema; la amenaza de tornados y vientos dañinos depende de condiciones inciertas."
       },
       "window": {
         "start": "2026-12-03T12:00:00Z",
@@ -27,107 +27,63 @@
         "name": "NWS Storm Prediction Center",
         "url": "https://www.spc.noaa.gov/products/exper/day4-8/"
       },
-      "issued": "2026-11-28T09:59:00Z"
+      "issued": "2026-11-30T09:59:00Z"
     },
     {
-      "id": "spc-d1",
-      "kind": "severe",
-      "level": "none",
-      "title": {
-        "en": "No severe storms forecast tonight",
-        "es": "No se pronostican tormentas fuertes esta noche"
-      },
-      "body": {
-        "en": "Severe thunderstorms are not forecast anywhere in the contiguous United States through tonight, including Texas.",
-        "es": "No se pronostican tormentas fuertes en ninguna parte de los Estados Unidos continentales hasta esta noche, incluido Texas."
-      },
-      "window": {
-        "start": "2026-11-28T20:00:00Z",
-        "end": "2026-11-29T12:00:00Z"
-      },
-      "source": {
-        "name": "NWS Storm Prediction Center",
-        "url": "https://www.spc.noaa.gov/products/outlook/day1otlk.html"
-      },
-      "issued": "2026-11-28T19:50:00Z"
-    },
-    {
-      "id": "nhc-atlantic",
-      "kind": "tropical",
-      "level": "none",
-      "title": {
-        "en": "No tropical storms expected in the Gulf",
-        "es": "No se esperan tormentas tropicales en el Golfo"
-      },
-      "body": {
-        "en": "Tropical cyclone formation is not expected in the Atlantic, Caribbean or Gulf during the next 7 days.",
-        "es": "No se espera la formación de ciclones tropicales en el Atlántico, el Caribe ni el Golfo durante los próximos 7 días."
-      },
-      "window": {
-        "start": "2026-11-28T18:00:00Z",
-        "end": "2026-12-05T18:00:00Z"
-      },
-      "source": {
-        "name": "NWS National Hurricane Center",
-        "url": "https://www.nhc.noaa.gov/text/MIATWOAT.shtml"
-      },
-      "issued": "2026-11-28T18:00:00Z"
-    },
-    {
-      "id": "spc-fire-d1",
-      "kind": "fire",
-      "level": "low",
-      "title": {
-        "en": "Windy and dry ahead of a cold front in West Texas",
-        "es": "Viento y aire seco antes de un frente frío en el oeste de Texas"
-      },
-      "body": {
-        "en": "West winds of 20 to 30 mph and humidity near 20 percent may bring locally elevated fire weather. Behind the front, north winds of 30 to 40 mph, gusts 40 to 60 mph, with higher humidity.",
-        "es": "Vientos del oeste de 20 a 30 mph y humedad cerca del 20 por ciento pueden causar riesgo de incendio localmente elevado. Tras el frente, vientos del norte de 30 a 40 mph, ráfagas de 40 a 60 mph, con más humedad."
-      },
-      "window": {
-        "start": "2026-11-28T17:00:00Z",
-        "end": "2026-11-29T12:00:00Z"
-      },
-      "source": {
-        "name": "NWS Storm Prediction Center",
-        "url": "https://www.spc.noaa.gov/products/fire_wx/fwdy1.html"
-      },
-      "issued": "2026-11-28T16:26:00Z"
-    },
-    {
-      "id": "cpc-6-14-texas",
+      "id": "cpc-6-14-rain",
       "kind": "rain",
       "level": "low",
       "title": {
-        "en": "Odds favor warmer and wetter than normal",
-        "es": "Las probabilidades favorecen más calor y más lluvia de lo normal"
+        "en": "Dec. 5 to 13: wetter and warmer odds",
+        "es": "5 al 13 de dic.: más lluvia y calor probables"
       },
       "body": {
-        "en": "For about Dec 4 to 12, odds favor above normal temperatures and above normal rain across North, South and West Texas. This is a tilt in the odds, not a forecast of heavy rain.",
-        "es": "Del 4 al 12 de diciembre aprox., las probabilidades favorecen temperaturas y lluvia por encima de lo normal en el norte, sur y oeste de Texas. Es una inclinación de las probabilidades, no un pronóstico de lluvia fuerte."
+        "en": "Odds favor above normal precipitation and above normal temperatures across North, South and West Texas from December 5 through 13. This is a tilt in the odds, not a forecast of specific storms or amounts.",
+        "es": "Se favorecen lluvias y temperaturas sobre lo normal en el norte, sur y oeste de Texas del 5 al 13 de diciembre. Es una inclinación en las probabilidades, no un pronóstico de tormentas o cantidades específicas."
       },
       "window": {
-        "start": "2026-12-04T06:00:00Z",
-        "end": "2026-12-13T06:00:00Z"
+        "start": "2026-12-05T06:00:00Z",
+        "end": "2026-12-14T06:00:00Z"
       },
       "source": {
         "name": "NWS Climate Prediction Center",
         "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
       },
-      "issued": "2026-11-28T20:00:00Z"
+      "issued": "2026-11-29T20:00:00Z"
     },
     {
-      "id": "usdm-tx",
-      "kind": "drought",
-      "level": "low",
+      "id": "spc-d3",
+      "kind": "severe",
+      "level": "none",
       "title": {
-        "en": "Drought covers about 4 in 10 Texas acres, easing",
-        "es": "La sequía cubre cerca de 4 de cada 10 acres de Texas, y va mejorando"
+        "en": "Wednesday night: storms, severe risk low",
+        "es": "Miércoles por la noche: tormentas, riesgo bajo"
       },
       "body": {
-        "en": "About 37 percent of Texas is in moderate drought or worse, down from 43 percent last week. About 13 percent is in severe drought or worse, and 5 percent in extreme drought or worse.",
-        "es": "Cerca del 37 por ciento de Texas está en sequía moderada o peor, abajo del 43 por ciento de la semana pasada. Cerca del 13 por ciento está en sequía severa o peor, y 5 por ciento en sequía extrema o peor."
+        "en": "Thunderstorms based above the surface are possible Wednesday night from parts of West Central into North Texas. No severe storm areas are forecast, and severe potential appears low.",
+        "es": "Son posibles tormentas elevadas, formadas sobre la superficie, el miércoles por la noche desde partes del centro-oeste hasta el norte de Texas. No se pronostican áreas severas y el potencial severo parece bajo."
+      },
+      "window": {
+        "start": "2026-12-02T12:00:00Z",
+        "end": "2026-12-03T12:00:00Z"
+      },
+      "source": {
+        "name": "NWS Storm Prediction Center",
+        "url": "https://www.spc.noaa.gov/products/outlook/day3otlk.html"
+      },
+      "issued": "2026-11-30T08:27:00Z"
+    },
+    {
+      "id": "usdm-tx-drought",
+      "kind": "drought",
+      "level": "elevated",
+      "title": {
+        "en": "Drought eases but persists",
+        "es": "La sequía disminuye pero persiste"
+      },
+      "body": {
+        "en": "About 37% of Texas is in drought, down from 43% a week earlier. About 13% is in severe drought or worse, including about 5% in extreme or exceptional drought.",
+        "es": "Cerca del 37% de Texas está en sequía, menos que el 43% de la semana anterior. Cerca del 13% está en sequía severa o peor, incluido cerca del 5% en sequía extrema o excepcional."
       },
       "window": {
         "start": "2026-11-24T12:00:00Z",
@@ -138,6 +94,50 @@
         "url": "https://droughtmonitor.unl.edu/CurrentMap/StateDroughtMonitor.aspx?TX"
       },
       "issued": "2026-11-24T12:00:00Z"
+    },
+    {
+      "id": "spc-fire-d1-d2",
+      "kind": "fire",
+      "level": "none",
+      "title": {
+        "en": "No critical fire areas Monday and Tuesday",
+        "es": "Sin áreas críticas de incendio lunes y martes"
+      },
+      "body": {
+        "en": "Dry, breezy conditions are possible in West Texas, with humidity down to 15 to 20% in Far West Texas near high terrain Tuesday. Above normal fuel moisture limits the concern, and no fire areas are outlined.",
+        "es": "Es posible tiempo seco y ventoso en el oeste de Texas, con humedad de 15 a 20% en el extremo oeste cerca de las montañas el martes. La humedad alta de la vegetación limita la preocupación y no se marcan áreas."
+      },
+      "window": {
+        "start": "2026-11-30T12:00:00Z",
+        "end": "2026-12-02T12:00:00Z"
+      },
+      "source": {
+        "name": "NWS Storm Prediction Center",
+        "url": "https://www.spc.noaa.gov/products/fire_wx/fwdy2.html"
+      },
+      "issued": "2026-11-30T07:51:00Z"
+    },
+    {
+      "id": "nhc-atlantic",
+      "kind": "tropical",
+      "level": "none",
+      "title": {
+        "en": "No tropical development expected",
+        "es": "No se espera desarrollo tropical"
+      },
+      "body": {
+        "en": "Tropical cyclone formation is not expected in the Atlantic, Caribbean or Gulf during the next 7 days.",
+        "es": "No se espera la formación de ciclones tropicales en el Atlántico, el Caribe ni el Golfo durante los próximos 7 días."
+      },
+      "window": {
+        "start": "2026-11-30T12:00:00Z",
+        "end": "2026-12-07T12:00:00Z"
+      },
+      "source": {
+        "name": "NWS National Hurricane Center",
+        "url": "https://www.nhc.noaa.gov/text/MIATWOAT.shtml"
+      },
+      "issued": "2026-11-30T12:00:00Z"
     }
   ]
 }

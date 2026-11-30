@@ -1,6 +1,6 @@
 {
- "generated": "2026-07-25T15:46:20Z",
- "captured": "2026-07-25T15:46:20Z",
+ "generated": "2026-11-30T10:37:03Z",
+ "captured": "2026-11-30T10:37:03Z",
  "source": {
   "name": "Public “River Sentry Towers” map (Google My Maps), author not identified",
   "url": "https://www.google.com/maps/d/viewer?mid=1Iiu6CdjrASAdCpdXBhgOS6-pNJeYzGw"
@@ -10,6 +10,10 @@
   {
    "site": "Bear Creek Scout Ranch",
    "towers": 9
+  },
+  {
+   "site": "Big Springs Youth Ranch",
+   "towers": 4
   },
   {
    "site": "Camp Chrysalis",
@@ -60,7 +64,7 @@
    "towers": 1
   },
   {
-   "site": "El Tambo Torre",
+   "site": "El Tambo",
    "towers": 1
   },
   {
@@ -74,10 +78,6 @@
   {
    "site": "Howdy's Bar and Chill",
    "towers": 4
-  },
-  {
-   "site": "Johnston Residence",
-   "towers": 1
   },
   {
    "site": "Mo Ranch",
@@ -94,6 +94,10 @@
   {
    "site": "River Run",
    "towers": 2
+  },
+  {
+   "site": "Sandy Creek",
+   "towers": 1
   },
   {
    "site": "Sherman Mills Neighborhood",
@@ -166,6 +170,30 @@
    "label": "Tower 9",
    "lat": 30.062195,
    "lon": -99.41791
+  },
+  {
+   "site": "Big Springs Youth Ranch",
+   "label": "Tower 1",
+   "lat": 29.842647,
+   "lon": -99.666595
+  },
+  {
+   "site": "Big Springs Youth Ranch",
+   "label": "Tower 2",
+   "lat": 29.842537,
+   "lon": -99.666182
+  },
+  {
+   "site": "Big Springs Youth Ranch",
+   "label": "Tower 3",
+   "lat": 29.835477,
+   "lon": -99.661248
+  },
+  {
+   "site": "Big Springs Youth Ranch",
+   "label": "Tower 4",
+   "lat": 29.833069,
+   "lon": -99.661248
   },
   {
    "site": "Camp Chrysalis",
@@ -534,7 +562,7 @@
    "lon": -99.319543
   },
   {
-   "site": "El Tambo Torre",
+   "site": "El Tambo",
    "label": "",
    "lat": 30.058006,
    "lon": -99.417199
@@ -580,12 +608,6 @@
    "label": "Tower 4",
    "lat": 30.068432,
    "lon": -99.223797
-  },
-  {
-   "site": "Johnston Residence",
-   "label": "Tower 1",
-   "lat": 30.065682,
-   "lon": -99.319543
   },
   {
    "site": "Mo Ranch",
@@ -656,14 +678,20 @@
   {
    "site": "River Run",
    "label": "Tower 1",
-   "lat": 30.067989,
-   "lon": -99.222893
+   "lat": 30.068001,
+   "lon": -99.222841
   },
   {
    "site": "River Run",
    "label": "Tower 2",
-   "lat": 30.06812,
-   "lon": -99.223159
+   "lat": 30.068128,
+   "lon": -99.223155
+  },
+  {
+   "site": "Sandy Creek",
+   "label": "Asher Acres",
+   "lat": 30.579681,
+   "lon": -97.965486
   },
   {
    "site": "Sherman Mills Neighborhood",

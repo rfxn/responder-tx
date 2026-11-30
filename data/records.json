@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-23T22:46:48Z",
+ "generated": "2026-11-30T10:29:00Z",
  "walked": 761,
  "failed": 0,
  "source": "NOAA NWPS flood.crests.historic (all-time crest of record at each gauge)",
@@ -1093,7 +1093,7 @@
   "GBCT2": {
    "name": "Guadalupe River below Comal",
    "record_ft": 39.5,
-   "record_date": "1869-08-08"
+   "record_date": "1913-12-13"
   },
   "GBHT2": {
    "name": "Greens Bayou at Houston",

@@ -1,9 +1,17 @@
 {
- "generated": "2026-12-03T12:11:11Z",
- "mode": "quiet",
- "intervalMin": 720,
- "since": "2026-11-28T20:23:05Z",
- "nextDueBy": "2026-12-04T00:08:00Z",
- "reasons": [],
- "reasonCodes": []
+ "generated": "2026-12-03T14:55:53Z",
+ "mode": "adverse",
+ "intervalMin": 60,
+ "since": "2026-12-03T14:53:08Z",
+ "nextDueBy": "2026-12-03T15:53:00Z",
+ "reasons": [
+  "Flash Flood Warning (1)"
+ ],
+ "reasonCodes": [
+  {
+   "code": "alert",
+   "event": "Flash Flood Warning",
+   "n": 1
+  }
+ ]
 }

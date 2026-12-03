@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-03T16:41:39Z",
-  "validUntil": "2026-12-03T20:41:39Z",
+  "generated": "2026-12-03T17:41:34Z",
+  "validUntil": "2026-12-03T21:41:34Z",
   "author": "steward",
   "headline": {
-    "en": "Stormy times for parts of Texas: severe storms and heavy rain possible in East Texas today, with another round Saturday in North and Northeast Texas.",
-    "es": "Tiempo tormentoso en partes de Texas: posibles tormentas severas y lluvia fuerte hoy en el este, y otra ronda el sábado en el norte y noreste del estado."
+    "en": "Severe storms and some heavy rain are possible in East Texas today and tonight, with another round of severe storms and heavy rain expected to threaten North and Northeast Texas on Saturday.",
+    "es": "Hoy y esta noche son posibles tormentas severas y algo de lluvia fuerte en el este de Texas, y el sábado se espera otra amenaza de tormentas severas y lluvia fuerte en el norte y noreste de Texas."
   },
   "items": [
     {
@@ -12,12 +12,12 @@
       "kind": "rain",
       "level": "elevated",
       "title": {
-        "en": "Heavy rain risk Saturday in Northeast Texas",
-        "es": "Riesgo de lluvia fuerte el sábado en el noreste de Texas"
+        "en": "Heavy rain Saturday in Northeast Texas",
+        "es": "Lluvia fuerte el sábado en el noreste de Texas"
       },
       "body": {
-        "en": "Slight risk of excessive rain from Saturday morning to Sunday morning in Northeast Texas, near the Oklahoma line and Arkansas. Guidance shows higher chances of more than 2 inches in this area.",
-        "es": "Riesgo leve de lluvia excesiva del sábado por la mañana al domingo por la mañana en el noreste de Texas, cerca de Oklahoma y Arkansas. Los modelos muestran más probabilidad de más de 2 pulgadas."
+        "en": "Slight risk of excessive rain Saturday into early Sunday in northeastern Texas, near the Oklahoma line and toward Arkansas, where guidance shows higher chances of more than 2 inches.",
+        "es": "Riesgo leve de lluvia excesiva del sábado a la madrugada del domingo en el noreste de Texas, cerca de Oklahoma y hacia Arkansas, donde los modelos muestran más probabilidad de más de 2 pulgadas."
       },
       "window": {
         "start": "2026-12-05T12:00:00Z",
@@ -34,12 +34,12 @@
       "kind": "rain",
       "level": "low",
       "title": {
-        "en": "Isolated flood risk in East Texas through early Friday",
-        "es": "Riesgo aislado de inundación en el este de Texas hasta el viernes temprano"
+        "en": "Isolated flood risk in eastern Texas today and tonight",
+        "es": "Riesgo aislado de inundación hoy y esta noche en el este de Texas"
       },
       "body": {
-        "en": "Marginal risk of excessive rain in parts of East Texas. Totals of 2 inches or more are possible, but very dry soils and moving storms are expected to limit much of the flash flood potential.",
-        "es": "Riesgo marginal de lluvia excesiva en partes del este de Texas. Son posibles 2 pulgadas o más, pero se espera que los suelos muy secos y las tormentas en movimiento limiten gran parte del riesgo de crecidas."
+        "en": "Marginal risk of excessive rain in parts of eastern Texas through early Friday. 2 inches or more is possible, but moving storms and very dry soils should limit widespread flash flooding.",
+        "es": "Riesgo marginal de lluvia excesiva en partes del este de Texas hasta temprano el viernes. Son posibles 2 pulgadas o más, pero el avance de las tormentas y el suelo muy seco deben limitar inundaciones repentinas extensas."
       },
       "window": {
         "start": "2026-12-03T16:00:00Z",
@@ -60,30 +60,30 @@
         "es": "Tormentas severas hoy en el este de Texas"
       },
       "body": {
-        "en": "Enhanced risk in East Texas. Several tornadoes are possible, including a strong one or two, plus damaging wind and large hail. The main threat is this afternoon into early evening.",
-        "es": "Riesgo aumentado en el este de Texas. Son posibles varios tornados, incluso uno o dos fuertes, además de vientos dañinos y granizo grande. La mayor amenaza es esta tarde y al comienzo de la noche."
+        "en": "Enhanced risk in parts of East Texas today into tonight. Several tornadoes are possible, perhaps a strong one or two, along with scattered damaging winds and isolated large hail.",
+        "es": "Riesgo aumentado en partes del este de Texas hoy y esta noche. Son posibles varios tornados, quizás uno o dos fuertes, además de vientos dañinos dispersos y granizo grande aislado."
       },
       "window": {
-        "start": "2026-12-03T13:00:00Z",
+        "start": "2026-12-03T16:30:00Z",
         "end": "2026-12-04T12:00:00Z"
       },
       "source": {
         "name": "NWS Storm Prediction Center",
         "url": "https://www.spc.noaa.gov/products/outlook/day1otlk.html"
       },
-      "issued": "2026-12-03T12:57:00Z"
+      "issued": "2026-12-03T16:12:00Z"
     },
     {
       "id": "spc-d3",
       "kind": "severe",
       "level": "elevated",
       "title": {
-        "en": "Severe storms likely Saturday into Saturday night",
-        "es": "Tormentas severas probables el sábado y la noche del sábado"
+        "en": "Severe storms Saturday in North Texas",
+        "es": "Tormentas severas el sábado en el norte de Texas"
       },
       "body": {
-        "en": "Slight risk from North Texas into the ArkLaTex. Strong to severe storms appear likely. Supercells could bring all severe hazards, with a conditional potential for a strong tornado.",
-        "es": "Riesgo leve desde el norte de Texas hasta la región ArkLaTex. Las tormentas fuertes a severas parecen probables. Las superceldas podrían traer todo tipo de peligros, con potencial condicional de un tornado fuerte."
+        "en": "Slight risk Saturday into Saturday night. Strong to severe storms appear likely. The greatest threat is from North Texas toward the ArkLaTex, where all severe hazards, possibly including a strong tornado, could occur.",
+        "es": "Riesgo leve del sábado a la noche del sábado. Parecen probables tormentas fuertes a severas. La mayor amenaza va del norte de Texas al ArkLaTex, con todo tipo de peligros severos, quizás incluso un tornado fuerte."
       },
       "window": {
         "start": "2026-12-05T12:00:00Z",
@@ -101,11 +101,11 @@
       "level": "low",
       "title": {
         "en": "Low fire potential in East Texas",
-        "es": "Potencial bajo de incendios en el este de Texas"
+        "es": "Bajo potencial de incendios en el este de Texas"
       },
       "body": {
-        "en": "Higher humidity and rain chances keep fire potential low in East Texas through Friday. It is limited across the rest of the state because vegetation holds above normal moisture.",
-        "es": "Más humedad y probabilidad de lluvia mantienen bajo el potencial de incendios en el este de Texas hasta el viernes. Es limitado en el resto del estado porque la vegetación tiene humedad superior a lo normal."
+        "en": "Through Friday, fire potential is low in East Texas as humidity rises and rain chances arrive. It is limited across the rest of the state.",
+        "es": "Hasta el viernes, el potencial de incendios es bajo en el este de Texas al subir la humedad y llegar posibles lluvias. En el resto del estado es limitado."
       },
       "window": {
         "start": "2026-12-03T06:00:00Z",
@@ -123,11 +123,11 @@
       "level": "elevated",
       "title": {
         "en": "Drought continues in parts of Texas",
-        "es": "La sequía continúa en partes de Texas"
+        "es": "Sigue la sequía en partes de Texas"
       },
       "body": {
-        "en": "As of December 1, 37.61% of Texas was in moderate drought or worse, including 13.69% in severe or worse and 5.36% in extreme or exceptional drought.",
-        "es": "Al 1 de diciembre, el 37.61% de Texas estaba en sequía moderada o peor, incluido un 13.69% en sequía severa o peor y un 5.36% en sequía extrema o excepcional."
+        "en": "As of December 1, about 38% of Texas was in drought, including about 14% in severe or worse drought and about 5% in extreme or exceptional drought.",
+        "es": "Al 1 de diciembre, cerca del 38% de Texas estaba en sequía, incluido cerca del 14% en sequía severa o peor y cerca del 5% en sequía extrema o excepcional."
       },
       "window": {
         "start": "2026-12-01T12:00:00Z",

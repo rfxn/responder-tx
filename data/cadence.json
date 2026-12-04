@@ -1,29 +1,17 @@
 {
- "generated": "2026-12-03T23:55:19Z",
+ "generated": "2026-12-04T00:55:21Z",
  "mode": "adverse",
  "intervalMin": 60,
  "since": "2026-12-03T14:53:08Z",
- "nextDueBy": "2026-12-04T00:53:00Z",
+ "nextDueBy": "2026-12-04T01:53:00Z",
  "reasons": [
-  "Flash Flood Warning (1)",
   "Flood Warning (1)",
-  "Tornado Warning (1)",
   "Gauges in flood (1)"
  ],
  "reasonCodes": [
   {
    "code": "alert",
-   "event": "Flash Flood Warning",
-   "n": 1
-  },
-  {
-   "code": "alert",
    "event": "Flood Warning",
-   "n": 1
-  },
-  {
-   "code": "alert",
-   "event": "Tornado Warning",
    "n": 1
   },
   {

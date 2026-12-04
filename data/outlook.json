@@ -1,45 +1,23 @@
 {
-  "generated": "2026-12-04T02:11:39Z",
-  "validUntil": "2026-12-04T06:11:39Z",
+  "generated": "2026-12-04T03:11:35Z",
+  "validUntil": "2026-12-04T07:11:35Z",
   "author": "steward",
   "headline": {
-    "en": "Storms and heavy rain remain possible in East Texas tonight, and Saturday into Saturday night brings a new threat of severe storms and heavy rain to northeastern Texas.",
-    "es": "Esta noche aún son posibles tormentas y lluvia fuerte en el este de Texas, y del sábado a la noche del sábado hay una nueva amenaza de tormentas severas y lluvia fuerte en el noreste de Texas."
+    "en": "Storms with heavy rain are possible in East Texas tonight, and another round with severe storms and heavy rain is forecast for parts of North and Northeast Texas on Saturday and Saturday night.",
+    "es": "Esta noche son posibles tormentas con lluvia fuerte en el Este de Texas, y se pronostica otra ronda de tormentas severas y lluvia fuerte en partes del Norte y Noreste de Texas el sábado y sábado por la noche."
   },
   "items": [
-    {
-      "id": "wpc-ero-d3",
-      "kind": "rain",
-      "level": "elevated",
-      "title": {
-        "en": "Heavy rain risk Saturday in northeastern Texas",
-        "es": "Riesgo de lluvia fuerte el sábado en el noreste de Texas"
-      },
-      "body": {
-        "en": "Slight risk (level 2 of 4) of excessive rain in parts of northeastern Texas from Saturday morning to Sunday morning. Repeated thunderstorms may bring heavy rain ahead of a cold front.",
-        "es": "Riesgo leve (nivel 2 de 4) de lluvia excesiva en partes del noreste de Texas desde el sábado por la mañana hasta el domingo por la mañana. Tormentas repetidas podrían dejar lluvia fuerte antes de un frente frío."
-      },
-      "window": {
-        "start": "2026-12-05T12:00:00Z",
-        "end": "2026-12-06T12:00:00Z"
-      },
-      "source": {
-        "name": "NWS Weather Prediction Center",
-        "url": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=qpferd"
-      },
-      "issued": "2026-12-04T00:20:00Z"
-    },
     {
       "id": "wpc-ero-d1",
       "kind": "rain",
       "level": "elevated",
       "title": {
-        "en": "Heavy rain risk tonight in East Texas",
-        "es": "Riesgo de lluvia fuerte esta noche en el este de Texas"
+        "en": "Heavy rain risk in East Texas tonight",
+        "es": "Riesgo de lluvia fuerte en el Este de Texas esta noche"
       },
       "body": {
-        "en": "Slight risk of excessive rain in East Texas through early Friday. Storms passing repeatedly over the same areas could drop up to 2.5 inches in an hour, with local additional totals to 4 inches in the broader risk area.",
-        "es": "Riesgo leve de lluvia excesiva en el este de Texas hasta temprano el viernes. Tormentas repetidas sobre las mismas zonas podrían dejar hasta 2.5 pulgadas por hora, con totales locales adicionales de hasta 4 pulgadas en el área de riesgo."
+        "en": "Slight risk of excessive rain through early Friday. Hourly amounts up to 2.5 inches and additional local totals up to 4 inches are possible in the risk area, which includes East Texas.",
+        "es": "Riesgo leve de lluvia excesiva hasta temprano el viernes. En el área de riesgo, que incluye el Este de Texas, son posibles hasta 2.5 pulgadas por hora y totales locales adicionales de hasta 4 pulgadas."
       },
       "window": {
         "start": "2026-12-04T01:00:00Z",
@@ -52,38 +30,38 @@
       "issued": "2026-12-04T00:20:00Z"
     },
     {
-      "id": "spc-d3",
-      "kind": "severe",
+      "id": "wpc-ero-d3",
+      "kind": "rain",
       "level": "elevated",
       "title": {
-        "en": "Severe storms likely to organize Saturday evening and night",
-        "es": "Probables tormentas severas organizadas el sábado por la tarde y noche"
+        "en": "Heavy rain risk Saturday in Northeast Texas",
+        "es": "Riesgo de lluvia fuerte el sábado en el Noreste de Texas"
       },
       "body": {
-        "en": "Enhanced risk (level 3 of 5) in parts of North Central and northeastern Texas. Organized severe storms appear probable by Saturday evening into the night, with tornadoes possible, a couple of them strong.",
-        "es": "Riesgo aumentado (nivel 3 de 5) en partes del centro norte y noreste de Texas. Son probables tormentas severas organizadas del sábado por la tarde a la noche, con posibles tornados, un par de ellos fuertes."
+        "en": "Slight risk of excessive rain from Saturday morning to Sunday morning. Heavy rain is expected to develop mostly ahead of a cold front, and repeated thunderstorms are possible.",
+        "es": "Riesgo leve de lluvia excesiva del sábado por la mañana al domingo por la mañana. Se espera lluvia fuerte sobre todo delante de un frente frío, y son posibles tormentas repetidas."
       },
       "window": {
         "start": "2026-12-05T12:00:00Z",
         "end": "2026-12-06T12:00:00Z"
       },
       "source": {
-        "name": "NWS Storm Prediction Center",
-        "url": "https://www.spc.noaa.gov/products/outlook/day3otlk.html"
+        "name": "NWS Weather Prediction Center",
+        "url": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=qpferd"
       },
-      "issued": "2026-12-03T19:30:00Z"
+      "issued": "2026-12-04T00:20:00Z"
     },
     {
       "id": "spc-d1",
       "kind": "severe",
       "level": "elevated",
       "title": {
-        "en": "Severe storms possible this evening in East Texas",
-        "es": "Posibles tormentas severas esta noche en el este de Texas"
+        "en": "Severe storms possible in East Texas tonight",
+        "es": "Posibles tormentas severas en el Este de Texas esta noche"
       },
       "body": {
-        "en": "Slight risk (level 2 of 5) from parts of East Texas eastward. Tornadoes, damaging wind gusts and hail are possible this evening, with the greatest tornado potential starting in far East Texas and extending northeast.",
-        "es": "Riesgo leve (nivel 2 de 5) desde partes del este de Texas hacia el este. Son posibles tornados, ráfagas dañinas y granizo esta noche, con mayor potencial de tornados desde el extremo este de Texas hacia el noreste."
+        "en": "Slight risk from parts of East Texas eastward. Tornadoes, damaging wind gusts and hail are possible this evening, with the greatest tornado potential starting in far East Texas and extending into other states.",
+        "es": "Riesgo leve desde partes del Este de Texas hacia el este. Son posibles tornados, ráfagas dañinas y granizo esta noche; el mayor potencial de tornados va desde el extremo este de Texas hacia otros estados."
       },
       "window": {
         "start": "2026-12-04T01:00:00Z",
@@ -96,19 +74,41 @@
       "issued": "2026-12-04T00:51:00Z"
     },
     {
+      "id": "spc-d3",
+      "kind": "severe",
+      "level": "elevated",
+      "title": {
+        "en": "Severe storms Saturday evening and night",
+        "es": "Tormentas severas el sábado en la tarde y noche"
+      },
+      "body": {
+        "en": "Enhanced risk in parts of North Central and Northeast Texas. Organized severe storms appear probable from Saturday evening into the night, including the potential for a couple of strong tornadoes.",
+        "es": "Riesgo aumentado en partes del centro norte y Noreste de Texas. Son probables tormentas severas organizadas del sábado en la tarde a la noche, con potencial de un par de tornados fuertes."
+      },
+      "window": {
+        "start": "2026-12-05T12:00:00Z",
+        "end": "2026-12-06T12:00:00Z"
+      },
+      "source": {
+        "name": "NWS Storm Prediction Center",
+        "url": "https://www.spc.noaa.gov/products/outlook/day3otlk.html"
+      },
+      "issued": "2026-12-03T19:30:00Z"
+    },
+    {
       "id": "tfs-fire",
       "kind": "fire",
       "level": "low",
       "title": {
-        "en": "Low fire potential in East Texas",
-        "es": "Bajo potencial de incendios en el este de Texas"
+        "en": "Low fire potential through Saturday",
+        "es": "Bajo potencial de incendios hasta el sábado"
       },
       "body": {
-        "en": "The Nov. 30 outlook expects low potential for new fires in East Texas through Saturday, helped by more moisture. The rest of the state is rated limited.",
-        "es": "El pronóstico del 30 de noviembre prevé bajo potencial de nuevos incendios en el este de Texas hasta el sábado, gracias a más humedad. El resto del estado tiene potencial limitado."
+        "en": "Potential for new fires needing initial attack is forecast to stay low in East Texas and limited across the rest of the state through Saturday.",
+        "es": "Se pronostica que el potencial de incendios que requieran ataque inicial siga bajo en el Este de Texas y limitado en el resto del estado hasta el sábado."
       },
       "window": {
-        "start": "2026-12-04T06:00:00Z",
+        "start": "2026-12-03T06:00:00Z",
         "end": "2026-12-06T06:00:00Z"
       },
       "source": {
@@ -126,8 +126,8 @@
         "es": "La sequía continúa en partes de Texas"
       },
       "body": {
-        "en": "As of Dec. 1, about 38% of Texas is in drought. About 14% is in severe drought or worse, including about 5% in extreme or exceptional drought.",
-        "es": "Al 1 de diciembre, cerca del 38% de Texas está en sequía. Cerca del 14% está en sequía severa o peor, incluido cerca del 5% en sequía extrema o excepcional."
+        "en": "As of December 1, 37.61% of Texas was in drought (D1 or worse), including 13.69% in severe or worse and 5.36% in extreme or exceptional drought.",
+        "es": "Al 1 de diciembre, 37.61% de Texas estaba en sequía (D1 o peor), incluido 13.69% en sequía severa o peor y 5.36% en sequía extrema o excepcional."
       },
       "window": {
         "start": "2026-12-01T12:00:00Z",

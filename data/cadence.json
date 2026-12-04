@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-04T01:55:24Z",
+ "generated": "2026-12-04T02:55:20Z",
  "mode": "adverse",
  "intervalMin": 60,
  "since": "2026-12-03T14:53:08Z",
- "nextDueBy": "2026-12-04T02:53:00Z",
+ "nextDueBy": "2026-12-04T03:53:00Z",
  "reasons": [
   "Flood Warning (1)",
   "Gauges in flood (1)"

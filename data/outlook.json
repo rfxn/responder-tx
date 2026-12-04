@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-04T14:41:35Z",
-  "validUntil": "2026-12-04T18:41:35Z",
+  "generated": "2026-12-04T19:11:35Z",
+  "validUntil": "2026-12-04T23:11:35Z",
   "author": "steward",
   "headline": {
-    "en": "Saturday into early Sunday is the main concern: severe storms are expected in parts of North and Northeast Texas, with some flash flooding possible in the ArkLaTex region.",
-    "es": "Del sábado a la madrugada del domingo es la principal preocupación: se esperan tormentas severas en partes del norte y noreste de Texas, con posibles inundaciones repentinas en la región ArkLaTex."
+    "en": "Saturday evening and night bring a risk of severe storms to North Central and Northeast Texas, with flash flooding possible Saturday in the ArkLaTex region.",
+    "es": "El sábado en la tarde y noche hay riesgo de tormentas severas en el centro norte y noreste de Texas, con posibles inundaciones repentinas el sábado en la región ArkLaTex."
   },
   "items": [
     {
-      "id": "wpc-short-rain-d2",
+      "id": "wpc-short-d2-rain",
       "kind": "rain",
       "level": "elevated",
       "title": {
-        "en": "Saturday: flash flood risk in the ArkLaTex",
-        "es": "Sábado: riesgo de inundaciones repentinas en ArkLaTex"
+        "en": "Heavy rain Saturday: ArkLaTex",
+        "es": "Lluvia fuerte el sábado: ArkLaTex"
       },
       "body": {
-        "en": "Heavy rain may bring scattered flash flooding Saturday in the ArkLaTex, where Texas meets Arkansas and Louisiana. The Weather Prediction Center cites a Slight Risk, level 2 of 4.",
-        "es": "La lluvia fuerte puede causar inundaciones repentinas dispersas el sábado en ArkLaTex, donde Texas colinda con Arkansas y Luisiana. El centro de pronóstico cita un riesgo leve, nivel 2 de 4."
+        "en": "Heavy rain may cause scattered flash flooding Saturday in the ArkLaTex region, which includes part of Northeast Texas. The broader Slight Risk for excessive rain also involves Oklahoma and Arkansas.",
+        "es": "La lluvia fuerte puede causar inundaciones repentinas dispersas el sábado en la región ArkLaTex, que incluye parte del noreste de Texas. El riesgo leve (Slight) de lluvia excesiva también abarca Oklahoma y Arkansas."
       },
       "window": {
         "start": "2026-12-05T12:00:00Z",
@@ -34,12 +34,12 @@
       "kind": "severe",
       "level": "elevated",
       "title": {
-        "en": "Saturday night: severe storms in North and Northeast Texas",
-        "es": "Sábado por la noche: tormentas severas en el norte y noreste de Texas"
+        "en": "Severe storms Saturday night: North and Northeast Texas",
+        "es": "Tormentas severas el sábado en la noche: norte y noreste de Texas"
       },
       "body": {
-        "en": "Severe storms are expected late Saturday afternoon into early Sunday. Enhanced risk includes parts of Northeast Texas. Damaging wind, large hail and a few tornadoes are possible in the region, a couple possibly strong.",
-        "es": "Se esperan tormentas severas desde el sábado por la tarde hasta la madrugada del domingo. El riesgo elevado incluye partes del noreste de Texas. Posibles vientos dañinos, granizo grande y algunos tornados, un par quizá fuertes."
+        "en": "Enhanced Risk from North Central to Northeast Texas Saturday evening into the night. Severe storms appear increasingly likely in the region, with damaging wind gusts and a couple of strong tornadoes possible.",
+        "es": "Riesgo aumentado (Enhanced) del centro norte al noreste de Texas el sábado en la tarde y noche. Las tormentas severas parecen cada vez más probables en la región, con ráfagas dañinas y posibles un par de tornados fuertes."
       },
       "window": {
         "start": "2026-12-05T12:00:00Z",
@@ -49,19 +49,19 @@
         "name": "NWS Storm Prediction Center",
         "url": "https://www.spc.noaa.gov/products/outlook/day2otlk.html"
       },
-      "issued": "2026-12-04T06:52:00Z"
+      "issued": "2026-12-04T17:30:00Z"
     },
     {
-      "id": "tfs-fire-sat",
+      "id": "tfs-fire",
       "kind": "fire",
       "level": "low",
       "title": {
-        "en": "Through Saturday: low fire potential in East Texas",
-        "es": "Hasta el sábado: bajo potencial de incendios en el este de Texas"
+        "en": "Fire potential: low in East Texas",
+        "es": "Potencial de incendios: bajo en el este de Texas"
       },
       "body": {
-        "en": "The Texas A&M Forest Service outlook from Monday expects low potential for new fires needing initial attack in East Texas through Saturday, and limited potential across the rest of the state.",
-        "es": "El pronóstico del lunes del Servicio Forestal de Texas A&M prevé bajo potencial de incendios nuevos que requieran ataque inicial en el este de Texas hasta el sábado, y potencial limitado en el resto del estado."
+        "en": "Through Saturday, the potential for new fires needing initial attack stays low in East Texas and limited across the rest of the state.",
+        "es": "Hasta el sábado, el potencial de incendios nuevos que requieran ataque inicial se mantiene bajo en el este de Texas y limitado en el resto del estado."
       },
       "window": {
         "start": "2026-12-04T06:00:00Z",
@@ -82,8 +82,8 @@
         "es": "La sequía continúa en partes de Texas"
       },
       "body": {
-        "en": "As of December 1, 37.61% of Texas was in drought (D1 to D4), including 13.69% in severe or worse and 5.36% in extreme or exceptional. Another 21.18% was abnormally dry.",
-        "es": "Al 1 de diciembre, el 37.61% de Texas estaba en sequía (D1 a D4), incluido un 13.69% en sequía severa o peor y un 5.36% en extrema o excepcional. Otro 21.18% estaba anormalmente seco."
+        "en": "As of December 1, 37.61% of Texas was in drought (D1 to D4), including 13.69% in severe or worse (D2 to D4) and 5.36% in extreme or exceptional (D3 to D4). Another 21.18% was abnormally dry.",
+        "es": "Al 1 de diciembre, el 37.61% de Texas estaba en sequía (D1 a D4), incluido 13.69% en nivel severo o peor (D2 a D4) y 5.36% en extremo o excepcional (D3 a D4). Otro 21.18% estaba anormalmente seco."
       },
       "window": {
         "start": "2026-12-01T12:00:00Z",

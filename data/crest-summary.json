@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-04T03:55:11Z",
+ "generated": "2026-12-04T04:55:16Z",
  "event": "July to December 2026",
  "window": {
   "first": "2026-07-05T00:00:00Z",
-  "last": "2026-12-04T03:53:00Z"
+  "last": "2026-12-04T04:53:00Z"
  },
  "source": "NOAA NWS/NWPS observed stages via committed gauges-snapshot.json archive; pre-archive window reconstructed from USGS/NWPS observed via the chunked playback archive under history/",
  "gauges": [
@@ -23,6 +23,25 @@
     "peak_pct": 99.1,
     "exceeded": false,
     "approached": true
+   },
+   "stale": false
+  },
+  {
+   "lid": "BWRT2",
+   "name": "Sabine River near Bon Wier",
+   "peak": 48.26,
+   "peak_time": "2026-12-04T04:53:00Z",
+   "peak_category": "major",
+   "unit": "ft",
+   "first_in_flood": "2026-12-04T04:53:00Z",
+   "last_in_flood": "ongoing",
+   "ongoing": true,
+   "record": {
+    "record_ft": 44.3,
+    "record_date": "2016-03-13",
+    "peak_pct": 108.9,
+    "exceeded": true,
+    "approached": false
    },
    "stale": false
   },
@@ -1714,7 +1733,7 @@
    "stale": false
   }
  ],
- "retained_gauges": 109,
+ "retained_gauges": 110,
  "skipped_commits": 0,
  "implausible_readings": 560,
  "backfill": {

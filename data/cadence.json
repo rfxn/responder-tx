@@ -1,17 +1,15 @@
 {
- "generated": "2026-12-05T03:25:37Z",
+ "generated": "2026-12-05T04:26:11Z",
  "mode": "adverse",
  "intervalMin": 60,
  "since": "2026-12-03T14:53:08Z",
- "nextDueBy": "2026-12-05T04:23:00Z",
+ "nextDueBy": "2026-12-05T05:23:00Z",
  "reasons": [
-  "Flood Warning (1)"
+  "Alerts active in the last 6 hours"
  ],
  "reasonCodes": [
   {
-   "code": "alert",
-   "event": "Flood Warning",
-   "n": 1
+   "code": "recent"
   }
  ]
 }

@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-05T15:40:14Z",
+ "generated": "2026-12-05T16:40:14Z",
  "event": "July to December 2026",
  "window": {
   "first": "2026-07-05T00:00:00Z",
-  "last": "2026-12-05T15:38:00Z"
+  "last": "2026-12-05T16:38:00Z"
  },
  "source": "NOAA NWS/NWPS observed stages via committed gauges-snapshot.json archive; pre-archive window reconstructed from USGS/NWPS observed via the chunked playback archive under history/",
  "gauges": [
@@ -316,25 +316,6 @@
    },
    "stale": false,
    "src": "usgs"
-  },
-  {
-   "lid": "JEFT2",
-   "name": "Black Cypress Bayou near Jefferson",
-   "peak": 23.61,
-   "peak_time": "2026-12-05T15:38:00Z",
-   "peak_category": "major",
-   "unit": "ft",
-   "first_in_flood": "2026-12-05T15:38:00Z",
-   "last_in_flood": "ongoing",
-   "ongoing": true,
-   "record": {
-    "record_ft": 22.42,
-    "record_date": "1958-04-29",
-    "peak_pct": 105.3,
-    "exceeded": true,
-    "approached": false
-   },
-   "stale": false
   },
   {
    "lid": "TILT2",
@@ -1733,9 +1714,9 @@
    "stale": false
   }
  ],
- "retained_gauges": 110,
+ "retained_gauges": 109,
  "skipped_commits": 0,
- "implausible_readings": 561,
+ "implausible_readings": 562,
  "backfill": {
   "from": "2026-07-05T00:00:00Z",
   "until": "2026-07-17T15:31:40Z",

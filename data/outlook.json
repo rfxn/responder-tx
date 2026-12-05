@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-05T15:11:38Z",
-  "validUntil": "2026-12-06T06:11:38Z",
+  "generated": "2026-12-05T15:41:33Z",
+  "validUntil": "2026-12-05T19:41:33Z",
   "author": "steward",
   "headline": {
-    "en": "Severe storms are likely late Saturday into Saturday night in parts of North and Northeast Texas, with a risk of flash flooding near the Red River and ArkLaTex.",
-    "es": "Es probable que haya tormentas severas desde la tarde hasta la noche del sábado en partes del norte y noreste de Texas, con riesgo de inundaciones repentinas cerca del río Rojo y ArkLaTex."
+    "en": "Severe storms are likely in parts of North and Northeast Texas late today into tonight, with a risk of flash flooding near the Red River and ArkLaTex.",
+    "es": "Es probable que haya tormentas severas en partes del norte y noreste de Texas desde esta tarde y noche, con riesgo de inundaciones repentinas cerca del río Rojo y ArkLaTex."
   },
   "items": [
     {
-      "id": "wpc-short-d1-rain",
+      "id": "wpc-short-rain-d1",
       "kind": "rain",
       "level": "elevated",
       "title": {
-        "en": "Flash flood risk Saturday: Red River Valley and ArkLaTex",
-        "es": "Riesgo de inundaciones repentinas el sábado: valle del río Rojo y ArkLaTex"
+        "en": "Flash flood risk today: Red River and ArkLaTex",
+        "es": "Riesgo de inundación repentina hoy: río Rojo y ArkLaTex"
       },
       "body": {
-        "en": "Slight risk (level 2 of 4): scattered flash flooding is possible. Rain may top 1 inch per hour, with a few inches in a short time where storms repeat over the same areas. Urban areas are susceptible to runoff.",
-        "es": "Riesgo leve (nivel 2 de 4): posibles inundaciones repentinas dispersas. La lluvia podría superar 1 pulgada por hora, con varias pulgadas en poco tiempo donde se repitan tormentas. Las zonas urbanas son susceptibles a escurrimientos."
+        "en": "Scattered flash flooding is possible today into tonight. Rain may top 1 inch per hour, with a few inches in a short time where storms repeat. Urban areas are susceptible. Slight risk, level 2 of 4.",
+        "es": "Posibles inundaciones repentinas aisladas hoy y esta noche. Puede llover más de 1 pulgada por hora y varias pulgadas en poco tiempo si las tormentas se repiten. Las zonas urbanas son susceptibles. Riesgo leve, nivel 2 de 4."
       },
       "window": {
         "start": "2026-12-05T12:00:00Z",
@@ -34,12 +34,12 @@
       "kind": "severe",
       "level": "elevated",
       "title": {
-        "en": "Severe storms Saturday and Saturday night: North and Northeast Texas",
-        "es": "Tormentas severas sábado y sábado en la noche: norte y noreste de Texas"
+        "en": "Severe storms late today and tonight",
+        "es": "Tormentas severas esta tarde y noche"
       },
       "body": {
-        "en": "Enhanced risk in North and Northeast Texas. Tornadoes, large hail and damaging wind are likely in parts of the region. Storms may start around 3 PM from Northwest Texas into the eastern Panhandle, mainly with hail or strong gusts.",
-        "es": "Riesgo aumentado en el norte y noreste de Texas. Es probable que haya tornados, granizo grande y vientos dañinos en partes de la región. Hacia las 3 PM podrían formarse tormentas del noroeste de Texas al este del Panhandle, con granizo o ráfagas."
+        "en": "Enhanced risk in North and Northeast Texas. Tornadoes, large hail and damaging wind are likely in the broader region. It is uncertain how well storms will organize from North Texas to the ArkLaTex.",
+        "es": "Riesgo elevado (Enhanced) en el norte y noreste de Texas. Es probable que haya tornados, granizo grande y vientos dañinos en la región. No es seguro cuánto se organizarán las tormentas del norte de Texas a ArkLaTex."
       },
       "window": {
         "start": "2026-12-05T13:00:00Z",
@@ -56,12 +56,12 @@
       "kind": "fire",
       "level": "none",
       "title": {
-        "en": "Sunday: no critical fire weather areas",
-        "es": "Domingo: sin zonas críticas de clima propicio para incendios"
+        "en": "Sunday: dry, breezy in South Texas, no critical fire areas",
+        "es": "Domingo: seco y ventoso en el sur de Texas, sin zonas críticas"
       },
       "body": {
-        "en": "Behind a cold front, parts of South Texas, especially along the Rio Grande Valley, will see 20 to 25 percent humidity and northwest winds of 15 to 20 mph. Marginal fuels should limit fire concerns.",
-        "es": "Tras un frente frío, partes del sur de Texas, sobre todo en el Valle del Río Grande, tendrán humedad de 20 a 25 por ciento y vientos del noroeste de 15 a 20 mph. El combustible vegetal marginal debería limitar el peligro de incendios."
+        "en": "Behind a cold front, humidity near 20 to 25 percent and northwest winds of 15 to 20 mph are expected in parts of South Texas, especially along the Rio Grande Valley. Marginal fuels should limit fire concerns.",
+        "es": "Tras un frente frío, se espera humedad de 20 a 25 por ciento y vientos del noroeste de 15 a 20 mph en partes del sur de Texas, sobre todo en el Valle del Río Grande. La vegetación marginal debe limitar el riesgo de incendios."
       },
       "window": {
         "start": "2026-12-06T12:00:00Z",
@@ -82,8 +82,8 @@
         "es": "La sequía continúa en partes de Texas"
       },
       "body": {
-        "en": "As of December 1, 37.61% of Texas was in drought (D1 to D4), including 13.69% in severe or worse (D2 to D4) and 5.36% in extreme or exceptional (D3 to D4). A week earlier, severe or worse covered 12.93%.",
-        "es": "Al 1 de diciembre, 37.61% de Texas estaba en sequía (D1 a D4), incluido 13.69% en sequía severa o peor (D2 a D4) y 5.36% en extrema o excepcional (D3 a D4). Una semana antes, la severa o peor cubría 12.93%."
+        "en": "As of December 1, 37.61% of Texas was in drought (D1 to D4), including 13.69% in severe or worse (D2 to D4) and 5.36% in extreme or exceptional (D3 to D4).",
+        "es": "Al 1 de diciembre, 37.61% de Texas estaba en sequía (D1 a D4), incluido 13.69% en sequía severa o peor (D2 a D4) y 5.36% en extrema o excepcional (D3 a D4)."
       },
       "window": {
         "start": "2026-12-01T12:00:00Z",

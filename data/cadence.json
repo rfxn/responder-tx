@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-05T22:41:09Z",
+ "generated": "2026-12-05T23:40:32Z",
  "mode": "adverse",
  "intervalMin": 60,
  "since": "2026-12-05T15:38:06Z",
- "nextDueBy": "2026-12-05T23:38:00Z",
+ "nextDueBy": "2026-12-06T00:38:00Z",
  "reasons": [
-  "Severe Thunderstorm Warning (9)",
+  "Severe Thunderstorm Warning (4)",
   "Tornado Warning (1)"
  ],
  "reasonCodes": [
   {
    "code": "alert",
    "event": "Severe Thunderstorm Warning",
-   "n": 9
+   "n": 4
   },
   {
    "code": "alert",

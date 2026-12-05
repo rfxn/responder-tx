@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-04T23:41:33Z",
-  "validUntil": "2026-12-05T03:41:33Z",
+  "generated": "2026-12-05T05:11:34Z",
+  "validUntil": "2026-12-05T09:11:34Z",
   "author": "steward",
   "headline": {
-    "en": "Strong storms are the main concern: severe storms are increasingly likely Saturday evening and night in parts of North Central and Northeast Texas, with damaging winds and a couple of strong tornadoes possible.",
-    "es": "Las tormentas fuertes son la principal preocupación: son cada vez más probables el sábado por la tarde y noche en partes del norte-centro y noreste de Texas, con vientos dañinos y posibles tornados fuertes."
+    "en": "Strong to severe storms are expected to threaten parts of North Central and Northeast Texas Saturday evening into Saturday night.",
+    "es": "Se espera que tormentas fuertes a severas amenacen partes del centro norte y noreste de Texas el sábado por la tarde y noche."
   },
   "items": [
     {
@@ -12,12 +12,12 @@
       "kind": "severe",
       "level": "elevated",
       "title": {
-        "en": "Severe storms Saturday evening and night",
-        "es": "Tormentas severas el sábado por la tarde y noche"
+        "en": "Severe storms Saturday night: North Central and Northeast Texas",
+        "es": "Tormentas severas el sábado por la noche: centro norte y noreste de Texas"
       },
       "body": {
-        "en": "Enhanced risk in parts of North Central and Northeast Texas. Severe storms are increasingly likely by Saturday evening, with damaging wind gusts and a couple of strong tornadoes possible.",
-        "es": "Riesgo aumentado (Enhanced) en partes del norte-centro y noreste de Texas. Cada vez es más probable que haya tormentas severas el sábado por la tarde, con ráfagas dañinas y posibles tornados fuertes."
+        "en": "Enhanced risk Saturday evening into the night. Severe storms appear increasingly likely in the region, with damaging wind gusts and a couple of strong tornadoes possible.",
+        "es": "Riesgo aumentado (Enhanced) el sábado por la tarde y noche. Las tormentas severas parecen cada vez más probables en la región, con posibles ráfagas dañinas y un par de tornados fuertes."
       },
       "window": {
         "start": "2026-12-05T12:00:00Z",
@@ -30,28 +30,6 @@
       "issued": "2026-12-04T17:30:00Z"
     },
     {
-      "id": "wpc-ero-d2",
-      "kind": "rain",
-      "level": "low",
-      "title": {
-        "en": "Heavy downpours possible in North Texas Saturday",
-        "es": "Posibles aguaceros fuertes en el norte de Texas el sábado"
-      },
-      "body": {
-        "en": "Storms are expected to develop by late Saturday afternoon in parts of North Texas and Oklahoma, with heavy rain rates likely by evening. The heaviest totals are forecast mainly outside Texas, though the exact location is uncertain.",
-        "es": "Se esperan tormentas hacia el final de la tarde del sábado en partes del norte de Texas y Oklahoma, con lluvia intensa probable al anochecer. Los mayores totales se prevén principalmente fuera de Texas, aunque el lugar exacto es incierto."
-      },
-      "window": {
-        "start": "2026-12-05T12:00:00Z",
-        "end": "2026-12-06T12:00:00Z"
-      },
-      "source": {
-        "name": "NWS Weather Prediction Center",
-        "url": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=qpferd"
-      },
-      "issued": "2026-12-04T20:18:00Z"
-    },
-    {
       "id": "spc-fire-d2",
       "kind": "fire",
       "level": "none",
@@ -60,8 +38,8 @@
         "es": "Sin áreas críticas de clima de incendios el sábado"
       },
       "body": {
-        "en": "The national fire weather outlook shows no critical areas. Expanding rainfall across the Southern Plains is expected to keep the fire weather threat low.",
-        "es": "El pronóstico nacional de clima de incendios no muestra áreas críticas. Se espera que la lluvia que se extiende por las Planicies del Sur mantenga baja la amenaza."
+        "en": "The outlook shows no critical fire weather areas. Expanding rain across the Southern Plains is expected to keep the fire weather threat low.",
+        "es": "El pronóstico no muestra áreas críticas de clima de incendios. Se espera que la lluvia en expansión en las Llanuras del Sur mantenga baja la amenaza."
       },
       "window": {
         "start": "2026-12-05T12:00:00Z",
@@ -76,14 +54,14 @@
     {
       "id": "usdm-tx",
       "kind": "drought",
-      "level": "low",
+      "level": "elevated",
       "title": {
-        "en": "Drought persists in parts of Texas",
-        "es": "La sequía persiste en partes de Texas"
+        "en": "Drought continues in parts of Texas",
+        "es": "La sequía continúa en partes de Texas"
       },
       "body": {
-        "en": "As of December 1, 37.61% of Texas was in drought (D1 to D4), including 13.69% in severe or worse (D2 to D4). Another 21.18% was abnormally dry.",
-        "es": "Al 1 de diciembre, el 37.61% de Texas estaba en sequía (D1 a D4), incluido un 13.69% en sequía severa o peor (D2 a D4). Otro 21.18% estaba anormalmente seco."
+        "en": "As of December 1, 37.61% of Texas was in drought (D1 to D4), including 13.69% in severe or worse and 5.36% in extreme or exceptional drought.",
+        "es": "Al 1 de diciembre, el 37.61% de Texas estaba en sequía (D1 a D4), incluido un 13.69% en sequía severa o peor y un 5.36% en sequía extrema o excepcional."
       },
       "window": {
         "start": "2026-12-01T12:00:00Z",

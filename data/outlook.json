@@ -1,23 +1,45 @@
 {
-  "generated": "2026-12-05T21:41:35Z",
-  "validUntil": "2026-12-06T01:41:35Z",
+  "generated": "2026-12-05T22:41:35Z",
+  "validUntil": "2026-12-06T02:41:35Z",
   "author": "steward",
   "headline": {
-    "en": "Severe storms with tornadoes are likely in parts of North Texas into tonight, followed by dry, breezy weather across much of South Texas on Sunday.",
-    "es": "Es probable que haya tormentas severas con tornados en partes del norte de Texas hasta esta noche, seguidas el domingo de tiempo seco y ventoso en gran parte del sur de Texas."
+    "en": "Tonight brings an enhanced severe storm risk to North Texas and a lower flooding rain risk near the Red River, followed by dry, breezy weather in South Texas on Sunday.",
+    "es": "Esta noche hay un riesgo aumentado de tormentas severas en el norte de Texas y un riesgo menor de lluvias con inundación cerca del Red River; el domingo, tiempo seco y ventoso en el sur de Texas."
   },
   "items": [
+    {
+      "id": "wpc-ero-d1",
+      "kind": "rain",
+      "level": "low",
+      "title": {
+        "en": "Marginal flooding rain risk: Red River Valley tonight",
+        "es": "Riesgo marginal de lluvias con inundación: valle del Red River esta noche"
+      },
+      "body": {
+        "en": "Through early Sunday, a marginal risk of excessive rain was extended farther west through more of the Red River Valley and into the Rolling Plains of northwest Texas.",
+        "es": "Hasta temprano el domingo, el riesgo marginal de lluvia excesiva se extendió más al oeste por el valle del Red River y hasta las Rolling Plains del noroeste de Texas."
+      },
+      "window": {
+        "start": "2026-12-05T21:38:00Z",
+        "end": "2026-12-06T12:00:00Z"
+      },
+      "source": {
+        "name": "NWS Weather Prediction Center",
+        "url": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=qpferd"
+      },
+      "issued": "2026-12-05T21:46:00Z"
+    },
     {
       "id": "spc-d1",
       "kind": "severe",
       "level": "elevated",
       "title": {
-        "en": "Severe storms in North Texas through tonight",
-        "es": "Tormentas severas en el norte de Texas hasta esta noche"
+        "en": "Enhanced severe storm risk: North Texas tonight",
+        "es": "Riesgo aumentado de tormentas severas: norte de Texas esta noche"
       },
       "body": {
-        "en": "Enhanced Risk in parts of North Texas: tornadoes, some possibly strong, large hail and damaging winds. The greatest tornado threat is this evening and tonight.",
-        "es": "Riesgo Enhanced (intensificado) en partes del norte de Texas: tornados, algunos quizá fuertes, granizo grande y vientos dañinos. La mayor amenaza de tornados es al anochecer y esta noche."
+        "en": "Severe storms with tornadoes, large hail and damaging winds are likely into tonight. The greatest tornado threat includes North Texas, and a couple of tornadoes could be strong.",
+        "es": "Es probable que haya tormentas severas con tornados, granizo grande y vientos dañinos hasta la noche. La mayor amenaza de tornados incluye el norte de Texas, y un par podrían ser fuertes."
       },
       "window": {
         "start": "2026-12-05T20:00:00Z",
@@ -30,38 +52,16 @@
       "issued": "2026-12-05T19:38:00Z"
     },
     {
-      "id": "wpc-ero-d1",
-      "kind": "rain",
-      "level": "low",
-      "title": {
-        "en": "Heavy rain possible near the Red River",
-        "es": "Posible lluvia fuerte cerca del río Red"
-      },
-      "body": {
-        "en": "Models show a strong signal for moderate to heavy rain from parts of the Red River northeastward into tonight. The higher Slight Risk area described begins in south-central Oklahoma.",
-        "es": "Los modelos muestran una señal fuerte de lluvia moderada a fuerte desde partes del río Red hacia el noreste hasta esta noche. La zona de riesgo Slight (leve) descrita empieza en el centro sur de Oklahoma."
-      },
-      "window": {
-        "start": "2026-12-05T16:00:00Z",
-        "end": "2026-12-06T12:00:00Z"
-      },
-      "source": {
-        "name": "NWS Weather Prediction Center",
-        "url": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=qpferd"
-      },
-      "issued": "2026-12-05T20:30:00Z"
-    },
-    {
       "id": "spc-fire-d2",
       "kind": "fire",
       "level": "none",
       "title": {
-        "en": "Dry and breezy in South Texas Sunday",
-        "es": "Seco y ventoso en el sur de Texas el domingo"
+        "en": "Dry and breezy Sunday in South Texas, no critical fire areas",
+        "es": "Domingo seco y ventoso en el sur de Texas, sin áreas críticas de incendio"
       },
       "body": {
-        "en": "No critical fire areas. Northwest winds of 15 to 25 mph and humidity of 20 to 25%, lower near the Rio Grande, are expected Sunday afternoon, but marginal fuels limit the fire threat.",
-        "es": "No hay áreas críticas de incendio. El domingo por la tarde se esperan vientos del noroeste de 15 a 25 mph y humedad de 20 a 25%, menor cerca del Río Grande, pero el combustible marginal limita la amenaza."
+        "en": "Sunday afternoon: northwest winds of 15 to 25 mph and humidity of 20 to 25%, below 20% near the Rio Grande. No critical areas are outlined, as marginal fuels limit the fire threat.",
+        "es": "Domingo por la tarde: vientos del noroeste de 15 a 25 mph y humedad de 20 a 25%, menos de 20% cerca del Rio Grande. No se marcan áreas críticas, pues la vegetación disponible limita la amenaza."
       },
       "window": {
         "start": "2026-12-06T12:00:00Z",
@@ -78,12 +78,12 @@
       "kind": "drought",
       "level": "elevated",
       "title": {
-        "en": "Drought continues in parts of Texas",
-        "es": "La sequía continúa en partes de Texas"
+        "en": "Drought covers part of Texas",
+        "es": "La sequía afecta parte de Texas"
       },
       "body": {
-        "en": "As of December 1, 37.61% of Texas was in drought (D1 to D4), including 13.69% in severe or worse (D2 to D4). Another 21.18% was abnormally dry.",
-        "es": "Al 1 de diciembre, el 37.61% de Texas estaba en sequía (D1 a D4), incluido un 13.69% en sequía severa o peor (D2 a D4). Otro 21.18% estaba anormalmente seco."
+        "en": "As of December 1, 37.61% of Texas was in moderate drought or worse, 13.69% in severe or worse and 5.36% in extreme or exceptional drought.",
+        "es": "Al 1 de diciembre, 37.61% de Texas estaba en sequía moderada o peor, 13.69% en severa o peor y 5.36% en sequía extrema o excepcional."
       },
       "window": {
         "start": "2026-12-01T12:00:00Z",

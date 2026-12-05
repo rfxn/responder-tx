@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-05T20:41:35Z",
-  "validUntil": "2026-12-06T00:41:35Z",
+  "generated": "2026-12-05T21:41:35Z",
+  "validUntil": "2026-12-06T01:41:35Z",
   "author": "steward",
   "headline": {
-    "en": "Severe storms with tornadoes, large hail and damaging winds are likely in parts of North Texas into tonight, with dry, breezy weather expected Sunday across much of South Texas.",
-    "es": "Es probable que haya tormentas severas con tornados, granizo grande y vientos dañinos en partes del norte de Texas hasta esta noche; el domingo se espera tiempo seco y ventoso en gran parte del sur de Texas."
+    "en": "Severe storms with tornadoes are likely in parts of North Texas into tonight, followed by dry, breezy weather across much of South Texas on Sunday.",
+    "es": "Es probable que haya tormentas severas con tornados en partes del norte de Texas hasta esta noche, seguidas el domingo de tiempo seco y ventoso en gran parte del sur de Texas."
   },
   "items": [
     {
@@ -16,8 +16,8 @@
         "es": "Tormentas severas en el norte de Texas hasta esta noche"
       },
       "body": {
-        "en": "Enhanced risk in parts of North Texas. Tornadoes, a couple possibly strong, large hail and damaging winds are the concern. The greatest tornado threat is this evening and tonight.",
-        "es": "Riesgo realzado (Enhanced) en partes del norte de Texas. Preocupan tornados, un par quizás fuertes, granizo grande y vientos dañinos. La mayor amenaza de tornados es al anochecer y esta noche."
+        "en": "Enhanced Risk in parts of North Texas: tornadoes, some possibly strong, large hail and damaging winds. The greatest tornado threat is this evening and tonight.",
+        "es": "Riesgo Enhanced (intensificado) en partes del norte de Texas: tornados, algunos quizá fuertes, granizo grande y vientos dañinos. La mayor amenaza de tornados es al anochecer y esta noche."
       },
       "window": {
         "start": "2026-12-05T20:00:00Z",
@@ -34,12 +34,12 @@
       "kind": "rain",
       "level": "low",
       "title": {
-        "en": "Heavy rain possible near the Red River tonight",
-        "es": "Posible lluvia fuerte cerca del Río Rojo esta noche"
+        "en": "Heavy rain possible near the Red River",
+        "es": "Posible lluvia fuerte cerca del río Red"
       },
       "body": {
-        "en": "Moderate to heavy rain is expected from parts of the Red River northeastward. The Slight flood risk area is described as starting in south central Oklahoma, just north of Texas.",
-        "es": "Se espera lluvia moderada a fuerte desde partes del Río Rojo hacia el noreste. El área de riesgo leve (Slight) de inundación se describe desde el centro sur de Oklahoma, al norte de Texas."
+        "en": "Models show a strong signal for moderate to heavy rain from parts of the Red River northeastward into tonight. The higher Slight Risk area described begins in south-central Oklahoma.",
+        "es": "Los modelos muestran una señal fuerte de lluvia moderada a fuerte desde partes del río Red hacia el noreste hasta esta noche. La zona de riesgo Slight (leve) descrita empieza en el centro sur de Oklahoma."
       },
       "window": {
         "start": "2026-12-05T16:00:00Z",
@@ -54,14 +54,14 @@
     {
       "id": "spc-fire-d2",
       "kind": "fire",
-      "level": "low",
+      "level": "none",
       "title": {
         "en": "Dry and breezy in South Texas Sunday",
-        "es": "Tiempo seco y ventoso en el sur de Texas el domingo"
+        "es": "Seco y ventoso en el sur de Texas el domingo"
       },
       "body": {
-        "en": "Northwest winds of 15 to 25 mph and humidity of 20 to 25%, lower near the Rio Grande, are expected Sunday afternoon. Marginal fuels limit the fire threat, and no critical areas are outlined.",
-        "es": "El domingo por la tarde se esperan vientos del noroeste de 15 a 25 mph y humedad de 20 a 25%, menor cerca del Río Grande. La vegetación limita la amenaza de incendios y no se marcan áreas críticas."
+        "en": "No critical fire areas. Northwest winds of 15 to 25 mph and humidity of 20 to 25%, lower near the Rio Grande, are expected Sunday afternoon, but marginal fuels limit the fire threat.",
+        "es": "No hay áreas críticas de incendio. El domingo por la tarde se esperan vientos del noroeste de 15 a 25 mph y humedad de 20 a 25%, menor cerca del Río Grande, pero el combustible marginal limita la amenaza."
       },
       "window": {
         "start": "2026-12-06T12:00:00Z",
@@ -82,8 +82,8 @@
         "es": "La sequía continúa en partes de Texas"
       },
       "body": {
-        "en": "As of Dec. 1, 37.61% of Texas was in moderate drought or worse, 13.69% in severe or worse and 5.36% in extreme or exceptional drought. The severe or worse share rose from 12.93% a week earlier.",
-        "es": "Al 1 de diciembre, 37.61% de Texas tenía sequía moderada o peor, 13.69% severa o peor y 5.36% extrema o excepcional. La parte con sequía severa o peor subió desde 12.93% una semana antes."
+        "en": "As of December 1, 37.61% of Texas was in drought (D1 to D4), including 13.69% in severe or worse (D2 to D4). Another 21.18% was abnormally dry.",
+        "es": "Al 1 de diciembre, el 37.61% de Texas estaba en sequía (D1 a D4), incluido un 13.69% en sequía severa o peor (D2 a D4). Otro 21.18% estaba anormalmente seco."
       },
       "window": {
         "start": "2026-12-01T12:00:00Z",

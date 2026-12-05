@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-05T17:41:35Z",
-  "validUntil": "2026-12-05T21:41:35Z",
+  "generated": "2026-12-05T18:41:35Z",
+  "validUntil": "2026-12-05T22:41:35Z",
   "author": "steward",
   "headline": {
-    "en": "Severe storms with tornadoes, large hail and damaging wind are likely in parts of North and Northeast Texas from late Saturday afternoon into the night, with a flash flood risk near the Red River and ArkLaTex.",
-    "es": "Es probable que haya tormentas severas con tornados, granizo grande y vientos dañinos en partes del norte y noreste de Texas desde la tarde del sábado hasta la noche, con riesgo de inundaciones repentinas cerca del río Rojo y ArkLaTex."
+    "en": "North and Northeast Texas face severe storms late this afternoon into tonight, with heavy rain and possible flash flooding near the Red River and ArkLaTex.",
+    "es": "El norte y noreste de Texas enfrentan tormentas severas desde esta tarde hasta la noche, con lluvia fuerte y posibles inundaciones repentinas cerca del Red River y ArkLaTex."
   },
   "items": [
     {
-      "id": "wpc-short-rain-d1",
+      "id": "wpc-short-d1",
       "kind": "rain",
       "level": "elevated",
       "title": {
-        "en": "Flash flood risk Saturday: Red River Valley and ArkLaTex",
-        "es": "Riesgo de inundación repentina el sábado: valle del río Rojo y ArkLaTex"
+        "en": "Heavy rain today: Red River Valley and ArkLaTex",
+        "es": "Lluvia fuerte hoy: Valle del Red River y ArkLaTex"
       },
       "body": {
-        "en": "Scattered flash flooding is possible. Rain may exceed 1 inch per hour and add up to a few inches quickly, especially where storms repeat over the same areas. Urban areas are susceptible to runoff.",
-        "es": "Son posibles inundaciones repentinas dispersas. La lluvia puede superar 1 pulgada por hora y acumular varias pulgadas rápido, sobre todo si las tormentas se repiten en la misma zona. Las zonas urbanas son susceptibles."
+        "en": "Slight risk (level 2 of 4) of excessive rain. Scattered flash flooding is possible. Rates may top 1 inch per hour, with a few inches in a short time where storms repeatedly cross the same areas.",
+        "es": "Riesgo leve (nivel 2 de 4) de lluvia excesiva. Posibles inundaciones repentinas aisladas. Puede caer más de 1 pulgada por hora, y varias pulgadas en poco tiempo donde las tormentas pasen repetidamente."
       },
       "window": {
         "start": "2026-12-05T12:00:00Z",
@@ -34,12 +34,12 @@
       "kind": "severe",
       "level": "elevated",
       "title": {
-        "en": "Severe storms Saturday into the night: North and Northeast Texas",
-        "es": "Tormentas severas del sábado a la noche: norte y noreste de Texas"
+        "en": "Severe storms this afternoon and tonight: North and Northeast Texas",
+        "es": "Tormentas severas esta tarde y noche: norte y noreste de Texas"
       },
       "body": {
-        "en": "Enhanced risk. Tornadoes, large hail and damaging wind are likely. Hail is the greater threat at first and farther west; tornado and wind danger increases toward and after sunset and continues overnight in the region.",
-        "es": "Riesgo aumentado (Enhanced). Son probables tornados, granizo grande y vientos dañinos. Al principio y más al oeste domina el granizo; el peligro de tornados y viento crece hacia el atardecer y sigue durante la noche en la región."
+        "en": "Enhanced risk. Severe storms are likely from late afternoon into overnight, with tornadoes, large hail and damaging wind. Hail risk is greater early and farther west; tornado concern grows toward and after sunset.",
+        "es": "Riesgo aumentado. Es probable que haya tormentas severas desde media tarde hasta la madrugada, con tornados, granizo grande y viento dañino. Al inicio y al oeste domina el granizo; el riesgo de tornados crece al anochecer."
       },
       "window": {
         "start": "2026-12-05T16:30:00Z",
@@ -52,38 +52,38 @@
       "issued": "2026-12-05T16:37:00Z"
     },
     {
-      "id": "tfs-fire-dec5",
+      "id": "spc-fire-d2",
       "kind": "fire",
-      "level": "low",
+      "level": "none",
       "title": {
-        "en": "Low fire potential Saturday in East Texas",
-        "es": "Potencial bajo de incendios el sábado en el este de Texas"
+        "en": "Sunday: no critical fire weather areas",
+        "es": "Domingo: sin áreas críticas de clima para incendios"
       },
       "body": {
-        "en": "The Monday outlook expected higher humidity and moderate winds Saturday, keeping the potential for new fires low in East Texas and limited across the rest of the state.",
-        "es": "El pronóstico del lunes esperaba más humedad y vientos moderados el sábado, con potencial bajo de nuevos incendios en el este de Texas y limitado en el resto del estado."
+        "en": "Dry northwest winds of 15 to 20 mph are expected in parts of South Texas, especially the Rio Grande Valley, behind a cold front. Marginal fuels should limit fire concerns.",
+        "es": "Se esperan vientos secos del noroeste de 15 a 20 mph en partes del sur de Texas, sobre todo el Valle del Río Grande, tras un frente frío. La vegetación poco propensa a arder debe limitar el peligro."
       },
       "window": {
-        "start": "2026-12-05T06:00:00Z",
-        "end": "2026-12-06T06:00:00Z"
+        "start": "2026-12-06T12:00:00Z",
+        "end": "2026-12-07T12:00:00Z"
       },
       "source": {
-        "name": "Texas A&M Forest Service",
-        "url": "https://ticc.tamu.edu/Documents/PredictiveServices/Outlooks/texas_fire_potential_update.pdf"
+        "name": "NWS Storm Prediction Center",
+        "url": "https://www.spc.noaa.gov/products/fire_wx/fwdy2.html"
       },
-      "issued": "2026-11-30T19:09:05Z"
+      "issued": "2026-12-05T05:54:00Z"
     },
     {
       "id": "usdm-tx",
       "kind": "drought",
-      "level": "low",
+      "level": "elevated",
       "title": {
-        "en": "Drought and dryness across parts of Texas",
-        "es": "Sequía y condiciones secas en partes de Texas"
+        "en": "Drought continues in parts of Texas",
+        "es": "La sequía continúa en partes de Texas"
       },
       "body": {
-        "en": "As of Dec. 1, about 59% of Texas was abnormally dry or in drought. About 14% was in severe drought or worse, including about 5% in extreme or exceptional drought.",
-        "es": "Al 1 de diciembre, cerca del 59% de Texas estaba anormalmente seco o en sequía. Cerca del 14% estaba en sequía severa o peor, incluido cerca del 5% en sequía extrema o excepcional."
+        "en": "As of December 1, 37.61% of Texas was in moderate or worse drought, 13.69% in severe or worse and 5.36% in extreme or exceptional drought.",
+        "es": "Al 1 de diciembre, el 37.61% de Texas estaba en sequía moderada o peor, el 13.69% en severa o peor y el 5.36% en sequía extrema o excepcional."
       },
       "window": {
         "start": "2026-12-01T12:00:00Z",

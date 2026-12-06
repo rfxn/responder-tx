@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-06T06:41:33Z",
-  "validUntil": "2026-12-06T10:41:33Z",
+  "generated": "2026-12-06T07:41:34Z",
+  "validUntil": "2026-12-06T11:41:34Z",
   "author": "steward",
   "headline": {
-    "en": "A small chance of heavy rain in the Rolling Plains early Sunday, then a dry, breezy Sunday in South Texas.",
-    "es": "Poca probabilidad de lluvia fuerte en las Rolling Plains temprano el domingo, y luego un domingo seco y con viento en el sur de Texas."
+    "en": "A cold front crosses Texas today with dry, breezy air in South Texas, a low flood risk in the Rolling Plains early Sunday, and drought still covering about 38 percent of the state.",
+    "es": "Un frente frío cruza Texas hoy con aire seco y ventoso en el sur de Texas, bajo riesgo de inundaciones en las Rolling Plains temprano el domingo, y sequía en cerca del 38 por ciento del estado."
   },
   "items": [
     {
@@ -12,12 +12,12 @@
       "kind": "rain",
       "level": "low",
       "title": {
-        "en": "Marginal flash flood risk in the Red River and Rolling Plains",
-        "es": "Riesgo marginal de inundaciones repentinas en el Red River y las Rolling Plains"
+        "en": "Low risk of flash flooding in the Rolling Plains early Sunday",
+        "es": "Bajo riesgo de inundaciones repentinas en las Rolling Plains temprano el domingo"
       },
       "body": {
-        "en": "Forecasters extended a Marginal Risk of excessive rainfall into the Red River Valley and the Rolling Plains of northwest Texas through early Sunday morning. The main heavy rain threat is farther north and east.",
-        "es": "Los meteorólogos extendieron un riesgo marginal de lluvia excesiva hacia el valle del Red River y las Rolling Plains, en el noroeste de Texas, hasta temprano el domingo. La mayor amenaza de lluvia fuerte está más al norte y al este."
+        "en": "A Marginal Risk of excessive rainfall now reaches the Red River Valley and the Rolling Plains of northwest Texas through early Sunday morning, based on the latest observations and model trends.",
+        "es": "Un riesgo Marginal de lluvia excesiva ahora llega al Valle del Río Rojo y a las Rolling Plains del noroeste de Texas hasta temprano el domingo, según las observaciones y los modelos más recientes."
       },
       "window": {
         "start": "2026-12-06T01:00:00Z",
@@ -30,16 +30,16 @@
       "issued": "2026-12-06T00:57:00Z"
     },
     {
-      "id": "spc-fire-d2",
+      "id": "spc-fire-d1",
       "kind": "fire",
       "level": "low",
       "title": {
-        "en": "Dry, breezy Sunday afternoon in South Texas",
-        "es": "Domingo por la tarde seco y con viento en el sur de Texas"
+        "en": "Dry, breezy air in South Texas behind the cold front today",
+        "es": "Aire seco y ventoso en el sur de Texas hoy, detrás del frente frío"
       },
       "body": {
-        "en": "No critical fire area is outlined. Northwest winds of 15 to 25 mph and humidity of 20 to 25 percent are expected Sunday afternoon, under 20 percent near the Rio Grande. Marginal fuels limit the fire threat.",
-        "es": "No se marca ningún área crítica de incendios. Se esperan vientos del noroeste de 15 a 25 mph y humedad de 20 a 25 por ciento el domingo por la tarde, menos de 20 por ciento cerca del Río Grande. Los combustibles marginales limitan la amenaza de incendio."
+        "en": "This afternoon, northwest winds of 15 to 25 mph and humidity of 20 to 25 percent are expected across much of South Texas, especially along the Rio Grande. No critical fire area is forecast because fuels are marginal.",
+        "es": "Esta tarde se esperan vientos del noroeste de 15 a 25 mph y humedad de 20 a 25 por ciento en gran parte del sur de Texas, sobre todo a lo largo del Río Grande. No se pronostica área crítica de incendio porque los combustibles son marginales."
       },
       "window": {
         "start": "2026-12-06T12:00:00Z",
@@ -47,21 +47,21 @@
       },
       "source": {
         "name": "NWS Storm Prediction Center",
-        "url": "https://www.spc.noaa.gov/products/fire_wx/fwdy2.html"
+        "url": "https://www.spc.noaa.gov/products/fire_wx/fwdy1.html"
       },
-      "issued": "2026-12-05T19:47:00Z"
+      "issued": "2026-12-06T07:23:00Z"
     },
     {
       "id": "usdm-tx",
       "kind": "drought",
       "level": "low",
       "title": {
-        "en": "Drought covers part of Texas",
-        "es": "La sequía cubre parte de Texas"
+        "en": "Drought covers about 38 percent of Texas",
+        "es": "La sequía cubre cerca del 38 por ciento de Texas"
       },
       "body": {
-        "en": "The latest Drought Monitor map shows about 38 percent of Texas in moderate drought or worse, 14 percent in severe drought or worse, and 5 percent in extreme drought or worse. Little changed from the week before.",
-        "es": "El mapa más reciente del Monitor de Sequía muestra cerca de 38 por ciento de Texas en sequía moderada o peor, 14 por ciento en sequía severa o peor y 5 por ciento en sequía extrema o peor. Poco cambio frente a la semana anterior."
+        "en": "The latest Drought Monitor map shows 37.6 percent of Texas in drought (D1 or worse), 13.7 percent in severe drought or worse (D2), and 5.4 percent in extreme drought or worse (D3). That is slightly up from a week earlier.",
+        "es": "El mapa más reciente del Monitor de Sequía muestra 37.6 por ciento de Texas en sequía (D1 o peor), 13.7 por ciento en sequía severa o peor (D2) y 5.4 por ciento en sequía extrema o peor (D3). Es un poco más que la semana anterior."
       },
       "window": {
         "start": "2026-12-01T12:00:00Z",

@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-06T04:41:39Z",
-  "validUntil": "2026-12-06T08:41:39Z",
+  "generated": "2026-12-06T05:41:36Z",
+  "validUntil": "2026-12-06T09:41:36Z",
   "author": "steward",
   "headline": {
-    "en": "Strong storms with a tornado threat in North Texas tonight, then a dry, breezy Sunday in South Texas.",
-    "es": "Tormentas fuertes con amenaza de tornados esta noche en el norte de Texas, y un domingo seco y con viento en el sur de Texas."
+    "en": "Heavy rain ends early Sunday in northwest Texas, then dry breezy air moves into South Texas, and drought continues in parts of the state.",
+    "es": "La lluvia fuerte termina temprano el domingo en el noroeste de Texas, luego llega aire seco y con viento al sur de Texas, y la sequía continúa en partes del estado."
   },
   "items": [
     {
@@ -12,12 +12,12 @@
       "kind": "rain",
       "level": "low",
       "title": {
-        "en": "Heavy rain possible in northwest Texas tonight",
-        "es": "Posible lluvia fuerte esta noche en el noroeste de Texas"
+        "en": "Marginal flash flood risk, Red River and Rolling Plains",
+        "es": "Riesgo marginal de inundaciones repentinas, Río Rojo y Rolling Plains"
       },
       "body": {
-        "en": "A low risk of excessive rainfall now covers the Red River Valley and the Rolling Plains of northwest Texas through early Sunday morning. The higher risk is farther north and east, in Oklahoma and beyond.",
-        "es": "Un riesgo bajo de lluvia excesiva cubre el valle del Río Rojo y las Planicies Rodantes del noroeste de Texas hasta la madrugada del domingo. El riesgo mayor está más al norte y al este, en Oklahoma y más allá."
+        "en": "Until about 6 AM Sunday, a Marginal Risk of excessive rainfall covers the Red River Valley and the Rolling Plains of northwest Texas. The higher risk is just north in Oklahoma.",
+        "es": "Hasta cerca de las 6 AM del domingo, hay un riesgo marginal de lluvia excesiva en el valle del Río Rojo y en las Rolling Plains del noroeste de Texas. El riesgo mayor está al norte, en Oklahoma."
       },
       "window": {
         "start": "2026-12-06T01:00:00Z",
@@ -30,38 +30,16 @@
       "issued": "2026-12-06T00:57:00Z"
     },
     {
-      "id": "spc-d1",
-      "kind": "severe",
-      "level": "elevated",
-      "title": {
-        "en": "Severe storms and tornadoes possible in North Texas tonight",
-        "es": "Tormentas severas y tornados posibles esta noche en el norte de Texas"
-      },
-      "body": {
-        "en": "An Enhanced Risk of severe storms covers the southern Plains. The greatest tornado threat, a couple possibly strong, is this evening and tonight from parts of north Texas into Oklahoma. Large hail and damaging wind are also possible.",
-        "es": "Un riesgo mejorado de tormentas severas cubre las llanuras del sur. La mayor amenaza de tornados, un par posiblemente fuertes, es esta tarde y noche en partes del norte de Texas y Oklahoma. También son posibles granizo grande y vientos dañinos."
-      },
-      "window": {
-        "start": "2026-12-06T01:00:00Z",
-        "end": "2026-12-06T12:00:00Z"
-      },
-      "source": {
-        "name": "NWS Storm Prediction Center",
-        "url": "https://www.spc.noaa.gov/products/outlook/day1otlk.html"
-      },
-      "issued": "2026-12-06T00:58:00Z"
-    },
-    {
       "id": "spc-fire-d2",
       "kind": "fire",
       "level": "low",
       "title": {
-        "en": "Dry, breezy air in South Texas on Sunday",
+        "en": "Dry, breezy air in South Texas Sunday",
         "es": "Aire seco y con viento en el sur de Texas el domingo"
       },
       "body": {
-        "en": "After a front, northwest winds of 15 to 25 mph and afternoon humidity of 20 to 25 percent are expected in South Texas, under 20 percent near the Rio Grande. No critical fire area is outlined because fuels are marginal.",
-        "es": "Tras un frente, se esperan vientos del noroeste de 15 a 25 mph y humedad de 20 a 25 por ciento por la tarde en el sur de Texas, menos de 20 por ciento cerca del Río Bravo. No hay área crítica de incendio porque el combustible es limitado."
+        "en": "Sunday afternoon, northwest winds of 15 to 25 mph and humidity of 20 to 25 percent are expected in South Texas, under 20 percent near the Rio Grande. No critical fire area is outlined because fuels are marginal.",
+        "es": "El domingo por la tarde se esperan vientos del noroeste de 15 a 25 mph y humedad de 20 a 25 por ciento en el sur de Texas, menos de 20 por ciento cerca del Río Grande. No hay área crítica de incendio porque la vegetación es poco propicia."
       },
       "window": {
         "start": "2026-12-06T12:00:00Z",
@@ -82,8 +60,8 @@
         "es": "La sequía cubre parte de Texas"
       },
       "body": {
-        "en": "The latest Drought Monitor map shows about 38 percent of Texas in drought, with about 14 percent in severe drought or worse and about 5 percent in extreme drought or worse. That is up slightly from a week earlier.",
-        "es": "El mapa más reciente del Monitor de Sequía muestra cerca de 38 por ciento de Texas en sequía, cerca de 14 por ciento en sequía severa o peor y cerca de 5 por ciento en sequía extrema o peor. Es un poco más que hace una semana."
+        "en": "The Drought Monitor map of December 1 shows about 38 percent of Texas in drought. About 14 percent is in severe drought or worse, and about 5 percent is in extreme drought or worse.",
+        "es": "El mapa del Monitor de Sequía del 1 de diciembre muestra cerca del 38 por ciento de Texas en sequía. Cerca del 14 por ciento está en sequía severa o peor, y cerca del 5 por ciento en sequía extrema o peor."
       },
       "window": {
         "start": "2026-12-01T12:00:00Z",

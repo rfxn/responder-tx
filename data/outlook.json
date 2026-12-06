@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-06T10:41:39Z",
-  "validUntil": "2026-12-06T14:41:39Z",
+  "generated": "2026-12-06T11:41:41Z",
+  "validUntil": "2026-12-06T15:41:41Z",
   "author": "steward",
   "headline": {
-    "en": "Breezy and dry behind a front in South Texas today, with flash flood odds below 5 percent and no thunderstorms expected Tuesday.",
-    "es": "Hoy habrá viento y aire seco tras un frente en el sur de Texas, con probabilidad de inundaciones repentinas menor al 5 por ciento y sin tormentas eléctricas previstas el martes."
+    "en": "A quiet stretch for Texas: no flash flood rain risk Monday and Tuesday, no thunderstorms Tuesday, and a dry, breezy Sunday afternoon in South Texas.",
+    "es": "Un tramo tranquilo para Texas: sin riesgo de lluvia con inundaciones repentinas el lunes y martes, sin tormentas el martes, y una tarde de domingo seca y con viento en el sur de Texas."
   },
   "items": [
     {
@@ -12,12 +12,12 @@
       "kind": "rain",
       "level": "none",
       "title": {
-        "en": "Flash flooding unlikely Monday and Tuesday",
-        "es": "Inundaciones repentinas poco probables lunes y martes"
+        "en": "No flash flood rain risk Monday and Tuesday",
+        "es": "Sin riesgo de lluvia con inundaciones el lunes y martes"
       },
       "body": {
-        "en": "The Weather Prediction Center puts the chance of rain topping flash flood guidance below 5 percent for Monday and Tuesday. This is a national outlook, with no Texas risk area drawn.",
-        "es": "El Centro de Predicción del Tiempo estima una probabilidad menor al 5 por ciento de que la lluvia supere la guía de inundaciones repentinas el lunes y el martes. Es un pronóstico nacional, sin zona de riesgo en Texas."
+        "en": "The Weather Prediction Center puts the chance of rain heavy enough to cause flash flooding below 5 percent for Monday and Tuesday, with no risk areas drawn.",
+        "es": "El Centro de Predicción del Tiempo estima una probabilidad menor de 5 por ciento de lluvia lo bastante fuerte para causar inundaciones repentinas el lunes y martes, sin zonas de riesgo marcadas."
       },
       "window": {
         "start": "2026-12-07T12:00:00Z",
@@ -35,11 +35,11 @@
       "level": "none",
       "title": {
         "en": "No thunderstorms expected Tuesday",
-        "es": "No se esperan tormentas eléctricas el martes"
+        "es": "No se esperan tormentas el martes"
       },
       "body": {
-        "en": "Thunderstorms are not expected in the country on Tuesday. Early Wednesday, low showers along the Texas coast may bring only a sparse lightning flash or two.",
-        "es": "No se esperan tormentas eléctricas en el país el martes. El miércoles temprano, algunos chubascos bajos en la costa de Texas podrían traer apenas uno o dos relámpagos aislados."
+        "en": "Thunderstorms are not expected anywhere in the country Tuesday. Early Wednesday, low showers may form along the Texas coast, with at most a flash or two of lightning.",
+        "es": "No se esperan tormentas eléctricas en el país el martes. Temprano el miércoles podrían formarse chubascos bajos en la costa de Texas, con a lo sumo un par de relámpagos."
       },
       "window": {
         "start": "2026-12-08T12:00:00Z",
@@ -57,11 +57,11 @@
       "level": "none",
       "title": {
         "en": "Dry, breezy afternoon in South Texas, no critical fire areas",
-        "es": "Tarde seca y con viento en el sur de Texas, sin áreas críticas de incendio"
+        "es": "Tarde seca y con viento en el sur de Texas, sin zonas críticas de incendio"
       },
       "body": {
-        "en": "Behind the front, northwest winds of 15 to 25 mph and humidity of 20 to 25 percent are expected across South Texas, mainly along the Rio Grande. Marginal fuels limit most fire concerns.",
-        "es": "Tras el frente se esperan vientos del noroeste de 15 a 25 mph y humedad de 20 a 25 por ciento en el sur de Texas, sobre todo junto al Río Grande. Los combustibles marginales limitan la mayoría de las preocupaciones de incendio."
+        "en": "After a cold front, northwest winds of 15 to 25 mph and humidity of 20 to 25 percent are expected in South Texas Sunday afternoon, mainly along the Rio Grande. Fuels are marginal, which limits most fire concerns.",
+        "es": "Tras un frente frío, se esperan vientos del noroeste de 15 a 25 mph y humedad de 20 a 25 por ciento en el sur de Texas el domingo por la tarde, sobre todo junto al Río Bravo. Los combustibles son marginales, lo que limita la mayoría de las preocupaciones."
       },
       "window": {
         "start": "2026-12-06T12:00:00Z",
@@ -78,12 +78,12 @@
       "kind": "drought",
       "level": "low",
       "title": {
-        "en": "Drought still covers parts of Texas",
-        "es": "La sequía sigue cubriendo partes de Texas"
+        "en": "Drought covers about 38 percent of Texas",
+        "es": "La sequía cubre cerca del 38 por ciento de Texas"
       },
       "body": {
-        "en": "About 38 percent of Texas is in moderate drought or worse, 14 percent in severe drought or worse, and 5 percent in extreme drought or worse. Those shares are nearly unchanged from the week before.",
-        "es": "Alrededor del 38 por ciento de Texas está en sequía moderada o peor, el 14 por ciento en sequía severa o peor y el 5 por ciento en sequía extrema o peor. Casi no cambió respecto a la semana anterior."
+        "en": "As of Dec 1, about 38 percent of Texas is in moderate drought or worse, 14 percent in severe or worse, and 5 percent in extreme or worse. Little changed from the week before.",
+        "es": "Al 1 de diciembre, cerca del 38 por ciento de Texas estaba en sequía moderada o peor, 14 por ciento en severa o peor y 5 por ciento en extrema o peor. Casi sin cambios respecto a la semana anterior."
       },
       "window": {
         "start": "2026-12-01T12:00:00Z",

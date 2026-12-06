@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-06T03:41:39Z",
-  "validUntil": "2026-12-06T07:41:39Z",
+  "generated": "2026-12-06T04:41:39Z",
+  "validUntil": "2026-12-06T08:41:39Z",
   "author": "steward",
   "headline": {
-    "en": "Severe storms with a tornado threat in North Texas tonight, then a dry, breezy Sunday in South Texas",
-    "es": "Tormentas fuertes con amenaza de tornados en el norte de Texas esta noche, y luego un domingo seco y ventoso en el sur de Texas"
+    "en": "Strong storms with a tornado threat in North Texas tonight, then a dry, breezy Sunday in South Texas.",
+    "es": "Tormentas fuertes con amenaza de tornados esta noche en el norte de Texas, y un domingo seco y con viento en el sur de Texas."
   },
   "items": [
     {
@@ -12,12 +12,12 @@
       "kind": "rain",
       "level": "low",
       "title": {
-        "en": "Heavy rain possible tonight in Northwest Texas",
+        "en": "Heavy rain possible in northwest Texas tonight",
         "es": "Posible lluvia fuerte esta noche en el noroeste de Texas"
       },
       "body": {
-        "en": "A Marginal risk of excessive rainfall now covers the Red River Valley and the Rolling Plains of Northwest Texas through early Sunday. Storms there could bring isolated flooding. The area was extended west on the latest data.",
-        "es": "Un riesgo Marginal de lluvia excesiva cubre ahora el valle del Río Rojo y las Rolling Plains del noroeste de Texas hasta la madrugada del domingo. Las tormentas podrían causar inundaciones aisladas. El área se amplió al oeste con los datos más recientes."
+        "en": "A low risk of excessive rainfall now covers the Red River Valley and the Rolling Plains of northwest Texas through early Sunday morning. The higher risk is farther north and east, in Oklahoma and beyond.",
+        "es": "Un riesgo bajo de lluvia excesiva cubre el valle del Río Rojo y las Planicies Rodantes del noroeste de Texas hasta la madrugada del domingo. El riesgo mayor está más al norte y al este, en Oklahoma y más allá."
       },
       "window": {
         "start": "2026-12-06T01:00:00Z",
@@ -34,12 +34,12 @@
       "kind": "severe",
       "level": "elevated",
       "title": {
-        "en": "Severe storms and tornadoes this evening in North Texas",
-        "es": "Tormentas fuertes y tornados esta noche en el norte de Texas"
+        "en": "Severe storms and tornadoes possible in North Texas tonight",
+        "es": "Tormentas severas y tornados posibles esta noche en el norte de Texas"
       },
       "body": {
-        "en": "An Enhanced risk of severe storms is in place tonight. Tornadoes, large hail and damaging winds are likely, and the greatest tornado threat includes North Texas. A couple of tornadoes could be strong. Storms move east overnight.",
-        "es": "Hay un riesgo Mejorado (Enhanced) de tormentas fuertes esta noche. Se esperan tornados, granizo grande y vientos dañinos, y la mayor amenaza de tornados incluye el norte de Texas. Un par de tornados podrían ser fuertes. Las tormentas avanzan al este durante la noche."
+        "en": "An Enhanced Risk of severe storms covers the southern Plains. The greatest tornado threat, a couple possibly strong, is this evening and tonight from parts of north Texas into Oklahoma. Large hail and damaging wind are also possible.",
+        "es": "Un riesgo mejorado de tormentas severas cubre las llanuras del sur. La mayor amenaza de tornados, un par posiblemente fuertes, es esta tarde y noche en partes del norte de Texas y Oklahoma. También son posibles granizo grande y vientos dañinos."
       },
       "window": {
         "start": "2026-12-06T01:00:00Z",
@@ -56,12 +56,12 @@
       "kind": "fire",
       "level": "low",
       "title": {
-        "en": "Dry, breezy Sunday afternoon in South Texas",
-        "es": "Tarde de domingo seca y ventosa en el sur de Texas"
+        "en": "Dry, breezy air in South Texas on Sunday",
+        "es": "Aire seco y con viento en el sur de Texas el domingo"
       },
       "body": {
-        "en": "Northwest winds of 15 to 25 mph and humidity of 20 to 25 percent are expected Sunday afternoon across South Texas, below 20 percent near the Rio Grande. No critical fire area is forecast because fuels are marginal.",
-        "es": "Se esperan vientos del noroeste de 15 a 25 mph y humedad de 20 a 25 por ciento el domingo por la tarde en el sur de Texas, menos de 20 por ciento cerca del Río Grande. No se pronostica un área crítica de incendios porque la vegetación es marginal."
+        "en": "After a front, northwest winds of 15 to 25 mph and afternoon humidity of 20 to 25 percent are expected in South Texas, under 20 percent near the Rio Grande. No critical fire area is outlined because fuels are marginal.",
+        "es": "Tras un frente, se esperan vientos del noroeste de 15 a 25 mph y humedad de 20 a 25 por ciento por la tarde en el sur de Texas, menos de 20 por ciento cerca del Río Bravo. No hay área crítica de incendio porque el combustible es limitado."
       },
       "window": {
         "start": "2026-12-06T12:00:00Z",
@@ -76,14 +76,14 @@
     {
       "id": "usdm-tx",
       "kind": "drought",
-      "level": "elevated",
+      "level": "low",
       "title": {
-        "en": "Drought still covers part of Texas",
-        "es": "La sequía sigue cubriendo parte de Texas"
+        "en": "Drought covers part of Texas",
+        "es": "La sequía cubre parte de Texas"
       },
       "body": {
-        "en": "On the Dec 1 map, about 38 percent of Texas is in moderate drought or worse, 14 percent in severe drought or worse and 5 percent in extreme drought or worse. Slightly more than the week before.",
-        "es": "En el mapa del 1 de diciembre, cerca del 38 por ciento de Texas está en sequía moderada o peor, 14 por ciento en sequía severa o peor y 5 por ciento en sequía extrema o peor. Un poco más que la semana anterior."
+        "en": "The latest Drought Monitor map shows about 38 percent of Texas in drought, with about 14 percent in severe drought or worse and about 5 percent in extreme drought or worse. That is up slightly from a week earlier.",
+        "es": "El mapa más reciente del Monitor de Sequía muestra cerca de 38 por ciento de Texas en sequía, cerca de 14 por ciento en sequía severa o peor y cerca de 5 por ciento en sequía extrema o peor. Es un poco más que hace una semana."
       },
       "window": {
         "start": "2026-12-01T12:00:00Z",

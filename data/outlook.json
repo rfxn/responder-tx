@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-06T02:41:36Z",
-  "validUntil": "2026-12-06T06:41:36Z",
+  "generated": "2026-12-06T03:41:39Z",
+  "validUntil": "2026-12-06T07:41:39Z",
   "author": "steward",
   "headline": {
-    "en": "Severe storms, with tornadoes possible, threaten parts of North Texas Saturday night, and South Texas turns dry and breezy Sunday afternoon.",
-    "es": "Tormentas severas, con posibles tornados, amenazan partes del norte de Texas el sábado por la noche, y el sur de Texas estará seco y con viento el domingo por la tarde."
+    "en": "Severe storms with a tornado threat in North Texas tonight, then a dry, breezy Sunday in South Texas",
+    "es": "Tormentas fuertes con amenaza de tornados en el norte de Texas esta noche, y luego un domingo seco y ventoso en el sur de Texas"
   },
   "items": [
     {
@@ -12,12 +12,12 @@
       "kind": "rain",
       "level": "low",
       "title": {
-        "en": "Marginal flash flood risk: Red River Valley, Rolling Plains",
-        "es": "Riesgo marginal de inundación repentina: Red River Valley y Rolling Plains"
+        "en": "Heavy rain possible tonight in Northwest Texas",
+        "es": "Posible lluvia fuerte esta noche en el noroeste de Texas"
       },
       "body": {
-        "en": "Saturday night, there is a marginal (low) risk of excessive rain in parts of the Red River Valley and into the Rolling Plains of Northwest Texas.",
-        "es": "El sábado por la noche hay un riesgo marginal (bajo) de lluvia excesiva en partes del valle del Red River y hasta las Rolling Plains del noroeste de Texas."
+        "en": "A Marginal risk of excessive rainfall now covers the Red River Valley and the Rolling Plains of Northwest Texas through early Sunday. Storms there could bring isolated flooding. The area was extended west on the latest data.",
+        "es": "Un riesgo Marginal de lluvia excesiva cubre ahora el valle del Río Rojo y las Rolling Plains del noroeste de Texas hasta la madrugada del domingo. Las tormentas podrían causar inundaciones aisladas. El área se amplió al oeste con los datos más recientes."
       },
       "window": {
         "start": "2026-12-06T01:00:00Z",
@@ -34,12 +34,12 @@
       "kind": "severe",
       "level": "elevated",
       "title": {
-        "en": "Severe storms and tornadoes Saturday night",
-        "es": "Tormentas severas y tornados el sábado por la noche"
+        "en": "Severe storms and tornadoes this evening in North Texas",
+        "es": "Tormentas fuertes y tornados esta noche en el norte de Texas"
       },
       "body": {
-        "en": "Enhanced risk in parts of the region. Tornadoes, a couple possibly strong, are a top concern from parts of North Texas into Oklahoma and Arkansas. Large hail and damaging winds are also threats in the wider area.",
-        "es": "Riesgo aumentado en partes de la región. Los tornados, un par posiblemente fuertes, preocupan más desde partes del norte de Texas hasta Oklahoma y Arkansas. En la zona amplia también puede haber granizo grande y vientos dañinos."
+        "en": "An Enhanced risk of severe storms is in place tonight. Tornadoes, large hail and damaging winds are likely, and the greatest tornado threat includes North Texas. A couple of tornadoes could be strong. Storms move east overnight.",
+        "es": "Hay un riesgo Mejorado (Enhanced) de tormentas fuertes esta noche. Se esperan tornados, granizo grande y vientos dañinos, y la mayor amenaza de tornados incluye el norte de Texas. Un par de tornados podrían ser fuertes. Las tormentas avanzan al este durante la noche."
       },
       "window": {
         "start": "2026-12-06T01:00:00Z",
@@ -54,14 +54,14 @@
     {
       "id": "spc-fire-d2",
       "kind": "fire",
-      "level": "none",
+      "level": "low",
       "title": {
-        "en": "Dry, breezy South Texas Sunday, no critical fire areas",
-        "es": "Sur de Texas seco y ventoso el domingo, sin zonas críticas de incendio"
+        "en": "Dry, breezy Sunday afternoon in South Texas",
+        "es": "Tarde de domingo seca y ventosa en el sur de Texas"
       },
       "body": {
-        "en": "Northwest winds of 15 to 25 mph and humidity of 20 to 25%, below 20% near the Rio Grande, are expected Sunday afternoon. Marginal fuels limit the fire threat, and no critical areas are outlined.",
-        "es": "El domingo por la tarde se esperan vientos del noroeste de 15 a 25 mph y humedad de 20 a 25%, menos de 20% cerca del Río Grande. El combustible marginal limita la amenaza de incendios y no hay zonas críticas marcadas."
+        "en": "Northwest winds of 15 to 25 mph and humidity of 20 to 25 percent are expected Sunday afternoon across South Texas, below 20 percent near the Rio Grande. No critical fire area is forecast because fuels are marginal.",
+        "es": "Se esperan vientos del noroeste de 15 a 25 mph y humedad de 20 a 25 por ciento el domingo por la tarde en el sur de Texas, menos de 20 por ciento cerca del Río Grande. No se pronostica un área crítica de incendios porque la vegetación es marginal."
       },
       "window": {
         "start": "2026-12-06T12:00:00Z",
@@ -78,12 +78,12 @@
       "kind": "drought",
       "level": "elevated",
       "title": {
-        "en": "Drought continues in parts of Texas",
-        "es": "La sequía continúa en partes de Texas"
+        "en": "Drought still covers part of Texas",
+        "es": "La sequía sigue cubriendo parte de Texas"
       },
       "body": {
-        "en": "As of December 1, 37.61% of Texas was in drought (D1 to D4), including 5.36% in extreme or exceptional drought. Another 21.18% was abnormally dry.",
-        "es": "Al 1 de diciembre, el 37.61% de Texas estaba en sequía (D1 a D4), incluido un 5.36% en sequía extrema o excepcional. Otro 21.18% estaba anormalmente seco."
+        "en": "On the Dec 1 map, about 38 percent of Texas is in moderate drought or worse, 14 percent in severe drought or worse and 5 percent in extreme drought or worse. Slightly more than the week before.",
+        "es": "En el mapa del 1 de diciembre, cerca del 38 por ciento de Texas está en sequía moderada o peor, 14 por ciento en sequía severa o peor y 5 por ciento en sequía extrema o peor. Un poco más que la semana anterior."
       },
       "window": {
         "start": "2026-12-01T12:00:00Z",

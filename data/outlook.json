@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-06T16:11:40Z",
-  "validUntil": "2026-12-06T20:11:40Z",
+  "generated": "2026-12-06T20:41:41Z",
+  "validUntil": "2026-12-07T11:41:41Z",
   "author": "steward",
   "headline": {
-    "en": "Quiet days ahead for Texas: no flash flood risk Monday and Tuesday, dry breezy winds in South Texas today, and drought still covering about 38 percent of the state.",
-    "es": "Días tranquilos por delante en Texas: sin riesgo de inundaciones repentinas el lunes y martes, vientos secos y ráfagas hoy en el sur de Texas, y sequía en cerca del 38 por ciento del estado."
+    "en": "A quiet start to the week for Texas: no heavy rain or severe storms flagged Monday and Tuesday, and mid-December odds lean wetter in much of the state.",
+    "es": "Inicio de semana tranquilo en Texas: no se prevén lluvias fuertes ni tormentas severas el lunes y martes, y a mediados de diciembre las probabilidades favorecen más lluvia en gran parte del estado."
   },
   "items": [
     {
@@ -13,11 +13,11 @@
       "level": "none",
       "title": {
         "en": "No flash flood rain risk Monday and Tuesday",
-        "es": "Sin riesgo de lluvia para inundaciones repentinas el lunes y martes"
+        "es": "Sin riesgo de lluvia con inundaciones repentinas el lunes y martes"
       },
       "body": {
-        "en": "The Weather Prediction Center puts the chance of rain heavy enough to cause flash flooding at under 5 percent across the country Monday and Tuesday, including Texas.",
-        "es": "El Centro de Predicción del Tiempo estima menos de 5 por ciento de probabilidad de lluvia suficiente para causar inundaciones repentinas en todo el país el lunes y martes, incluido Texas."
+        "en": "The national outlook puts the chance of rain heavy enough to cause flash flooding at under 5 percent for Monday and Tuesday, so no risk area is drawn for Texas.",
+        "es": "El pronóstico nacional pone la probabilidad de lluvia lo bastante fuerte para causar inundaciones repentinas en menos de 5 por ciento el lunes y martes, así que no hay zona de riesgo en Texas."
       },
       "window": {
         "start": "2026-12-07T12:00:00Z",
@@ -27,7 +27,29 @@
         "name": "NWS Weather Prediction Center",
         "url": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=qpferd"
       },
-      "issued": "2026-12-06T16:00:00Z"
+      "issued": "2026-12-06T19:51:00Z"
+    },
+    {
+      "id": "cpc-6-14-rain",
+      "kind": "rain",
+      "level": "low",
+      "title": {
+        "en": "Odds favor a wetter than normal mid-December in north and south Texas",
+        "es": "Las probabilidades favorecen más lluvia de lo normal a mediados de diciembre en el norte y sur de Texas"
+      },
+      "body": {
+        "en": "For December 12 to 16, odds favor above normal rain in North and South Texas, and below normal rain in West Texas. Temperatures are expected near normal. This is a tilt in the odds, not a forecast of a storm.",
+        "es": "Del 12 al 16 de diciembre, las probabilidades favorecen más lluvia de lo normal en el norte y sur de Texas, y menos de lo normal en el oeste. Se esperan temperaturas cerca de lo normal. Es una tendencia, no un pronóstico de tormenta."
+      },
+      "window": {
+        "start": "2026-12-12T06:00:00Z",
+        "end": "2026-12-17T06:00:00Z"
+      },
+      "source": {
+        "name": "NWS Climate Prediction Center",
+        "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
+      },
+      "issued": "2026-12-06T20:00:00Z"
     },
     {
       "id": "spc-d3",
@@ -38,8 +60,8 @@
         "es": "No se esperan tormentas eléctricas el martes"
       },
       "body": {
-        "en": "Thunderstorms are not expected in the country Tuesday. Early Wednesday, low showers may form along the Texas coast, with at most a flash or two of lightning.",
-        "es": "No se esperan tormentas eléctricas en el país el martes. Temprano el miércoles podrían formarse chubascos bajos en la costa de Texas, con a lo más uno o dos relámpagos."
+        "en": "Thunderstorms are not expected anywhere in the continental U.S. on Tuesday, including Texas, as high pressure covers the Plains and the East.",
+        "es": "No se esperan tormentas eléctricas en ninguna parte de los Estados Unidos continentales el martes, incluido Texas, porque una zona de alta presión cubre las Planicies y el Este."
       },
       "window": {
         "start": "2026-12-08T12:00:00Z",
@@ -49,41 +71,41 @@
         "name": "NWS Storm Prediction Center",
         "url": "https://www.spc.noaa.gov/products/outlook/day3otlk.html"
       },
-      "issued": "2026-12-06T08:14:00Z"
+      "issued": "2026-12-06T17:58:00Z"
     },
     {
       "id": "spc-fire-d1",
       "kind": "fire",
-      "level": "none",
+      "level": "low",
       "title": {
-        "en": "Dry, breezy afternoon in South Texas, no critical fire area",
-        "es": "Tarde seca y con viento en el sur de Texas, sin área crítica de incendios"
+        "en": "Dry, breezy afternoon in South Texas",
+        "es": "Tarde seca y con viento en el sur de Texas"
       },
       "body": {
-        "en": "Behind a cold front, northwest winds of 15 to 25 mph and humidity of 20 to 25 percent are expected this afternoon in South Texas, mainly along the Rio Grande. Sparse fuels limit most fire concerns.",
-        "es": "Detrás de un frente frío, se esperan vientos del noroeste de 15 a 25 mph y humedad de 20 a 25 por ciento esta tarde en el sur de Texas, sobre todo a lo largo del Río Grande. Los combustibles escasos limitan la mayor parte del riesgo de incendio."
+        "en": "Behind a cold front, northwest winds of 15 to 25 mph and humidity of 20 to 25 percent are expected across much of South Texas this afternoon, mainly along the Rio Grande. Marginal fuels limit most fire concerns.",
+        "es": "Detrás de un frente frío se esperan vientos del noroeste de 15 a 25 mph y humedad de 20 a 25 por ciento en gran parte del sur de Texas esta tarde, sobre todo junto al Río Grande. Los combustibles limitados reducen el riesgo."
       },
       "window": {
-        "start": "2026-12-06T12:00:00Z",
+        "start": "2026-12-06T17:00:00Z",
         "end": "2026-12-07T12:00:00Z"
       },
       "source": {
         "name": "NWS Storm Prediction Center",
         "url": "https://www.spc.noaa.gov/products/fire_wx/fwdy1.html"
       },
-      "issued": "2026-12-06T07:23:00Z"
+      "issued": "2026-12-06T16:33:00Z"
     },
     {
       "id": "usdm-tx",
       "kind": "drought",
       "level": "low",
       "title": {
-        "en": "Drought covers about 38 percent of Texas",
-        "es": "La sequía cubre cerca del 38 por ciento de Texas"
+        "en": "About 38 percent of Texas in drought",
+        "es": "Cerca del 38 por ciento de Texas en sequía"
       },
       "body": {
-        "en": "About 38 percent of Texas is in drought and about 14 percent is in severe drought or worse, including about 5 percent in extreme drought. Both shares are slightly up from a week earlier.",
-        "es": "Cerca del 38 por ciento de Texas está en sequía y cerca del 14 por ciento en sequía severa o peor, incluyendo cerca del 5 por ciento en sequía extrema. Ambas cifras subieron un poco respecto a la semana anterior."
+        "en": "The latest Drought Monitor map shows 37.6 percent of Texas in moderate drought or worse, 13.7 percent in severe drought or worse, and 5.4 percent in extreme drought or worse. Little changed from the week before.",
+        "es": "El mapa más reciente muestra 37.6 por ciento de Texas en sequía moderada o peor, 13.7 por ciento en sequía severa o peor y 5.4 por ciento en sequía extrema o peor. Casi sin cambios frente a la semana anterior."
       },
       "window": {
         "start": "2026-12-01T12:00:00Z",

@@ -1,17 +1,15 @@
 {
- "generated": "2026-12-06T05:40:57Z",
+ "generated": "2026-12-06T06:42:19Z",
  "mode": "adverse",
  "intervalMin": 60,
  "since": "2026-12-05T15:38:06Z",
- "nextDueBy": "2026-12-06T06:38:00Z",
+ "nextDueBy": "2026-12-06T07:38:01Z",
  "reasons": [
-  "Gauges forecast in moderate flood (1)"
+  "Alerts active in the last 6 hours"
  ],
  "reasonCodes": [
   {
-   "code": "gauges",
-   "n": 1,
-   "forecast": true
+   "code": "recent"
   }
  ]
 }

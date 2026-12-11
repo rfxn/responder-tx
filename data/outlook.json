@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-11T01:41:40Z",
-  "validUntil": "2026-12-11T05:41:40Z",
+  "generated": "2026-12-11T06:11:47Z",
+  "validUntil": "2026-12-11T21:11:47Z",
   "author": "steward",
   "headline": {
-    "en": "Dry, breezy weather Friday brings some fire risk to parts of Texas, then storms on Saturday could bring isolated flooding and severe weather near the Upper Texas Coast.",
-    "es": "El tiempo seco y ventoso del viernes trae algo de riesgo de incendios a partes de Texas; el sábado, las tormentas podrían causar inundaciones aisladas y tiempo severo cerca de la costa alta de Texas."
+    "en": "Friday turns warmer and breezy with some fire danger, then Saturday brings rain and thunderstorms to East Texas, with a low risk of flooding and severe storms near the upper coast.",
+    "es": "El viernes será más cálido y ventoso con cierto peligro de incendios; el sábado llegan lluvias y tormentas al este de Texas, con riesgo bajo de inundaciones y tormentas severas cerca de la costa norte."
   },
   "items": [
     {
@@ -12,12 +12,12 @@
       "kind": "rain",
       "level": "low",
       "title": {
-        "en": "Isolated flooding possible Saturday in Southeast Texas",
-        "es": "Posibles inundaciones aisladas el sábado en el sureste de Texas"
+        "en": "Low flood risk: Upper Coast and I-10, Saturday",
+        "es": "Riesgo bajo de inundación: costa norte e I-10, sábado"
       },
       "body": {
-        "en": "Marginal (low) risk of flooding rain Saturday to early Sunday on the Upper Texas Coast, from Galveston Bay toward Sabine Pass and the I-10 corridor. City areas along I-10 have the greatest flooding concern.",
-        "es": "Riesgo marginal (bajo) de lluvias que inunden, del sábado a temprano el domingo, en la costa alta, de la bahía de Galveston a Sabine Pass y el corredor de la I-10. Las zonas urbanas de la I-10 son las más preocupantes."
+        "en": "Marginal risk of excessive rain Saturday into early Sunday from the Upper Texas Coast through the I-10 corridor. City areas along I-10 have the greatest flooding concern. Some uncertainty remains.",
+        "es": "Riesgo marginal de lluvia excesiva del sábado a la madrugada del domingo, de la costa norte de Texas al corredor I-10. Las zonas urbanas junto a la I-10 son las más preocupantes. Aún hay incertidumbre."
       },
       "window": {
         "start": "2026-12-12T12:00:00Z",
@@ -34,12 +34,12 @@
       "kind": "severe",
       "level": "low",
       "title": {
-        "en": "A few severe storms possible on the Upper Texas Coast Saturday",
-        "es": "Posibles tormentas severas aisladas el sábado en la costa alta"
+        "en": "Isolated severe storms: upper coast, Saturday",
+        "es": "Tormentas severas aisladas: costa norte, sábado"
       },
       "body": {
-        "en": "Marginal (low) risk Saturday afternoon and evening. Storms near the coast have the best chance to rotate, with a low tornado chance only if the air warms enough. Some stronger storms may produce hail.",
-        "es": "Riesgo marginal (bajo) el sábado por la tarde y noche. Las tormentas cerca de la costa podrían girar más, con baja probabilidad de tornado solo si el aire se calienta lo suficiente. Las más fuertes podrían traer granizo."
+        "en": "Marginal risk along the upper Texas coast Saturday afternoon and evening. Stronger storms may bring small severe hail. A tornado chance is low and depends on enough warming near the ground.",
+        "es": "Riesgo marginal en la costa norte de Texas el sábado por la tarde y noche. Las tormentas más fuertes podrían traer granizo severo pequeño. La posibilidad de tornado es baja y depende de que suba la temperatura."
       },
       "window": {
         "start": "2026-12-12T12:00:00Z",
@@ -52,16 +52,16 @@
       "issued": "2026-12-10T19:22:00Z"
     },
     {
-      "id": "tfs-fire-fri-sat",
+      "id": "tfs-fire",
       "kind": "fire",
       "level": "elevated",
       "title": {
-        "en": "Dry, breezy fire weather Friday, some lingering Saturday",
-        "es": "Tiempo seco y ventoso para incendios el viernes y algo el sábado"
+        "en": "Fire potential Friday and Saturday",
+        "es": "Potencial de incendios viernes y sábado"
       },
       "body": {
-        "en": "Friday: low to moderate fire start potential in East Texas, low in freeze cured grass in the High Plains, Rolling Plains and Cross Timbers. Saturday: low in the Rolling Plains. No large, hard to control fires expected.",
-        "es": "Viernes: potencial de bajo a moderado de incendios en el este de Texas y bajo en pastos secados por heladas en High Plains, Rolling Plains y Cross Timbers. Sábado: bajo en Rolling Plains. No se esperan incendios grandes difíciles."
+        "en": "Friday: low to moderate potential in East Texas; low in the High Plains, Rolling Plains and Cross Timbers. Saturday: low in the Rolling Plains. No large, hard to control fires expected.",
+        "es": "Viernes: potencial bajo a moderado en el este de Texas; bajo en High Plains, Rolling Plains y Cross Timbers. Sábado: bajo en Rolling Plains. No se esperan incendios grandes y difíciles de controlar."
       },
       "window": {
         "start": "2026-12-11T06:00:00Z",
@@ -74,16 +74,16 @@
       "issued": "2026-12-07T18:51:44Z"
     },
     {
-      "id": "cpc-6-14-rain",
-      "kind": "rain",
+      "id": "cpc-6-14",
+      "kind": "temperature",
       "level": "low",
       "title": {
-        "en": "Odds favor a wetter, warmer stretch Dec. 16 to 24",
-        "es": "Se favorece un periodo más lluvioso y cálido del 16 al 24 de dic."
+        "en": "Dec 16 to 24: odds favor warmer and wetter",
+        "es": "Del 16 al 24 de dic.: favorecido más cálido y lluvioso"
       },
       "body": {
-        "en": "Odds favor above normal rainfall and above normal temperatures across North, South and West Texas from Dec. 16 through Dec. 24. This is a tilt in the odds, not a forecast of specific storms.",
-        "es": "Se favorecen lluvias y temperaturas por encima de lo normal en el norte, sur y oeste de Texas del 16 al 24 de diciembre. Es una inclinación en las probabilidades, no un pronóstico de tormentas específicas."
+        "en": "Odds favor above normal temperatures and above normal precipitation across Texas from December 16 through 24. This is a tilt in the odds, not a forecast of any particular storm.",
+        "es": "Las probabilidades favorecen temperaturas y precipitación por encima de lo normal en Texas del 16 al 24 de diciembre. Es una inclinación en las probabilidades, no el pronóstico de una tormenta específica."
       },
       "window": {
         "start": "2026-12-16T06:00:00Z",
@@ -100,12 +100,12 @@
       "kind": "drought",
       "level": "elevated",
       "title": {
-        "en": "Drought persists in parts of Texas",
-        "es": "La sequía persiste en partes de Texas"
+        "en": "Drought covers over a third of Texas",
+        "es": "La sequía cubre más de un tercio de Texas"
       },
       "body": {
-        "en": "About 36% of Texas is in drought, including about 13% in severe or worse and 4% in extreme or exceptional drought. Severe or worse drought shrank slightly from the week before.",
-        "es": "Cerca del 36% de Texas está en sequía, incluido un 13% en sequía severa o peor y un 4% en extrema o excepcional. La sequía severa o peor disminuyó un poco respecto a la semana anterior."
+        "en": "About 36% of Texas is in drought, including 13% in severe or worse and 4% in extreme or exceptional. Overall drought area eased slightly from last week, but the exceptional area grew a little.",
+        "es": "Cerca del 36% de Texas está en sequía, incluido 13% en nivel severo o peor y 4% en extremo o excepcional. El área total en sequía bajó un poco desde la semana pasada, pero la excepcional creció algo."
       },
       "window": {
         "start": "2026-12-08T12:00:00Z",
@@ -116,6 +116,28 @@
         "url": "https://droughtmonitor.unl.edu/CurrentMap/StateDroughtMonitor.aspx?TX"
       },
       "issued": "2026-12-08T12:00:00Z"
+    },
+    {
+      "id": "spc-d1",
+      "kind": "severe",
+      "level": "none",
+      "title": {
+        "en": "No severe storms expected Friday",
+        "es": "No se esperan tormentas severas el viernes"
+      },
+      "body": {
+        "en": "Severe thunderstorms are not expected Friday or Friday night. A few thunderstorms are possible over parts of South Texas Friday night into early Saturday.",
+        "es": "No se esperan tormentas severas el viernes ni el viernes por la noche. Son posibles algunas tormentas eléctricas en partes del sur de Texas del viernes en la noche a la madrugada del sábado."
+      },
+      "window": {
+        "start": "2026-12-11T12:00:00Z",
+        "end": "2026-12-12T12:00:00Z"
+      },
+      "source": {
+        "name": "NWS Storm Prediction Center",
+        "url": "https://www.spc.noaa.gov/products/outlook/day1otlk.html"
+      },
+      "issued": "2026-12-11T05:25:00Z"
     }
   ]
 }

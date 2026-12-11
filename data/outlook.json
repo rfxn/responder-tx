@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-10T21:11:44Z",
-  "validUntil": "2026-12-11T01:11:44Z",
+  "generated": "2026-12-11T01:41:40Z",
+  "validUntil": "2026-12-11T05:41:40Z",
   "author": "steward",
   "headline": {
-    "en": "Dry, breezy weather brings some grass fire concern Friday, then rain and storms are expected Saturday, with a low flood and severe storm risk toward the Upper Texas coast.",
-    "es": "El tiempo seco y con brisa trae cierto riesgo de incendios de pasto el viernes; el sábado se esperan lluvias y tormentas, con riesgo bajo de inundación y tiempo severo hacia la costa alta de Texas."
+    "en": "Dry, breezy weather Friday brings some fire risk to parts of Texas, then storms on Saturday could bring isolated flooding and severe weather near the Upper Texas Coast.",
+    "es": "El tiempo seco y ventoso del viernes trae algo de riesgo de incendios a partes de Texas; el sábado, las tormentas podrían causar inundaciones aisladas y tiempo severo cerca de la costa alta de Texas."
   },
   "items": [
     {
@@ -12,12 +12,12 @@
       "kind": "rain",
       "level": "low",
       "title": {
-        "en": "Low flash flood risk Saturday on the Upper Texas coast",
-        "es": "Riesgo bajo de inundaciones repentinas el sábado en la costa alta de Texas"
+        "en": "Isolated flooding possible Saturday in Southeast Texas",
+        "es": "Posibles inundaciones aisladas el sábado en el sureste de Texas"
       },
       "body": {
-        "en": "Marginal risk of excessive rain from Saturday into early Sunday. Storms may develop from Galveston Bay toward Sabine Pass. Urban areas along I-10 have the greatest flooding concern. Details are still uncertain.",
-        "es": "Riesgo marginal de lluvia excesiva del sábado al domingo temprano. Podrían formarse tormentas de la bahía de Galveston hacia Sabine Pass. Las zonas urbanas junto a la I-10 preocupan más por inundación. Aún hay dudas."
+        "en": "Marginal (low) risk of flooding rain Saturday to early Sunday on the Upper Texas Coast, from Galveston Bay toward Sabine Pass and the I-10 corridor. City areas along I-10 have the greatest flooding concern.",
+        "es": "Riesgo marginal (bajo) de lluvias que inunden, del sábado a temprano el domingo, en la costa alta, de la bahía de Galveston a Sabine Pass y el corredor de la I-10. Las zonas urbanas de la I-10 son las más preocupantes."
       },
       "window": {
         "start": "2026-12-12T12:00:00Z",
@@ -27,19 +27,19 @@
         "name": "NWS Weather Prediction Center",
         "url": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=qpferd"
       },
-      "issued": "2026-12-10T19:44:00Z"
+      "issued": "2026-12-11T00:08:00Z"
     },
     {
       "id": "spc-d3",
       "kind": "severe",
       "level": "low",
       "title": {
-        "en": "Isolated severe storms possible Saturday on the Upper Texas coast",
-        "es": "Posibles tormentas severas aisladas el sábado en la costa alta de Texas"
+        "en": "A few severe storms possible on the Upper Texas Coast Saturday",
+        "es": "Posibles tormentas severas aisladas el sábado en la costa alta"
       },
       "body": {
-        "en": "Marginal risk Saturday afternoon and evening. Storms near the coast have the best chance to rotate, with a low tornado chance only if the air warms enough. Some stronger cells farther inland may produce marginal hail.",
-        "es": "Riesgo marginal el sábado por la tarde y noche. Las tormentas cerca de la costa podrían rotar más, con baja probabilidad de tornado solo si el aire se calienta lo suficiente. Algunas más fuertes podrían dar granizo marginal."
+        "en": "Marginal (low) risk Saturday afternoon and evening. Storms near the coast have the best chance to rotate, with a low tornado chance only if the air warms enough. Some stronger storms may produce hail.",
+        "es": "Riesgo marginal (bajo) el sábado por la tarde y noche. Las tormentas cerca de la costa podrían girar más, con baja probabilidad de tornado solo si el aire se calienta lo suficiente. Las más fuertes podrían traer granizo."
       },
       "window": {
         "start": "2026-12-12T12:00:00Z",
@@ -52,19 +52,19 @@
       "issued": "2026-12-10T19:22:00Z"
     },
     {
-      "id": "tfs-fire-week",
+      "id": "tfs-fire-fri-sat",
       "kind": "fire",
       "level": "elevated",
       "title": {
-        "en": "Dry, breezy conditions raise fire potential through Saturday",
-        "es": "Tiempo seco y con brisa eleva el potencial de incendios hasta el sábado"
+        "en": "Dry, breezy fire weather Friday, some lingering Saturday",
+        "es": "Tiempo seco y ventoso para incendios el viernes y algo el sábado"
       },
       "body": {
-        "en": "Friday: low to moderate fire potential in East Texas, low in freeze cured grass in the High Plains, Rolling Plains and Cross Timbers. Saturday: low in the Rolling Plains. No large, hard to control fires are expected.",
-        "es": "Viernes: potencial bajo a moderado en el este de Texas y bajo en pasto curado por heladas en High Plains, Rolling Plains y Cross Timbers. Sábado: bajo en Rolling Plains. No se esperan incendios grandes difíciles de controlar."
+        "en": "Friday: low to moderate fire start potential in East Texas, low in freeze cured grass in the High Plains, Rolling Plains and Cross Timbers. Saturday: low in the Rolling Plains. No large, hard to control fires expected.",
+        "es": "Viernes: potencial de bajo a moderado de incendios en el este de Texas y bajo en pastos secados por heladas en High Plains, Rolling Plains y Cross Timbers. Sábado: bajo en Rolling Plains. No se esperan incendios grandes difíciles."
       },
       "window": {
-        "start": "2026-12-10T06:00:00Z",
+        "start": "2026-12-11T06:00:00Z",
         "end": "2026-12-13T06:00:00Z"
       },
       "source": {
@@ -78,12 +78,12 @@
       "kind": "rain",
       "level": "low",
       "title": {
-        "en": "Odds favor a wetter and warmer than normal Dec. 16 to 24",
-        "es": "Se favorece un periodo más húmedo y cálido de lo normal del 16 al 24 de dic."
+        "en": "Odds favor a wetter, warmer stretch Dec. 16 to 24",
+        "es": "Se favorece un periodo más lluvioso y cálido del 16 al 24 de dic."
       },
       "body": {
-        "en": "For North, South and West Texas, odds favor above normal rainfall and temperatures from Dec. 16 to 24. This is a tilt in the odds, not a forecast of any particular storm.",
-        "es": "Para el norte, sur y oeste de Texas, se favorecen lluvias y temperaturas arriba de lo normal del 16 al 24 de diciembre. Es una inclinación en las probabilidades, no el pronóstico de una tormenta específica."
+        "en": "Odds favor above normal rainfall and above normal temperatures across North, South and West Texas from Dec. 16 through Dec. 24. This is a tilt in the odds, not a forecast of specific storms.",
+        "es": "Se favorecen lluvias y temperaturas por encima de lo normal en el norte, sur y oeste de Texas del 16 al 24 de diciembre. Es una inclinación en las probabilidades, no un pronóstico de tormentas específicas."
       },
       "window": {
         "start": "2026-12-16T06:00:00Z",
@@ -100,12 +100,12 @@
       "kind": "drought",
       "level": "elevated",
       "title": {
-        "en": "Drought covers about 36 percent of Texas",
-        "es": "La sequía cubre cerca del 36 por ciento de Texas"
+        "en": "Drought persists in parts of Texas",
+        "es": "La sequía persiste en partes de Texas"
       },
       "body": {
-        "en": "About 13 percent of the state is in severe drought or worse, including about 4 percent in extreme or exceptional drought. Overall drought coverage eased slightly from the week before.",
-        "es": "Cerca del 13 por ciento del estado está en sequía severa o peor, incluido un 4 por ciento en sequía extrema o excepcional. La extensión total de la sequía bajó un poco respecto a la semana anterior."
+        "en": "About 36% of Texas is in drought, including about 13% in severe or worse and 4% in extreme or exceptional drought. Severe or worse drought shrank slightly from the week before.",
+        "es": "Cerca del 36% de Texas está en sequía, incluido un 13% en sequía severa o peor y un 4% en extrema o excepcional. La sequía severa o peor disminuyó un poco respecto a la semana anterior."
       },
       "window": {
         "start": "2026-12-08T12:00:00Z",

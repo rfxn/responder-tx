@@ -1,67 +1,45 @@
 {
-  "generated": "2026-12-11T18:11:52Z",
-  "validUntil": "2026-12-12T09:11:52Z",
+  "generated": "2026-12-12T06:11:48Z",
+  "validUntil": "2026-12-12T21:11:48Z",
   "author": "steward",
   "headline": {
-    "en": "Showers and a few thunderstorms along the Texas coast Saturday and Sunday as a cold front crosses the state, with a wetter and warmer than normal tilt next week.",
-    "es": "Aguaceros y algunas tormentas en la costa de Texas el sábado y el domingo mientras un frente frío cruza el estado, con tendencia a más lluvia y más calor de lo normal la próxima semana."
+    "en": "Isolated severe storms are possible in Southeast Texas Saturday into Saturday night, and a few strong storms may affect eastern Texas Sunday.",
+    "es": "Son posibles tormentas severas aisladas en el sureste de Texas el sábado y sábado por la noche, y algunas tormentas fuertes podrían afectar el este de Texas el domingo."
   },
   "items": [
-    {
-      "id": "wpc-ero-d2",
-      "kind": "rain",
-      "level": "low",
-      "title": {
-        "en": "Heavy rain possible along the Texas coast Saturday",
-        "es": "Lluvia fuerte posible en la costa de Texas el sábado"
-      },
-      "body": {
-        "en": "Marginal risk of excessive rainfall from eastern Texas to Alabama. Showers and storms with locally heavy rain Saturday into early Sunday, strongest along or just south of the coast, possible north to Interstate 10.",
-        "es": "Riesgo marginal de lluvia excesiva del este de Texas a Alabama. Aguaceros y tormentas con lluvia fuerte local de sábado a temprano el domingo, más fuertes en la costa o al sur, y posibles hasta la Interestatal 10."
-      },
-      "window": {
-        "start": "2026-12-12T12:00:00Z",
-        "end": "2026-12-13T12:00:00Z"
-      },
-      "source": {
-        "name": "NWS Weather Prediction Center",
-        "url": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=qpferd"
-      },
-      "issued": "2026-12-11T15:41:00Z"
-    },
     {
       "id": "cpc-6-14-rain",
       "kind": "rain",
       "level": "low",
       "title": {
-        "en": "Odds favor a wetter and warmer than normal pattern",
-        "es": "Probable patrón más húmedo y cálido de lo normal"
+        "en": "Wetter than normal odds, Dec. 17 to 25",
+        "es": "Probabilidad de más lluvia de lo normal, 17 al 25 de dic."
       },
       "body": {
-        "en": "From Dec 16 to 24, odds favor above normal rain and above normal temperatures across North, South and West Texas. Confidence in rain east of the Rockies is lower, since storm tracks vary among models.",
-        "es": "Del 16 al 24 de diciembre, lo más probable es más lluvia y temperaturas más altas de lo normal en el norte, sur y oeste de Texas. La confianza en la lluvia es menor, pues las trayectorias de las tormentas varían entre modelos."
+        "en": "Odds favor above normal rain in North and South Texas Dec. 17 to 21 and across Texas Dec. 19 to 25, with a weaker tilt in the Rio Grande Valley. Confidence is lower for the later period.",
+        "es": "Se favorece lluvia sobre lo normal en el norte y sur de Texas del 17 al 21 y en todo Texas del 19 al 25 de dic., con menor inclinación en el Valle del Río Grande. Hay menos certeza en el segundo periodo."
       },
       "window": {
-        "start": "2026-12-16T06:00:00Z",
-        "end": "2026-12-25T06:00:00Z"
+        "start": "2026-12-17T06:00:00Z",
+        "end": "2026-12-26T06:00:00Z"
       },
       "source": {
         "name": "NWS Climate Prediction Center",
         "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
       },
-      "issued": "2026-12-10T20:00:00Z"
+      "issued": "2026-12-11T20:00:00Z"
     },
     {
-      "id": "spc-d2",
+      "id": "spc-d1",
       "kind": "severe",
       "level": "low",
       "title": {
-        "en": "Isolated severe storms possible in Southeast Texas Saturday",
-        "es": "Tormentas fuertes aisladas posibles en el sureste de Texas el sábado"
+        "en": "Isolated severe storms Saturday in Southeast Texas",
+        "es": "Tormentas severas aisladas el sábado en el sureste de Texas"
       },
       "body": {
-        "en": "Marginal risk from Southeast Texas into Louisiana Saturday afternoon and evening. Small hail is possible early; later storms near the upper Texas coast may bring damaging gusts or a tornado.",
-        "es": "Riesgo marginal del sureste de Texas a Luisiana el sábado por la tarde y noche. Puede caer granizo pequeño temprano; más tarde, tormentas cerca de la costa alta de Texas podrían traer ráfagas dañinas o un tornado."
+        "en": "Marginal risk Saturday afternoon and night. Large hail, damaging wind and a tornado threat are possible, though storm coverage is uncertain. Hail may occur again late Saturday night into early Sunday.",
+        "es": "Riesgo marginal el sábado por la tarde y noche. Son posibles granizo grande, vientos dañinos y tornados, aunque no es seguro cuántas tormentas habrá. Podría volver a granizar tarde el sábado y temprano el domingo."
       },
       "window": {
         "start": "2026-12-12T12:00:00Z",
@@ -69,21 +47,21 @@
       },
       "source": {
         "name": "NWS Storm Prediction Center",
-        "url": "https://www.spc.noaa.gov/products/outlook/day2otlk.html"
+        "url": "https://www.spc.noaa.gov/products/outlook/day1otlk.html"
       },
-      "issued": "2026-12-11T17:17:00Z"
+      "issued": "2026-12-12T05:30:00Z"
     },
     {
       "id": "spc-d3",
       "kind": "severe",
       "level": "low",
       "title": {
-        "en": "Isolated strong storms possible Sunday in Southeast Texas",
-        "es": "Tormentas fuertes aisladas posibles el domingo en el sureste de Texas"
+        "en": "A few strong storms Sunday in eastern Texas",
+        "es": "Algunas tormentas fuertes el domingo en el este de Texas"
       },
       "body": {
-        "en": "Storms along a cold front from Southeast Texas into Louisiana Sunday afternoon and evening may bring strong gusts and isolated large hail. The risk is described as isolated.",
-        "es": "Tormentas a lo largo de un frente frío del sureste de Texas a Luisiana el domingo por la tarde y noche podrían traer ráfagas fuertes y granizo grande aislado. El riesgo se describe como aislado."
+        "en": "Scattered storms may form Sunday afternoon as far west as I-35. A few could produce hail, and severe wind gusts are possible if storms organize. Confidence in how many turn severe is lower.",
+        "es": "El domingo por la tarde podrían formarse tormentas dispersas hasta la I-35 al oeste. Algunas podrían traer granizo, y habría ráfagas severas si se organizan. Hay menos certeza sobre cuántas serán severas."
       },
       "window": {
         "start": "2026-12-13T12:00:00Z",
@@ -93,22 +71,22 @@
         "name": "NWS Storm Prediction Center",
         "url": "https://www.spc.noaa.gov/products/outlook/day3otlk.html"
       },
-      "issued": "2026-12-11T07:52:00Z"
+      "issued": "2026-12-11T19:35:00Z"
     },
     {
-      "id": "tfs-fire",
+      "id": "tfs-fire-weekend",
       "kind": "fire",
       "level": "low",
       "title": {
-        "en": "Brief dry, breezy fire weather, then easing",
-        "es": "Clima de incendios seco y con viento por poco tiempo, luego mejora"
+        "en": "Low fire potential this weekend",
+        "es": "Bajo potencial de incendios este fin de semana"
       },
       "body": {
-        "en": "Friday and Saturday bring low to moderate fire potential in East Texas, the Rolling Plains and Cross Timbers, where wind and dry air meet freeze-cured grass. Low statewide Sunday. No large fires expected.",
-        "es": "El viernes y el sábado hay potencial de incendio bajo a moderado en el este de Texas, las Rolling Plains y Cross Timbers, donde el viento y el aire seco afectan el pasto seco por heladas. Bajo en todo el estado el domingo. No se esperan incendios grandes."
+        "en": "Saturday, wind and dry air support low fire potential in freeze cured grass in the Rolling Plains. Sunday, potential stays limited to low statewide. Large, hard to control fires are not expected.",
+        "es": "El sábado, el viento y el aire seco dan bajo potencial de incendios en pasto curado por heladas en las Rolling Plains. El domingo seguirá limitado a bajo en el estado. No se esperan incendios grandes difíciles de controlar."
       },
       "window": {
-        "start": "2026-12-07T06:00:00Z",
+        "start": "2026-12-12T06:00:00Z",
         "end": "2026-12-14T06:00:00Z"
       },
       "source": {
@@ -118,16 +96,38 @@
       "issued": "2026-12-07T18:51:44Z"
     },
     {
-      "id": "usdm-tx",
-      "kind": "drought",
+      "id": "cpc-6-14-temp",
+      "kind": "temperature",
       "level": "low",
       "title": {
-        "en": "About a third of Texas is in drought",
-        "es": "Cerca de un tercio de Texas está en sequía"
+        "en": "Warmer than normal odds, Dec. 17 to 25",
+        "es": "Probabilidad de temperaturas sobre lo normal, 17 al 25 de dic."
       },
       "body": {
-        "en": "About 36 percent of Texas is in moderate drought or worse, 13 percent in severe drought or worse, and 4 percent in extreme drought or worse. Slightly better than the week before.",
-        "es": "Cerca del 36 por ciento de Texas está en sequía moderada o peor, 13 por ciento en sequía severa o peor y 4 por ciento en sequía extrema o peor. Un poco mejor que la semana anterior."
+        "en": "Odds favor above normal temperatures across Texas from Dec. 17 through Dec. 25.",
+        "es": "Se favorecen temperaturas por encima de lo normal en todo Texas del 17 al 25 de diciembre."
+      },
+      "window": {
+        "start": "2026-12-17T06:00:00Z",
+        "end": "2026-12-26T06:00:00Z"
+      },
+      "source": {
+        "name": "NWS Climate Prediction Center",
+        "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
+      },
+      "issued": "2026-12-11T20:00:00Z"
+    },
+    {
+      "id": "usdm-tx",
+      "kind": "drought",
+      "level": "elevated",
+      "title": {
+        "en": "Drought covers over a third of Texas",
+        "es": "La sequía cubre más de un tercio de Texas"
+      },
+      "body": {
+        "en": "As of Dec. 8, about 36% of Texas is in drought, including about 13% in severe or worse and 4% in extreme or exceptional drought. Drought coverage eased slightly from the week before.",
+        "es": "Al 8 de dic., cerca del 36% de Texas está en sequía, incluido un 13% en sequía severa o peor y un 4% en sequía extrema o excepcional. La cobertura bajó un poco respecto a la semana anterior."
       },
       "window": {
         "start": "2026-12-08T12:00:00Z",

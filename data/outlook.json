@@ -1,23 +1,45 @@
 {
-  "generated": "2026-12-13T23:41:43Z",
-  "validUntil": "2026-12-14T03:41:43Z",
+  "generated": "2026-12-14T00:41:48Z",
+  "validUntil": "2026-12-14T04:41:48Z",
   "author": "steward",
   "headline": {
-    "en": "Strong storms with large hail are possible in Southeast Texas Sunday night, and odds favor a warmer than normal stretch statewide from Saturday, December 19.",
-    "es": "Son posibles tormentas fuertes con granizo grande en el sureste de Texas el domingo por la noche, y hay más probabilidad de calor sobre lo normal en todo el estado desde el sábado 19 de diciembre."
+    "en": "Scattered severe storms with large hail are expected in parts of Southeast Texas tonight, and odds favor a warmer than normal Texas from December 19 to 23.",
+    "es": "Se esperan tormentas severas dispersas con granizo grande en partes del sureste de Texas esta noche, y es probable un Texas más cálido de lo normal del 19 al 23 de diciembre."
   },
   "items": [
+    {
+      "id": "wpc-ero-d1",
+      "kind": "rain",
+      "level": "low",
+      "title": {
+        "en": "East Texas: isolated flash flood not ruled out tonight",
+        "es": "Este de Texas: no se descarta una inundación repentina aislada esta noche"
+      },
+      "body": {
+        "en": "Some spots have had about 1 inch of rain in an hour. An isolated flash flood is possible but unlikely, below the level for a formal risk area. Forecasters are watching.",
+        "es": "Algunos puntos han recibido cerca de 1 pulgada de lluvia en una hora. Una inundación repentina aislada es posible pero poco probable, sin llegar a un área de riesgo formal. Los meteorólogos siguen atentos."
+      },
+      "window": {
+        "start": "2026-12-14T01:00:00Z",
+        "end": "2026-12-14T12:00:00Z"
+      },
+      "source": {
+        "name": "NWS Weather Prediction Center",
+        "url": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=qpferd"
+      },
+      "issued": "2026-12-14T00:35:00Z"
+    },
     {
       "id": "spc-d1",
       "kind": "severe",
       "level": "elevated",
       "title": {
-        "en": "Severe storms in Southeast Texas Sunday night",
-        "es": "Tormentas severas en el sureste de Texas el domingo por la noche"
+        "en": "Severe storms in Southeast Texas tonight",
+        "es": "Tormentas severas en el sureste de Texas esta noche"
       },
       "body": {
-        "en": "Slight Risk: scattered severe storms are expected in parts of Southeast Texas, including parts of the coast. Large hail is the main concern. Storms spread east northeast through the evening.",
-        "es": "Riesgo leve (Slight): se esperan tormentas severas dispersas en partes del sureste de Texas, incluso en partes de la costa. La principal preocupación es el granizo grande. Avanzan al este noreste en la noche."
+        "en": "Slight risk, level 2 of 5, for parts of Southeast Texas, including areas along the coast. Scattered severe storms are expected, with large hail the main concern. Activity moves east northeast through the evening.",
+        "es": "Riesgo leve, nivel 2 de 5, en partes del sureste de Texas, incluidas zonas de la costa. Se esperan tormentas severas dispersas, con granizo grande como principal peligro. Avanzan hacia el este noreste durante la noche."
       },
       "window": {
         "start": "2026-12-13T20:00:00Z",
@@ -39,7 +61,7 @@
       },
       "body": {
         "en": "Odds favor above normal precipitation in North and South Texas December 19 to 23, with West Texas near normal. For December 21 to 27, odds favor above normal precipitation across Texas.",
-        "es": "Se favorece precipitación sobre lo normal en el norte y sur de Texas del 19 al 23 de diciembre, y cerca de lo normal en el oeste. Del 21 al 27, se favorece precipitación sobre lo normal en todo Texas."
+        "es": "Es probable precipitación sobre lo normal en el norte y sur de Texas del 19 al 23 de diciembre, y cerca de lo normal en el oeste. Del 21 al 27 de diciembre, es probable precipitación sobre lo normal en todo Texas."
       },
       "window": {
         "start": "2026-12-19T06:00:00Z",
@@ -57,11 +79,11 @@
       "level": "none",
       "title": {
         "en": "No critical fire weather areas Monday",
-        "es": "Sin áreas críticas de clima de incendios el lunes"
+        "es": "Sin áreas críticas de incendio el lunes"
       },
       "body": {
-        "en": "No critical areas are outlined. Some dry air behind the front may reach the High Plains of West Texas, but moist vegetation should prevent a robust fire weather threat.",
-        "es": "No se marcan áreas críticas. Algo de aire seco detrás del frente podría llegar a las Altas Planicies del oeste de Texas, pero la vegetación húmeda debe impedir una amenaza fuerte de incendios."
+        "en": "Western Texas High Plains may turn dry behind the front Monday, but moist fuels will prevent a robust fire weather threat. No critical areas are outlined.",
+        "es": "Las Altas Planicies del oeste de Texas podrían quedar secas detrás del frente el lunes, pero la vegetación húmeda evitará una amenaza fuerte de incendios. No se marcan áreas críticas."
       },
       "window": {
         "start": "2026-12-14T12:00:00Z",
@@ -79,11 +101,11 @@
       "level": "low",
       "title": {
         "en": "Warmer than normal odds, December 19 to 23",
-        "es": "Probabilidad de calor sobre lo normal, del 19 al 23 de diciembre"
+        "es": "Probabilidad de temperaturas más cálidas, del 19 al 23 de diciembre"
       },
       "body": {
-        "en": "Odds favor above normal temperatures in North, South and West Texas ahead of a system approaching from the western United States.",
-        "es": "Se favorecen temperaturas sobre lo normal en el norte, sur y oeste de Texas, antes de un sistema que se acerca desde el oeste de Estados Unidos."
+        "en": "Odds favor above normal temperatures across Texas December 19 to 23. For December 21 to 27, the outlook shifts to near normal temperatures.",
+        "es": "Es probable que las temperaturas estén sobre lo normal en todo Texas del 19 al 23 de diciembre. Para el 21 al 27 de diciembre, el pronóstico cambia a temperaturas cercanas a lo normal."
       },
       "window": {
         "start": "2026-12-19T06:00:00Z",
@@ -100,12 +122,12 @@
       "kind": "drought",
       "level": "elevated",
       "title": {
-        "en": "Drought persists in parts of Texas",
-        "es": "La sequía persiste en partes de Texas"
+        "en": "Drought continues in parts of Texas",
+        "es": "La sequía continúa en partes de Texas"
       },
       "body": {
-        "en": "As of December 8, 35.78% of Texas was in drought (D1 to D4), including 12.71% in severe or worse (D2 to D4). Both shares were down from the week before, though D4 rose to 1.78%.",
-        "es": "Al 8 de diciembre, 35.78% de Texas estaba en sequía (D1 a D4), incluido 12.71% en sequía severa o peor (D2 a D4). Ambas cifras bajaron frente a la semana anterior, aunque D4 subió a 1.78%."
+        "en": "As of December 8, about 36% of Texas was in drought, including about 13% in severe or worse and 4% in extreme or exceptional. Another 24% was abnormally dry.",
+        "es": "Al 8 de diciembre, cerca del 36% de Texas estaba en sequía, incluido un 13% en nivel severo o peor y un 4% en extrema o excepcional. Otro 24% estaba anormalmente seco."
       },
       "window": {
         "start": "2026-12-08T12:00:00Z",

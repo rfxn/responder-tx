@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-14T06:40:10Z",
+ "generated": "2026-12-14T07:40:09Z",
  "event": "July to December 2026",
  "window": {
   "first": "2026-07-05T00:00:00Z",
-  "last": "2026-12-14T06:38:00Z"
+  "last": "2026-12-14T07:38:00Z"
  },
  "source": "NOAA NWS/NWPS observed stages via committed gauges-snapshot.json archive; pre-archive window reconstructed from USGS/NWPS observed via the chunked playback archive under history/",
  "gauges": [
@@ -1590,6 +1590,25 @@
    "stale": false
   },
   {
+   "lid": "RLOT2",
+   "name": "Tide Station (HGX) at Rollover Pass",
+   "peak": 3.74,
+   "peak_time": "2026-12-14T07:38:00Z",
+   "peak_category": "minor",
+   "unit": "ft",
+   "first_in_flood": "2026-10-02T13:38:00Z",
+   "last_in_flood": "ongoing",
+   "ongoing": true,
+   "record": {
+    "record_ft": 5.03,
+    "record_date": "2021-09-14",
+    "peak_pct": 74.4,
+    "exceeded": false,
+    "approached": false
+   },
+   "stale": false
+  },
+  {
    "lid": "GOBT2",
    "name": "Goode Branch at CR 773",
    "peak": 3.73,
@@ -1601,25 +1620,6 @@
    "ongoing": false,
    "stale": false,
    "src": "usgs"
-  },
-  {
-   "lid": "RLOT2",
-   "name": "Tide Station (HGX) at Rollover Pass",
-   "peak": 3.65,
-   "peak_time": "2026-12-14T06:38:00Z",
-   "peak_category": "minor",
-   "unit": "ft",
-   "first_in_flood": "2026-10-02T13:38:00Z",
-   "last_in_flood": "ongoing",
-   "ongoing": true,
-   "record": {
-    "record_ft": 5.03,
-    "record_date": "2021-09-14",
-    "peak_pct": 72.6,
-    "exceeded": false,
-    "approached": false
-   },
-   "stale": false
   },
   {
    "lid": "LEAT2",

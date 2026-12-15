@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-15T16:41:46Z",
-  "validUntil": "2026-12-15T20:41:46Z",
+  "generated": "2026-12-15T21:11:45Z",
+  "validUntil": "2026-12-16T01:11:45Z",
   "author": "steward",
   "headline": {
-    "en": "Mostly dry and cool for Texas this week, with breezy, drier air and some fire concern in Northeast Texas Wednesday, then odds favor a wetter pattern around December 20 to 28.",
-    "es": "Semana mayormente seca y fresca en Texas, con aire seco y ventoso y algo de riesgo de incendios en el noreste el miércoles. Luego, las probabilidades favorecen más lluvia del 20 al 28 de diciembre."
+    "en": "A cool, mostly dry week for Texas with breezy cold fronts Wednesday, no thunderstorms expected Wednesday or Thursday, and odds leaning wetter by December 21.",
+    "es": "Una semana fresca y mayormente seca en Texas con frentes fríos ventosos el miércoles, sin tormentas eléctricas el miércoles ni el jueves, y probabilidades de más lluvia hacia el 21 de diciembre."
   },
   "items": [
     {
@@ -12,22 +12,22 @@
       "kind": "rain",
       "level": "low",
       "title": {
-        "en": "Odds favor wetter than normal late December",
-        "es": "Probable más lluvia de lo normal a fines de diciembre"
+        "en": "Odds favor a wetter than normal stretch",
+        "es": "Probabilidades de un periodo más lluvioso de lo normal"
       },
       "body": {
-        "en": "For December 20 to 28, odds favor above normal precipitation across North, South and West Texas. This is a tilt in the odds, not a forecast of heavy rain. Confidence is about average.",
-        "es": "Del 20 al 28 de diciembre, las probabilidades favorecen más precipitación de lo normal en el norte, sur y oeste de Texas. Es una inclinación de las probabilidades, no un pronóstico de lluvia fuerte. La confianza es promedio."
+        "en": "For December 21 to 25, odds favor above normal precipitation across Texas. For December 23 to 29, odds favor above normal in South Texas and below normal in West Texas. Confidence is about average.",
+        "es": "Del 21 al 25 de diciembre, las probabilidades favorecen más precipitación de lo normal en Texas. Del 23 al 29, favorecen más de lo normal en el sur de Texas y menos de lo normal en el oeste. La confianza es promedio."
       },
       "window": {
-        "start": "2026-12-20T06:00:00Z",
-        "end": "2026-12-29T06:00:00Z"
+        "start": "2026-12-21T06:00:00Z",
+        "end": "2026-12-30T06:00:00Z"
       },
       "source": {
         "name": "NWS Climate Prediction Center",
         "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
       },
-      "issued": "2026-12-14T20:00:00Z"
+      "issued": "2026-12-15T20:00:00Z"
     },
     {
       "id": "spc-d2",
@@ -35,11 +35,11 @@
       "level": "none",
       "title": {
         "en": "No thunderstorms expected Wednesday",
-        "es": "No se esperan tormentas el miércoles"
+        "es": "No se esperan tormentas eléctricas el miércoles"
       },
       "body": {
-        "en": "The Storm Prediction Center forecasts no thunderstorm areas for Wednesday. Dry low-level air limits storm chances.",
-        "es": "El Centro de Predicción de Tormentas no pronostica áreas de tormentas eléctricas para el miércoles. El aire seco en niveles bajos limita las tormentas."
+        "en": "The Storm Prediction Center forecasts no thunderstorm areas for Wednesday. Cool to cold, dry air limits storm chances.",
+        "es": "El Storm Prediction Center no pronostica áreas de tormentas eléctricas para el miércoles. El aire fresco a frío y seco limita la posibilidad de tormentas."
       },
       "window": {
         "start": "2026-12-16T12:00:00Z",
@@ -49,7 +49,7 @@
         "name": "NWS Storm Prediction Center",
         "url": "https://www.spc.noaa.gov/products/outlook/day2otlk.html"
       },
-      "issued": "2026-12-15T06:32:00Z"
+      "issued": "2026-12-15T17:13:00Z"
     },
     {
       "id": "spc-d3",
@@ -57,11 +57,11 @@
       "level": "none",
       "title": {
         "en": "No thunderstorms expected Thursday",
-        "es": "No se esperan tormentas el jueves"
+        "es": "No se esperan tormentas eléctricas el jueves"
       },
       "body": {
-        "en": "The Storm Prediction Center forecasts no thunderstorm areas for Thursday. A cool, stable air mass is expected to keep storms from forming.",
-        "es": "El Centro de Predicción de Tormentas no pronostica áreas de tormentas eléctricas para el jueves. Se espera que una masa de aire fresca y estable impida la formación de tormentas."
+        "en": "The Storm Prediction Center again forecasts no thunderstorm areas for Thursday.",
+        "es": "El Storm Prediction Center vuelve a pronosticar que no habrá áreas de tormentas eléctricas el jueves."
       },
       "window": {
         "start": "2026-12-17T12:00:00Z",
@@ -71,19 +71,41 @@
         "name": "NWS Storm Prediction Center",
         "url": "https://www.spc.noaa.gov/products/outlook/day3otlk.html"
       },
-      "issued": "2026-12-15T07:37:00Z"
+      "issued": "2026-12-15T19:13:00Z"
     },
     {
-      "id": "tfs-fire-wed",
+      "id": "spc-fire-d2",
       "kind": "fire",
       "level": "low",
       "title": {
-        "en": "Low to moderate fire potential Wednesday in Northeast Texas",
-        "es": "Riesgo de incendios de bajo a moderado el miércoles en el noreste de Texas"
+        "en": "Windy, dry Wednesday in West Texas",
+        "es": "Miércoles seco y con viento en el oeste de Texas"
       },
       "body": {
-        "en": "A cold front brings dry, breezy air Wednesday over freeze-cured grasses. New fire starts may increase, but large fires hard to control are expected to stay unlikely through December 21.",
-        "es": "Un frente frío traerá aire seco y ventoso el miércoles sobre pastos secos por heladas. Pueden aumentar los incendios nuevos, pero los incendios grandes y difíciles de controlar seguirán poco probables hasta el 21 de diciembre."
+        "en": "No critical fire areas are forecast. Northwest winds of 15 to 25 mph and humidity near 20% over the Caprock and West Texas may locally raise fire conditions where fuels are dry.",
+        "es": "No se pronostican áreas críticas de incendio. Vientos del noroeste de 15 a 25 mph y humedad cerca del 20% sobre el Caprock y el oeste de Texas pueden elevar localmente el riesgo donde el combustible esté seco."
+      },
+      "window": {
+        "start": "2026-12-16T12:00:00Z",
+        "end": "2026-12-17T12:00:00Z"
+      },
+      "source": {
+        "name": "NWS Storm Prediction Center",
+        "url": "https://www.spc.noaa.gov/products/fire_wx/fwdy2.html"
+      },
+      "issued": "2026-12-15T19:06:00Z"
+    },
+    {
+      "id": "tfs-fire",
+      "kind": "fire",
+      "level": "low",
+      "title": {
+        "en": "Low to moderate wildfire potential Wednesday",
+        "es": "Potencial de incendios forestales bajo a moderado el miércoles"
+      },
+      "body": {
+        "en": "Dry, breezy conditions Wednesday support low to moderate potential in Northeast Texas, where freeze-cured grasses are spreading. Large, hard to control fires are expected to stay unlikely through December 21.",
+        "es": "Las condiciones secas y ventosas del miércoles favorecen un potencial bajo a moderado en el noreste de Texas, donde se extienden los pastos secados por heladas. Los incendios grandes y difíciles de controlar seguirán poco probables hasta el 21 de diciembre."
       },
       "window": {
         "start": "2026-12-14T06:00:00Z",
@@ -100,22 +122,22 @@
       "kind": "temperature",
       "level": "low",
       "title": {
-        "en": "Mixed temperature signals into late December",
-        "es": "Señales de temperatura mixtas hacia fines de diciembre"
+        "en": "Odds favor a colder than normal turn late December",
+        "es": "Probabilidades de un giro más frío de lo normal a fines de diciembre"
       },
       "body": {
-        "en": "Odds favor above normal temperatures across Texas for December 20 to 24. For December 22 to 28, odds favor below normal in South and West Texas, and near normal in North Texas.",
-        "es": "Del 20 al 24 de diciembre, las probabilidades favorecen temperaturas arriba de lo normal en Texas. Del 22 al 28, favorecen temperaturas abajo de lo normal en el sur y oeste, y normales en el norte."
+        "en": "For December 23 to 29, odds favor below normal temperatures in North, South and West Texas. For December 21 to 25, near normal temperatures are favored. Confidence is about average.",
+        "es": "Del 23 al 29 de diciembre, las probabilidades favorecen temperaturas más frías de lo normal en el norte, sur y oeste de Texas. Del 21 al 25 se favorecen temperaturas cercanas a lo normal. La confianza es promedio."
       },
       "window": {
-        "start": "2026-12-20T06:00:00Z",
-        "end": "2026-12-29T06:00:00Z"
+        "start": "2026-12-21T06:00:00Z",
+        "end": "2026-12-30T06:00:00Z"
       },
       "source": {
         "name": "NWS Climate Prediction Center",
         "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
       },
-      "issued": "2026-12-14T20:00:00Z"
+      "issued": "2026-12-15T20:00:00Z"
     }
   ]
 }

@@ -1,55 +1,55 @@
 {
-  "generated": "2026-12-14T19:41:47Z",
-  "validUntil": "2026-12-14T23:41:47Z",
+  "generated": "2026-12-15T00:11:47Z",
+  "validUntil": "2026-12-15T04:11:47Z",
   "author": "steward",
   "headline": {
-    "en": "Cold fronts cross Texas this week with little rain at first, fire potential peaking Wednesday in northern areas, and a better chance of scattered rain with Friday's front.",
-    "es": "Frentes fríos cruzan Texas esta semana con poca lluvia al principio, el mayor potencial de incendios el miércoles en zonas del norte y más probabilidad de lluvias dispersas con el frente del viernes."
+    "en": "A cool, mostly dry week for Texas, with fire potential peaking Wednesday as a dry, breezy cold front arrives and a better chance of some scattered rain on Friday.",
+    "es": "Semana fresca y mayormente seca en Texas: el potencial de incendios llega a su punto más alto el miércoles con un frente frío seco y ventoso, y el viernes hay más posibilidad de lluvias dispersas."
   },
   "items": [
     {
-      "id": "cpc-6-14-rain",
+      "id": "tfs-fire-rain-fri",
       "kind": "rain",
       "level": "low",
       "title": {
-        "en": "Odds favor a wetter pattern Dec 19 to 27",
-        "es": "Se favorece un patrón más lluvioso del 19 al 27 de dic."
+        "en": "Some scattered rain possible Friday",
+        "es": "Posibles lluvias dispersas el viernes"
       },
       "body": {
-        "en": "Odds favor above normal rain in North and South Texas Dec 19 to 23, with West Texas near normal. For Dec 21 to 27, odds favor above normal precipitation across Texas. Confidence is about average.",
-        "es": "Se favorece lluvia sobre lo normal en el norte y sur de Texas del 19 al 23 de dic., y cerca de lo normal en el oeste. Del 21 al 27, se favorece sobre lo normal en todo Texas. La confianza es promedio."
+        "en": "The next front reaches Texas on Friday with a better chance of some scattered rain than Wednesday's front, which is forecast to bring little to none.",
+        "es": "El próximo frente llega a Texas el viernes con más posibilidad de lluvias dispersas que el del miércoles, que según el pronóstico traerá poca o ninguna lluvia."
       },
       "window": {
-        "start": "2026-12-19T06:00:00Z",
-        "end": "2026-12-28T06:00:00Z"
-      },
-      "source": {
-        "name": "NWS Climate Prediction Center",
-        "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
-      },
-      "issued": "2026-12-13T20:00:00Z"
-    },
-    {
-      "id": "tfs-fire-wed",
-      "kind": "fire",
-      "level": "elevated",
-      "title": {
-        "en": "Fire potential peaks Wednesday",
-        "es": "El potencial de incendios llega a su punto máximo el miércoles"
-      },
-      "body": {
-        "en": "Dry, breezy weather behind a cold front brings low to moderate fire potential Wednesday to the High Plains, Rolling Plains, Cross Timbers, North and Northeast Texas, where freeze-dried grass can burn. Large, hard to control fires are unlikely.",
-        "es": "El tiempo seco y ventoso tras un frente frío trae potencial de incendios de bajo a moderado el miércoles en High Plains, Rolling Plains, Cross Timbers, norte y noreste de Texas. Son poco probables incendios grandes difíciles de controlar."
-      },
-      "window": {
-        "start": "2026-12-16T06:00:00Z",
-        "end": "2026-12-17T06:00:00Z"
+        "start": "2026-12-18T06:00:00Z",
+        "end": "2026-12-19T06:00:00Z"
       },
       "source": {
         "name": "Texas A&M Forest Service",
         "url": "https://ticc.tamu.edu/Documents/PredictiveServices/Outlooks/texas_fire_potential_update.pdf"
       },
-      "issued": "2026-12-14T19:30:36Z"
+      "issued": "2026-12-14T19:54:15Z"
+    },
+    {
+      "id": "cpc-6-14-rain",
+      "kind": "rain",
+      "level": "low",
+      "title": {
+        "en": "Wetter than normal odds, Dec 20 to 28",
+        "es": "Probable lluvia sobre lo normal, 20 al 28 dic"
+      },
+      "body": {
+        "en": "Odds favor above normal precipitation across North, South and West Texas from Dec 20 through Dec 28. This is a tilt in the odds, not a forecast of specific storms or amounts.",
+        "es": "Las probabilidades favorecen lluvia sobre lo normal en el norte, sur y oeste de Texas del 20 al 28 de diciembre. Es una tendencia, no un pronóstico de tormentas o cantidades específicas."
+      },
+      "window": {
+        "start": "2026-12-20T06:00:00Z",
+        "end": "2026-12-29T06:00:00Z"
+      },
+      "source": {
+        "name": "NWS Climate Prediction Center",
+        "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
+      },
+      "issued": "2026-12-14T20:00:00Z"
     },
     {
       "id": "spc-d3",
@@ -60,8 +60,8 @@
         "es": "No se esperan tormentas eléctricas el miércoles"
       },
       "body": {
-        "en": "The Storm Prediction Center does not expect thunderstorms on Wednesday. Some weak Gulf flow returns near the Texas coast, but the potential for thunderstorms there is minimal.",
-        "es": "El Storm Prediction Center no espera tormentas eléctricas el miércoles. Regresa un flujo débil del Golfo cerca de la costa de Texas, pero el potencial de tormentas allí es mínimo."
+        "en": "Thunderstorms are not expected Wednesday into early Thursday. Some weak Gulf flow returns near the Texas coast, but the chance of thunderstorms there is minimal.",
+        "es": "No se esperan tormentas eléctricas del miércoles a temprano el jueves. Regresa un flujo débil del Golfo cerca de la costa de Texas, pero la posibilidad de tormentas allí es mínima."
       },
       "window": {
         "start": "2026-12-16T12:00:00Z",
@@ -74,38 +74,60 @@
       "issued": "2026-12-14T19:17:00Z"
     },
     {
-      "id": "cpc-6-10-temp",
+      "id": "tfs-fire-wed",
+      "kind": "fire",
+      "level": "elevated",
+      "title": {
+        "en": "Fire potential peaks Wednesday",
+        "es": "Potencial de incendios más alto el miércoles"
+      },
+      "body": {
+        "en": "Low to moderate potential Wednesday: dry, breezy weather in the High and Rolling Plains, Cross Timbers, North and Northeast Texas. Freeze-dried grass can burn. Large, hard to control fires are unlikely.",
+        "es": "Potencial bajo a moderado el miércoles: tiempo seco y ventoso en High Plains, Rolling Plains, Cross Timbers, norte y noreste de Texas. El pasto seco por heladas puede arder. Incendios grandes son poco probables."
+      },
+      "window": {
+        "start": "2026-12-16T06:00:00Z",
+        "end": "2026-12-17T06:00:00Z"
+      },
+      "source": {
+        "name": "Texas A&M Forest Service",
+        "url": "https://ticc.tamu.edu/Documents/PredictiveServices/Outlooks/texas_fire_potential_update.pdf"
+      },
+      "issued": "2026-12-14T19:54:15Z"
+    },
+    {
+      "id": "cpc-6-14-temp",
       "kind": "temperature",
       "level": "low",
       "title": {
-        "en": "Odds favor warmer than normal Dec 19 to 23",
-        "es": "Se favorecen temperaturas sobre lo normal del 19 al 23 de dic."
+        "en": "Warm tilt, then cooler in parts of Texas",
+        "es": "Tendencia cálida, luego más fresco en partes"
       },
       "body": {
-        "en": "The 6 to 10 day outlook favors above normal temperatures across North, South and West Texas from Saturday, Dec 19, through Wednesday, Dec 23.",
-        "es": "El pronóstico de 6 a 10 días favorece temperaturas sobre lo normal en el norte, sur y oeste de Texas desde el sábado 19 hasta el miércoles 23 de diciembre."
+        "en": "Odds favor above normal temperatures statewide Dec 20 to 24. For Dec 22 to 28, odds favor below normal in South and West Texas and near normal in North Texas.",
+        "es": "Se favorecen temperaturas sobre lo normal en todo Texas del 20 al 24 de diciembre. Del 22 al 28, se favorecen bajo lo normal en el sur y oeste de Texas y cerca de lo normal en el norte."
       },
       "window": {
-        "start": "2026-12-19T06:00:00Z",
-        "end": "2026-12-24T06:00:00Z"
+        "start": "2026-12-20T06:00:00Z",
+        "end": "2026-12-29T06:00:00Z"
       },
       "source": {
         "name": "NWS Climate Prediction Center",
         "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
       },
-      "issued": "2026-12-13T20:00:00Z"
+      "issued": "2026-12-14T20:00:00Z"
     },
     {
       "id": "usdm-tx",
       "kind": "drought",
       "level": "elevated",
       "title": {
-        "en": "Drought persists in parts of Texas",
-        "es": "La sequía persiste en partes de Texas"
+        "en": "Drought covers over a third of Texas",
+        "es": "Sequía en más de un tercio de Texas"
       },
       "body": {
-        "en": "As of Dec 8, about 36% of Texas was in drought and about 13% in severe drought or worse, including about 4% in extreme or exceptional drought. Drought coverage eased slightly from the week before.",
-        "es": "Al 8 de dic., cerca del 36% de Texas estaba en sequía y cerca del 13% en sequía severa o peor, incluido un 4% en sequía extrema o excepcional. La cobertura de sequía bajó un poco respecto a la semana anterior."
+        "en": "As of Dec 8, about 36% of Texas was in moderate drought or worse, including 13% severe or worse and 4% extreme or exceptional. Moderate or worse drought eased slightly from the week before.",
+        "es": "Al 8 de diciembre, cerca del 36% de Texas tenía sequía moderada o peor, incluido 13% severa o peor y 4% extrema o excepcional. La sequía moderada o peor bajó un poco respecto a la semana anterior."
       },
       "window": {
         "start": "2026-12-08T12:00:00Z",

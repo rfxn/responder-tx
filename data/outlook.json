@@ -1,23 +1,67 @@
 {
-  "generated": "2026-12-15T07:11:42Z",
-  "validUntil": "2026-12-15T11:11:42Z",
+  "generated": "2026-12-15T13:11:44Z",
+  "validUntil": "2026-12-15T17:11:44Z",
   "author": "steward",
   "headline": {
-    "en": "A cooler week for Texas, with dry and breezy weather Wednesday raising wildfire potential in Northeast Texas and no thunderstorms expected Wednesday.",
-    "es": "Una semana más fresca en Texas, con clima seco y ventoso el miércoles que sube el potencial de incendios en el noreste de Texas, y sin tormentas eléctricas esperadas el miércoles."
+    "en": "A quiet stretch for Texas: no thunderstorms Wednesday or Thursday, breezy dry fire weather Wednesday in Northeast Texas, and odds favor a wetter pattern later.",
+    "es": "Un periodo tranquilo para Texas: sin tormentas el miércoles ni el jueves, clima seco y ventoso el miércoles en el noreste de Texas, y probabilidades de un patrón más húmedo después."
   },
   "items": [
+    {
+      "id": "wpc-ero-d2",
+      "kind": "rain",
+      "level": "none",
+      "title": {
+        "en": "No flash flood rainfall risk Wednesday",
+        "es": "Sin riesgo de lluvia para inundaciones repentinas el miércoles"
+      },
+      "body": {
+        "en": "The Weather Prediction Center puts the chance of rain topping flash flood guidance below 5 percent for Wednesday. The same is said for Thursday.",
+        "es": "El Centro de Predicción del Tiempo pone la probabilidad de lluvia que supere la guía de inundaciones repentinas en menos de 5 por ciento para el miércoles. Lo mismo se indica para el jueves."
+      },
+      "window": {
+        "start": "2026-12-16T12:00:00Z",
+        "end": "2026-12-17T12:00:00Z"
+      },
+      "source": {
+        "name": "NWS Weather Prediction Center",
+        "url": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=qpferd"
+      },
+      "issued": "2026-12-15T08:03:00Z"
+    },
+    {
+      "id": "cpc-6-14-rain",
+      "kind": "rain",
+      "level": "low",
+      "title": {
+        "en": "Odds favor a wetter than normal late December",
+        "es": "Probabilidades de un fin de diciembre más húmedo que lo normal"
+      },
+      "body": {
+        "en": "For Dec 20 to 28, odds favor above normal precipitation across North, South and West Texas. This is a tilt in the odds, not a forecast of a specific storm. Confidence is about average.",
+        "es": "Del 20 al 28 de diciembre, las probabilidades favorecen más precipitación de lo normal en el norte, sur y oeste de Texas. Es una inclinación de las probabilidades, no un pronóstico de una tormenta específica. La confianza es promedio."
+      },
+      "window": {
+        "start": "2026-12-20T06:00:00Z",
+        "end": "2026-12-29T06:00:00Z"
+      },
+      "source": {
+        "name": "NWS Climate Prediction Center",
+        "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
+      },
+      "issued": "2026-12-14T20:00:00Z"
+    },
     {
       "id": "spc-d2",
       "kind": "severe",
       "level": "none",
       "title": {
         "en": "No thunderstorms expected Wednesday",
-        "es": "No se esperan tormentas eléctricas el miércoles"
+        "es": "No se esperan tormentas el miércoles"
       },
       "body": {
-        "en": "The Storm Prediction Center says thunderstorms are not expected Wednesday. Dry air has pushed deep into the Gulf behind a cold front, so little moisture is available.",
-        "es": "El Centro de Predicción de Tormentas dice que no se esperan tormentas eléctricas el miércoles. El aire seco ya llegó hasta el Golfo detrás de un frente frío y casi no hay humedad."
+        "en": "The Storm Prediction Center says thunderstorms are not expected on Wednesday, with too little low-level moisture after a cold front moves deep into the Gulf.",
+        "es": "El Centro de Predicción de Tormentas dice que no se esperan tormentas eléctricas el miércoles, por falta de humedad en niveles bajos después de que un frente frío avanza hacia el Golfo."
       },
       "window": {
         "start": "2026-12-16T12:00:00Z",
@@ -30,16 +74,38 @@
       "issued": "2026-12-15T06:32:00Z"
     },
     {
+      "id": "spc-d3",
+      "kind": "severe",
+      "level": "none",
+      "title": {
+        "en": "No thunderstorms expected Thursday",
+        "es": "No se esperan tormentas el jueves"
+      },
+      "body": {
+        "en": "The Storm Prediction Center says thunderstorms are not expected on Thursday, as a cool, stable air mass and little moisture return limit storm activity.",
+        "es": "El Centro de Predicción de Tormentas dice que no se esperan tormentas eléctricas el jueves, porque el aire fresco y estable y el poco regreso de humedad limitan la actividad."
+      },
+      "window": {
+        "start": "2026-12-17T12:00:00Z",
+        "end": "2026-12-18T12:00:00Z"
+      },
+      "source": {
+        "name": "NWS Storm Prediction Center",
+        "url": "https://www.spc.noaa.gov/products/outlook/day3otlk.html"
+      },
+      "issued": "2026-12-15T07:37:00Z"
+    },
+    {
       "id": "tfs-fire-wed",
       "kind": "fire",
       "level": "elevated",
       "title": {
-        "en": "Wildfire potential rises Wednesday in Northeast Texas",
-        "es": "Sube el potencial de incendios el miércoles en el noreste de Texas"
+        "en": "Low to moderate fire potential Wednesday, Northeast Texas",
+        "es": "Potencial de incendio bajo a moderado el miércoles, noreste de Texas"
       },
       "body": {
-        "en": "A cold front brings dry, breezy weather Wednesday. Fire potential is low to moderate in the High Plains, Rolling Plains, Cross Timbers, North and Northeast Texas, where freeze-cured grass is dry. Large fires are unlikely.",
-        "es": "Un frente frío trae clima seco y ventoso el miércoles. El potencial de incendios es bajo a moderado en las Llanuras Altas, Rolling Plains, Cross Timbers y el norte y noreste de Texas, donde el pasto helado está seco. Los incendios grandes son poco probables."
+        "en": "A cold front brings dry, breezy conditions Wednesday over dry, freeze-cured grass in Northeast Texas, with more small fire starts possible. Large fires hard to control are expected to stay unlikely.",
+        "es": "Un frente frío trae condiciones secas y ventosas el miércoles sobre pasto seco por heladas en el noreste de Texas, y pueden aumentar los incendios pequeños. Los incendios grandes y difíciles de controlar seguirán poco probables."
       },
       "window": {
         "start": "2026-12-16T06:00:00Z",
@@ -52,41 +118,19 @@
       "issued": "2026-12-14T19:54:15Z"
     },
     {
-      "id": "cpc-6-14-rain",
-      "kind": "rain",
-      "level": "low",
-      "title": {
-        "en": "Odds favor a wetter than normal stretch after December 20",
-        "es": "Las probabilidades favorecen un periodo más húmedo de lo normal después del 20 de diciembre"
-      },
-      "body": {
-        "en": "For December 20 to 28, odds favor above normal rainfall across Texas as Gulf moisture returns. This is a tilt in the odds, not a forecast of heavy rain. Confidence is about average.",
-        "es": "Del 20 al 28 de diciembre, las probabilidades favorecen más lluvia de lo normal en Texas conforme regresa la humedad del Golfo. Es una inclinación en las probabilidades, no un pronóstico de lluvia fuerte. La confianza es promedio."
-      },
-      "window": {
-        "start": "2026-12-20T06:00:00Z",
-        "end": "2026-12-29T06:00:00Z"
-      },
-      "source": {
-        "name": "NWS Climate Prediction Center",
-        "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
-      },
-      "issued": "2026-12-14T20:00:00Z"
-    },
-    {
       "id": "cpc-6-14-temp",
       "kind": "temperature",
       "level": "low",
       "title": {
-        "en": "Temperature odds shift from warm to cool in South and West Texas",
-        "es": "Las probabilidades de temperatura pasan de cálidas a frescas en el sur y oeste de Texas"
+        "en": "Odds favor cooler than normal in South and West Texas",
+        "es": "Probabilidades de más frío que lo normal en el sur y oeste de Texas"
       },
       "body": {
-        "en": "Odds favor warmer than normal across Texas for December 20 to 24. For December 22 to 28, odds favor colder than normal in South and West Texas and near normal in North Texas.",
-        "es": "Las probabilidades favorecen temperaturas más cálidas de lo normal en Texas del 20 al 24 de diciembre. Del 22 al 28, favorecen más frío de lo normal en el sur y oeste de Texas y temperaturas normales en el norte de Texas."
+        "en": "For Dec 22 to 28, odds favor below normal temperatures in South and West Texas, and near normal in North Texas. This is a tilt in the odds. Confidence is about average.",
+        "es": "Del 22 al 28 de diciembre, las probabilidades favorecen temperaturas bajo lo normal en el sur y oeste de Texas, y cerca de lo normal en el norte de Texas. Es una inclinación de las probabilidades. La confianza es promedio."
       },
       "window": {
-        "start": "2026-12-20T06:00:00Z",
+        "start": "2026-12-22T06:00:00Z",
         "end": "2026-12-29T06:00:00Z"
       },
       "source": {
@@ -94,28 +138,6 @@
         "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
       },
       "issued": "2026-12-14T20:00:00Z"
-    },
-    {
-      "id": "usdm-tx",
-      "kind": "drought",
-      "level": "elevated",
-      "title": {
-        "en": "Drought covers about a third of Texas",
-        "es": "La sequía cubre cerca de un tercio de Texas"
-      },
-      "body": {
-        "en": "About 36 percent of Texas is in drought, 13 percent in severe drought or worse and 4 percent in extreme drought or worse. Coverage is down slightly from the week before.",
-        "es": "Cerca del 36 por ciento de Texas está en sequía, el 13 por ciento en sequía severa o peor y el 4 por ciento en sequía extrema o peor. La cobertura bajó un poco respecto a la semana anterior."
-      },
-      "window": {
-        "start": "2026-12-08T12:00:00Z",
-        "end": "2026-12-15T12:00:00Z"
-      },
-      "source": {
-        "name": "U.S. Drought Monitor",
-        "url": "https://droughtmonitor.unl.edu/CurrentMap/StateDroughtMonitor.aspx?TX"
-      },
-      "issued": "2026-12-08T12:00:00Z"
     }
   ]
 }

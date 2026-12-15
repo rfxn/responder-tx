@@ -1,45 +1,23 @@
 {
-  "generated": "2026-12-15T13:11:44Z",
-  "validUntil": "2026-12-15T17:11:44Z",
+  "generated": "2026-12-15T16:41:46Z",
+  "validUntil": "2026-12-15T20:41:46Z",
   "author": "steward",
   "headline": {
-    "en": "A quiet stretch for Texas: no thunderstorms Wednesday or Thursday, breezy dry fire weather Wednesday in Northeast Texas, and odds favor a wetter pattern later.",
-    "es": "Un periodo tranquilo para Texas: sin tormentas el miércoles ni el jueves, clima seco y ventoso el miércoles en el noreste de Texas, y probabilidades de un patrón más húmedo después."
+    "en": "Mostly dry and cool for Texas this week, with breezy, drier air and some fire concern in Northeast Texas Wednesday, then odds favor a wetter pattern around December 20 to 28.",
+    "es": "Semana mayormente seca y fresca en Texas, con aire seco y ventoso y algo de riesgo de incendios en el noreste el miércoles. Luego, las probabilidades favorecen más lluvia del 20 al 28 de diciembre."
   },
   "items": [
-    {
-      "id": "wpc-ero-d2",
-      "kind": "rain",
-      "level": "none",
-      "title": {
-        "en": "No flash flood rainfall risk Wednesday",
-        "es": "Sin riesgo de lluvia para inundaciones repentinas el miércoles"
-      },
-      "body": {
-        "en": "The Weather Prediction Center puts the chance of rain topping flash flood guidance below 5 percent for Wednesday. The same is said for Thursday.",
-        "es": "El Centro de Predicción del Tiempo pone la probabilidad de lluvia que supere la guía de inundaciones repentinas en menos de 5 por ciento para el miércoles. Lo mismo se indica para el jueves."
-      },
-      "window": {
-        "start": "2026-12-16T12:00:00Z",
-        "end": "2026-12-17T12:00:00Z"
-      },
-      "source": {
-        "name": "NWS Weather Prediction Center",
-        "url": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=qpferd"
-      },
-      "issued": "2026-12-15T08:03:00Z"
-    },
     {
       "id": "cpc-6-14-rain",
       "kind": "rain",
       "level": "low",
       "title": {
-        "en": "Odds favor a wetter than normal late December",
-        "es": "Probabilidades de un fin de diciembre más húmedo que lo normal"
+        "en": "Odds favor wetter than normal late December",
+        "es": "Probable más lluvia de lo normal a fines de diciembre"
       },
       "body": {
-        "en": "For Dec 20 to 28, odds favor above normal precipitation across North, South and West Texas. This is a tilt in the odds, not a forecast of a specific storm. Confidence is about average.",
-        "es": "Del 20 al 28 de diciembre, las probabilidades favorecen más precipitación de lo normal en el norte, sur y oeste de Texas. Es una inclinación de las probabilidades, no un pronóstico de una tormenta específica. La confianza es promedio."
+        "en": "For December 20 to 28, odds favor above normal precipitation across North, South and West Texas. This is a tilt in the odds, not a forecast of heavy rain. Confidence is about average.",
+        "es": "Del 20 al 28 de diciembre, las probabilidades favorecen más precipitación de lo normal en el norte, sur y oeste de Texas. Es una inclinación de las probabilidades, no un pronóstico de lluvia fuerte. La confianza es promedio."
       },
       "window": {
         "start": "2026-12-20T06:00:00Z",
@@ -60,8 +38,8 @@
         "es": "No se esperan tormentas el miércoles"
       },
       "body": {
-        "en": "The Storm Prediction Center says thunderstorms are not expected on Wednesday, with too little low-level moisture after a cold front moves deep into the Gulf.",
-        "es": "El Centro de Predicción de Tormentas dice que no se esperan tormentas eléctricas el miércoles, por falta de humedad en niveles bajos después de que un frente frío avanza hacia el Golfo."
+        "en": "The Storm Prediction Center forecasts no thunderstorm areas for Wednesday. Dry low-level air limits storm chances.",
+        "es": "El Centro de Predicción de Tormentas no pronostica áreas de tormentas eléctricas para el miércoles. El aire seco en niveles bajos limita las tormentas."
       },
       "window": {
         "start": "2026-12-16T12:00:00Z",
@@ -82,8 +60,8 @@
         "es": "No se esperan tormentas el jueves"
       },
       "body": {
-        "en": "The Storm Prediction Center says thunderstorms are not expected on Thursday, as a cool, stable air mass and little moisture return limit storm activity.",
-        "es": "El Centro de Predicción de Tormentas dice que no se esperan tormentas eléctricas el jueves, porque el aire fresco y estable y el poco regreso de humedad limitan la actividad."
+        "en": "The Storm Prediction Center forecasts no thunderstorm areas for Thursday. A cool, stable air mass is expected to keep storms from forming.",
+        "es": "El Centro de Predicción de Tormentas no pronostica áreas de tormentas eléctricas para el jueves. Se espera que una masa de aire fresca y estable impida la formación de tormentas."
       },
       "window": {
         "start": "2026-12-17T12:00:00Z",
@@ -98,18 +76,18 @@
     {
       "id": "tfs-fire-wed",
       "kind": "fire",
-      "level": "elevated",
+      "level": "low",
       "title": {
-        "en": "Low to moderate fire potential Wednesday, Northeast Texas",
-        "es": "Potencial de incendio bajo a moderado el miércoles, noreste de Texas"
+        "en": "Low to moderate fire potential Wednesday in Northeast Texas",
+        "es": "Riesgo de incendios de bajo a moderado el miércoles en el noreste de Texas"
       },
       "body": {
-        "en": "A cold front brings dry, breezy conditions Wednesday over dry, freeze-cured grass in Northeast Texas, with more small fire starts possible. Large fires hard to control are expected to stay unlikely.",
-        "es": "Un frente frío trae condiciones secas y ventosas el miércoles sobre pasto seco por heladas en el noreste de Texas, y pueden aumentar los incendios pequeños. Los incendios grandes y difíciles de controlar seguirán poco probables."
+        "en": "A cold front brings dry, breezy air Wednesday over freeze-cured grasses. New fire starts may increase, but large fires hard to control are expected to stay unlikely through December 21.",
+        "es": "Un frente frío traerá aire seco y ventoso el miércoles sobre pastos secos por heladas. Pueden aumentar los incendios nuevos, pero los incendios grandes y difíciles de controlar seguirán poco probables hasta el 21 de diciembre."
       },
       "window": {
-        "start": "2026-12-16T06:00:00Z",
-        "end": "2026-12-17T06:00:00Z"
+        "start": "2026-12-14T06:00:00Z",
+        "end": "2026-12-22T06:00:00Z"
       },
       "source": {
         "name": "Texas A&M Forest Service",
@@ -122,15 +100,15 @@
       "kind": "temperature",
       "level": "low",
       "title": {
-        "en": "Odds favor cooler than normal in South and West Texas",
-        "es": "Probabilidades de más frío que lo normal en el sur y oeste de Texas"
+        "en": "Mixed temperature signals into late December",
+        "es": "Señales de temperatura mixtas hacia fines de diciembre"
       },
       "body": {
-        "en": "For Dec 22 to 28, odds favor below normal temperatures in South and West Texas, and near normal in North Texas. This is a tilt in the odds. Confidence is about average.",
-        "es": "Del 22 al 28 de diciembre, las probabilidades favorecen temperaturas bajo lo normal en el sur y oeste de Texas, y cerca de lo normal en el norte de Texas. Es una inclinación de las probabilidades. La confianza es promedio."
+        "en": "Odds favor above normal temperatures across Texas for December 20 to 24. For December 22 to 28, odds favor below normal in South and West Texas, and near normal in North Texas.",
+        "es": "Del 20 al 24 de diciembre, las probabilidades favorecen temperaturas arriba de lo normal en Texas. Del 22 al 28, favorecen temperaturas abajo de lo normal en el sur y oeste, y normales en el norte."
       },
       "window": {
-        "start": "2026-12-22T06:00:00Z",
+        "start": "2026-12-20T06:00:00Z",
         "end": "2026-12-29T06:00:00Z"
       },
       "source": {

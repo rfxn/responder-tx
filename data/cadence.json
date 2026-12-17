@@ -1,16 +1,15 @@
 {
- "generated": "2026-12-17T15:10:28Z",
+ "generated": "2026-12-17T16:10:21Z",
  "mode": "adverse",
  "intervalMin": 60,
  "since": "2026-12-17T13:08:06Z",
- "nextDueBy": "2026-12-17T16:08:00Z",
+ "nextDueBy": "2026-12-17T17:08:00Z",
  "reasons": [
-  "Gauges in flood (1)"
+  "Alerts active in the last 6 hours"
  ],
  "reasonCodes": [
   {
-   "code": "gauges",
-   "n": 1
+   "code": "recent"
   }
  ]
 }

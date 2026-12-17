@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-17T16:10:21Z",
+ "generated": "2026-12-17T17:10:21Z",
  "mode": "adverse",
  "intervalMin": 60,
  "since": "2026-12-17T13:08:06Z",
- "nextDueBy": "2026-12-17T17:08:00Z",
+ "nextDueBy": "2026-12-17T18:08:00Z",
  "reasons": [
   "Alerts active in the last 6 hours"
  ],

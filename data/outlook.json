@@ -1,33 +1,55 @@
 {
-  "generated": "2026-12-19T03:11:51Z",
-  "validUntil": "2026-12-19T18:11:51Z",
+  "generated": "2026-12-19T15:11:52Z",
+  "validUntil": "2026-12-20T06:11:52Z",
   "author": "steward",
   "headline": {
-    "en": "Mostly dry for Texas, with coastal showers Sunday, then warm, windy fire weather in West Texas Monday and Tuesday.",
-    "es": "Mayormente seco en Texas, con lluvias en la costa el domingo y luego clima cálido y ventoso con riesgo de incendios en el oeste de Texas el lunes y martes."
+    "en": "Mostly dry and mild days ahead for Texas, with light rain in South Texas Sunday and fire weather in West Texas Monday and Tuesday.",
+    "es": "Días mayormente secos y templados en Texas, con lluvia ligera en el sur el domingo y riesgo de incendios en el oeste el lunes y martes."
   },
   "items": [
     {
-      "id": "wpc-short-coast-showers",
+      "id": "wpc-ero-d2",
       "kind": "rain",
       "level": "low",
       "title": {
-        "en": "Showers return to the Texas coast Sunday",
-        "es": "Regresan las lluvias a la costa de Texas el domingo"
+        "en": "Light rain and a few storms in South Texas Sunday",
+        "es": "Lluvia ligera y algunas tormentas en el sur de Texas el domingo"
       },
       "body": {
-        "en": "Showers and possible thunderstorms return to the Texas coast on Sunday, after high pressure keeps the southern states dry through early Sunday.",
-        "es": "Las lluvias y posibles tormentas eléctricas regresan a la costa de Texas el domingo, después de que la alta presión mantenga seco el sur hasta temprano el domingo."
+        "en": "A weak system may bring light rain to South Texas Sunday and storms Sunday night. A localized 2 inches is possible between San Antonio and Corpus Christi, but flash flood odds are under 5 percent.",
+        "es": "Un sistema débil podría traer lluvia ligera al sur de Texas el domingo y tormentas por la noche. Hasta 2 pulgadas en zonas aisladas entre San Antonio y Corpus Christi; inundación repentina menor a 5 por ciento."
       },
       "window": {
-        "start": "2026-12-19T00:00:00Z",
-        "end": "2026-12-21T00:00:00Z"
+        "start": "2026-12-20T12:00:00Z",
+        "end": "2026-12-21T12:00:00Z"
       },
       "source": {
         "name": "NWS Weather Prediction Center",
-        "url": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=pmdspd"
+        "url": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=qpferd"
       },
-      "issued": "2026-12-18T19:59:00Z"
+      "issued": "2026-12-19T07:21:00Z"
+    },
+    {
+      "id": "spc-d3",
+      "kind": "severe",
+      "level": "none",
+      "title": {
+        "en": "Severe storms not expected Monday",
+        "es": "No se esperan tormentas severas el lunes"
+      },
+      "body": {
+        "en": "Severe storms are not expected Monday and Monday night. A few thunderstorms are possible along the Texas coast toward early Tuesday morning.",
+        "es": "No se esperan tormentas severas el lunes ni el lunes por la noche. Podrían darse algunas tormentas eléctricas en la costa de Texas hacia la madrugada del martes."
+      },
+      "window": {
+        "start": "2026-12-21T12:00:00Z",
+        "end": "2026-12-22T12:00:00Z"
+      },
+      "source": {
+        "name": "NWS Storm Prediction Center",
+        "url": "https://www.spc.noaa.gov/products/outlook/day3otlk.html"
+      },
+      "issued": "2026-12-19T07:50:00Z"
     },
     {
       "id": "tfs-fire-west",
@@ -38,8 +60,8 @@
         "es": "Clima de incendios en el oeste de Texas el lunes y martes"
       },
       "body": {
-        "en": "Elevated to critical fire weather Monday in the High Plains, Tuesday from the Trans-Pecos to the Western Hill Country and Rolling Plains. Large fires are unlikely; moderate fire potential near Lubbock, San Angelo and Childress.",
-        "es": "Clima de incendios elevado a crítico el lunes en las Planicies Altas y el martes del Trans-Pecos al oeste del Hill Country y las Rolling Plains. Grandes incendios poco probables; potencial moderado cerca de Lubbock, San Angelo y Childress."
+        "en": "Elevated to critical fire weather in West Texas: High Plains Monday, then Trans-Pecos, Western Hill Country, Caprock and Rolling Plains Tuesday. Chance of large, hard to control fires stays low.",
+        "es": "Clima de incendios elevado a crítico en el oeste de Texas: High Plains el lunes, luego Trans-Pecos, oeste del Hill Country, Caprock y Rolling Plains el martes. El riesgo de incendios grandes sigue bajo."
       },
       "window": {
         "start": "2026-12-21T06:00:00Z",
@@ -52,16 +74,16 @@
       "issued": "2026-12-18T18:52:38Z"
     },
     {
-      "id": "cpc-6-14-temp",
-      "kind": "temperature",
+      "id": "cpc-6-14-dry",
+      "kind": "other",
       "level": "low",
       "title": {
-        "en": "Cooler and drier tilt around Christmas",
-        "es": "Tendencia más fresca y seca cerca de Navidad"
+        "en": "Odds favor a drier than normal stretch",
+        "es": "Probable periodo más seco de lo normal"
       },
       "body": {
-        "en": "Odds favor below normal temperatures in South Texas December 24 to 28, and below normal rain across the state. Odds favor above normal temperatures in North and West Texas December 26 to January 1.",
-        "es": "Las probabilidades favorecen temperaturas bajo lo normal en el sur de Texas del 24 al 28 de diciembre y menos lluvia de lo normal en todo el estado. Del 26 de diciembre al 1 de enero, temperaturas sobre lo normal en el norte y oeste."
+        "en": "From about Christmas Eve into early January, odds favor below normal rain and snow across Texas. This is a tilt in the odds, not a forecast of specific storms.",
+        "es": "Desde la Nochebuena hasta principios de enero, lo más probable es menos lluvia de lo normal en Texas. Es una tendencia en las probabilidades, no un pronóstico de tormentas específicas."
       },
       "window": {
         "start": "2026-12-24T06:00:00Z",
@@ -74,7 +96,29 @@
       "issued": "2026-12-18T20:00:00Z"
     },
     {
-      "id": "usdm-tx-drought",
+      "id": "cpc-6-14-temp",
+      "kind": "temperature",
+      "level": "low",
+      "title": {
+        "en": "Cooler South Texas, then milder north and west",
+        "es": "Más fresco en el sur, luego más templado en el norte y oeste"
+      },
+      "body": {
+        "en": "Dec 24 to 28, odds favor below normal temperatures in South Texas and near normal elsewhere. Dec 26 to Jan 1, odds favor above normal temperatures in North and West Texas.",
+        "es": "Del 24 al 28 de diciembre, lo más probable es temperatura bajo lo normal en el sur de Texas y normal en el resto. Del 26 de diciembre al 1 de enero, sobre lo normal en el norte y el oeste."
+      },
+      "window": {
+        "start": "2026-12-24T06:00:00Z",
+        "end": "2027-01-02T06:00:00Z"
+      },
+      "source": {
+        "name": "NWS Climate Prediction Center",
+        "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
+      },
+      "issued": "2026-12-18T20:00:00Z"
+    },
+    {
+      "id": "usdm-tx",
       "kind": "drought",
       "level": "low",
       "title": {
@@ -82,8 +126,8 @@
         "es": "La sequía cubre cerca de un tercio de Texas"
       },
       "body": {
-        "en": "About 36% of Texas is in drought (D1 or worse), 12% in severe drought or worse, and 4% in extreme drought or worse. Little changed from the week before.",
-        "es": "Cerca del 36% de Texas está en sequía (D1 o peor), 12% en sequía severa o peor y 4% en sequía extrema o peor. Casi sin cambios respecto a la semana anterior."
+        "en": "About 36 percent of Texas is in moderate drought or worse, 12 percent in severe drought or worse, and 4 percent in extreme drought or worse. Little changed from the week before.",
+        "es": "Cerca del 36 por ciento de Texas está en sequía moderada o peor, 12 por ciento en sequía severa o peor y 4 por ciento en sequía extrema o peor. Casi igual que la semana anterior."
       },
       "window": {
         "start": "2026-12-15T12:00:00Z",

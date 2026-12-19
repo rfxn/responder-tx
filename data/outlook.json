@@ -1,102 +1,80 @@
 {
-  "generated": "2026-12-18T15:11:39Z",
-  "validUntil": "2026-12-19T06:11:39Z",
+  "generated": "2026-12-19T03:11:51Z",
+  "validUntil": "2026-12-19T18:11:51Z",
   "author": "steward",
   "headline": {
-    "en": "Light rain Saturday and a wet, stormy Sunday along the Texas coast, with odds favoring cooler than normal weather around Christmas.",
-    "es": "Lluvia ligera el sábado y un domingo lluvioso con tormentas en la costa de Texas, y probabilidades de clima más fresco de lo normal cerca de Navidad."
+    "en": "Mostly dry for Texas, with coastal showers Sunday, then warm, windy fire weather in West Texas Monday and Tuesday.",
+    "es": "Mayormente seco en Texas, con lluvias en la costa el domingo y luego clima cálido y ventoso con riesgo de incendios en el oeste de Texas el lunes y martes."
   },
   "items": [
     {
-      "id": "wpc-ero-d3",
+      "id": "wpc-short-coast-showers",
       "kind": "rain",
       "level": "low",
       "title": {
-        "en": "Heavy rain possible on the Southeast Texas coast Sunday",
-        "es": "Posible lluvia fuerte en la costa del sureste de Texas el domingo"
+        "en": "Showers return to the Texas coast Sunday",
+        "es": "Regresan las lluvias a la costa de Texas el domingo"
       },
       "body": {
-        "en": "Widespread heavy rain with thunderstorms is expected over the coastal waters. Coastal counties between Victoria and Galveston may get 1 to 2 inches. If storms track closer to shore, local flooding is possible.",
-        "es": "Se espera lluvia fuerte generalizada con tormentas sobre las aguas costeras. Los condados costeros entre Victoria y Galveston podrían recibir 1 a 2 pulgadas. Si las tormentas se acercan a la costa, es posible inundación local."
+        "en": "Showers and possible thunderstorms return to the Texas coast on Sunday, after high pressure keeps the southern states dry through early Sunday.",
+        "es": "Las lluvias y posibles tormentas eléctricas regresan a la costa de Texas el domingo, después de que la alta presión mantenga seco el sur hasta temprano el domingo."
       },
       "window": {
-        "start": "2026-12-20T12:00:00Z",
-        "end": "2026-12-21T12:00:00Z"
+        "start": "2026-12-19T00:00:00Z",
+        "end": "2026-12-21T00:00:00Z"
       },
       "source": {
         "name": "NWS Weather Prediction Center",
-        "url": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=qpferd"
+        "url": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=pmdspd"
       },
-      "issued": "2026-12-18T07:46:00Z"
+      "issued": "2026-12-18T19:59:00Z"
     },
     {
-      "id": "spc-d3",
-      "kind": "severe",
-      "level": "none",
-      "title": {
-        "en": "No severe storms forecast Sunday, some lightning on the coast",
-        "es": "No se pronostican tormentas severas el domingo, algo de rayos en la costa"
-      },
-      "body": {
-        "en": "Severe thunderstorms are not forecast across the country Sunday. Weak storms over coastal Texas may produce occasional lightning, moving east-northeast through Sunday night.",
-        "es": "No se pronostican tormentas severas en el país el domingo. Tormentas débiles sobre la costa de Texas podrían producir rayos ocasionales y avanzar hacia el este-noreste durante la noche del domingo."
-      },
-      "window": {
-        "start": "2026-12-20T12:00:00Z",
-        "end": "2026-12-21T12:00:00Z"
-      },
-      "source": {
-        "name": "NWS Storm Prediction Center",
-        "url": "https://www.spc.noaa.gov/products/outlook/day3otlk.html"
-      },
-      "issued": "2026-12-18T08:02:00Z"
-    },
-    {
-      "id": "tfs-fire",
+      "id": "tfs-fire-west",
       "kind": "fire",
-      "level": "low",
+      "level": "elevated",
       "title": {
-        "en": "Low wildfire potential through the weekend",
-        "es": "Bajo potencial de incendios forestales durante el fin de semana"
+        "en": "Fire weather in West Texas Monday and Tuesday",
+        "es": "Clima de incendios en el oeste de Texas el lunes y martes"
       },
       "body": {
-        "en": "Fire potential stays low Friday through Sunday as winds are light and moisture improves. Small fires cannot be ruled out where freeze-cured grasses are present, mainly in Northeast Texas.",
-        "es": "El potencial de incendios sigue bajo de viernes a domingo, con vientos ligeros y más humedad. No se descartan incendios pequeños donde hay pasto seco por heladas, sobre todo en el noreste de Texas."
+        "en": "Elevated to critical fire weather Monday in the High Plains, Tuesday from the Trans-Pecos to the Western Hill Country and Rolling Plains. Large fires are unlikely; moderate fire potential near Lubbock, San Angelo and Childress.",
+        "es": "Clima de incendios elevado a crítico el lunes en las Planicies Altas y el martes del Trans-Pecos al oeste del Hill Country y las Rolling Plains. Grandes incendios poco probables; potencial moderado cerca de Lubbock, San Angelo y Childress."
       },
       "window": {
-        "start": "2026-12-18T06:00:00Z",
-        "end": "2026-12-22T06:00:00Z"
+        "start": "2026-12-21T06:00:00Z",
+        "end": "2026-12-23T06:00:00Z"
       },
       "source": {
         "name": "Texas A&M Forest Service",
         "url": "https://ticc.tamu.edu/Documents/PredictiveServices/Outlooks/texas_fire_potential_update.pdf"
       },
-      "issued": "2026-12-14T19:54:15Z"
+      "issued": "2026-12-18T18:52:38Z"
     },
     {
       "id": "cpc-6-14-temp",
       "kind": "temperature",
       "level": "low",
       "title": {
-        "en": "Odds favor cooler than normal weather around Christmas",
-        "es": "Probabilidades favorecen clima más fresco de lo normal cerca de Navidad"
+        "en": "Cooler and drier tilt around Christmas",
+        "es": "Tendencia más fresca y seca cerca de Navidad"
       },
       "body": {
-        "en": "For Dec 23 to 27, odds favor below normal temperatures in North, South and West Texas. West Texas also leans drier than normal. This is a tilt in the odds, not a forecast of a specific cold event.",
-        "es": "Del 23 al 27 de diciembre, las probabilidades favorecen temperaturas bajo lo normal en el norte, sur y oeste de Texas. El oeste de Texas también tiende a ser más seco. Es una inclinación de probabilidades, no un pronóstico de un evento frío específico."
+        "en": "Odds favor below normal temperatures in South Texas December 24 to 28, and below normal rain across the state. Odds favor above normal temperatures in North and West Texas December 26 to January 1.",
+        "es": "Las probabilidades favorecen temperaturas bajo lo normal en el sur de Texas del 24 al 28 de diciembre y menos lluvia de lo normal en todo el estado. Del 26 de diciembre al 1 de enero, temperaturas sobre lo normal en el norte y oeste."
       },
       "window": {
-        "start": "2026-12-23T06:00:00Z",
-        "end": "2026-12-28T06:00:00Z"
+        "start": "2026-12-24T06:00:00Z",
+        "end": "2027-01-02T06:00:00Z"
       },
       "source": {
         "name": "NWS Climate Prediction Center",
         "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
       },
-      "issued": "2026-12-17T20:00:00Z"
+      "issued": "2026-12-18T20:00:00Z"
     },
     {
-      "id": "usdm-tx",
+      "id": "usdm-tx-drought",
       "kind": "drought",
       "level": "low",
       "title": {
@@ -104,8 +82,8 @@
         "es": "La sequía cubre cerca de un tercio de Texas"
       },
       "body": {
-        "en": "About 36 percent of Texas is in moderate drought or worse, and about 12 percent is in severe drought or worse. About 4 percent is in extreme drought or worse. Coverage changed little from the week before.",
-        "es": "Cerca del 36 por ciento de Texas está en sequía moderada o peor, y cerca del 12 por ciento en sequía severa o peor. Cerca del 4 por ciento está en sequía extrema o peor. La cobertura cambió poco desde la semana anterior."
+        "en": "About 36% of Texas is in drought (D1 or worse), 12% in severe drought or worse, and 4% in extreme drought or worse. Little changed from the week before.",
+        "es": "Cerca del 36% de Texas está en sequía (D1 o peor), 12% en sequía severa o peor y 4% en sequía extrema o peor. Casi sin cambios respecto a la semana anterior."
       },
       "window": {
         "start": "2026-12-15T12:00:00Z",

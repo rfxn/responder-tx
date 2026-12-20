@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-20T03:11:50Z",
-  "validUntil": "2026-12-20T18:11:50Z",
+  "generated": "2026-12-20T15:11:47Z",
+  "validUntil": "2026-12-21T06:11:47Z",
   "author": "steward",
   "headline": {
-    "en": "Warm weekend for Texas, then fire weather in West Texas Monday and Tuesday, with a few showers and storms in the south and along the coast.",
-    "es": "Fin de semana cálido en Texas, luego clima de riesgo de incendios en el oeste de Texas el lunes y martes, con algunos chubascos y tormentas en el sur y la costa."
+    "en": "Showers along the Texas coast today, a windy dry stretch in West Texas Monday and Tuesday, and a Slight Risk of severe storms Tuesday in East and north-central Texas.",
+    "es": "Lluvias en la costa de Texas hoy, un periodo seco y ventoso en el oeste de Texas el lunes y martes, y riesgo ligero de tormentas fuertes el martes en el este y centro norte de Texas."
   },
   "items": [
     {
-      "id": "wpc-ero-d2",
+      "id": "wpc-ero-d1",
       "kind": "rain",
       "level": "low",
       "title": {
-        "en": "Sunday showers and storms in South Texas",
-        "es": "Chubascos y tormentas el domingo en el sur de Texas"
+        "en": "Heavy coastal showers possible today",
+        "es": "Posibles aguaceros fuertes en la costa hoy"
       },
       "body": {
-        "en": "Showers and storms are likely Sunday in central and southern Texas and near the coast. Rain should stay below flooding levels, but a slow cell could drop about 2 inches between San Antonio and Corpus Christi.",
-        "es": "Se esperan chubascos y tormentas el domingo en el centro y sur de Texas y cerca de la costa. La lluvia no debería llegar a niveles de inundación, pero una celda lenta podría dejar unas 2 pulgadas entre San Antonio y Corpus Christi."
+        "en": "No flash flood risk area is drawn. A few heavier showers may reach coastal towns between Corpus Christi and Galveston, with 1 to 2 inches possible. The heaviest rain should stay offshore.",
+        "es": "No hay zona de riesgo de inundaciones repentinas. Algunos aguaceros fuertes podrían llegar a pueblos costeros entre Corpus Christi y Galveston, con 1 a 2 pulgadas posibles. La lluvia más fuerte debería quedar mar adentro."
       },
       "window": {
         "start": "2026-12-20T12:00:00Z",
@@ -27,41 +27,41 @@
         "name": "NWS Weather Prediction Center",
         "url": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=qpferd"
       },
-      "issued": "2026-12-20T00:45:00Z"
+      "issued": "2026-12-20T08:16:00Z"
     },
     {
       "id": "spc-d3",
       "kind": "severe",
-      "level": "low",
+      "level": "elevated",
       "title": {
-        "en": "Coastal storms late Monday",
-        "es": "Tormentas en la costa al final del lunes"
+        "en": "Severe storms possible Tuesday in East and north-central Texas",
+        "es": "Posibles tormentas fuertes el martes en el este y centro norte de Texas"
       },
       "body": {
-        "en": "Scattered storms are expected late Monday near the Texas coast. A strong to severe storm is possible, but widespread severe weather is unlikely because the air mass changes slowly.",
-        "es": "Se esperan tormentas dispersas al final del lunes cerca de la costa de Texas. Una tormenta fuerte o severa es posible, pero no se espera clima severo generalizado porque la masa de aire cambia lentamente."
+        "en": "Slight Risk Tuesday afternoon and night, from East Texas and north-central Texas along a dryline into the lower Mississippi Valley. Large hail, damaging winds and a few tornadoes are possible; the tornado threat is uncertain.",
+        "es": "Riesgo ligero el martes por la tarde y noche, desde el este y centro norte de Texas a lo largo de una línea seca hacia el bajo valle del Misisipi. Se esperan posible granizo grande, vientos dañinos y unos pocos tornados; la amenaza de tornados es incierta."
       },
       "window": {
-        "start": "2026-12-21T12:00:00Z",
-        "end": "2026-12-22T12:00:00Z"
+        "start": "2026-12-22T12:00:00Z",
+        "end": "2026-12-23T12:00:00Z"
       },
       "source": {
         "name": "NWS Storm Prediction Center",
         "url": "https://www.spc.noaa.gov/products/outlook/day3otlk.html"
       },
-      "issued": "2026-12-19T19:17:00Z"
+      "issued": "2026-12-20T08:18:00Z"
     },
     {
       "id": "tfs-fire-west",
       "kind": "fire",
       "level": "elevated",
       "title": {
-        "en": "Fire weather in West Texas Monday and Tuesday",
-        "es": "Clima de riesgo de incendios en el oeste de Texas el lunes y martes"
+        "en": "Elevated to critical fire weather in West Texas Monday and Tuesday",
+        "es": "Clima de incendios elevado a crítico en el oeste de Texas el lunes y martes"
       },
       "body": {
-        "en": "Elevated to critical fire weather is expected Monday in the High Plains and Tuesday from the Trans-Pecos to the Rolling Plains. Moderate fire potential near Childress, Lubbock and San Angelo; large fires unlikely.",
-        "es": "Se espera clima de riesgo de incendios de elevado a crítico el lunes en las Planicies Altas y el martes del Trans-Pecos a las Planicies Rodantes. Potencial moderado cerca de Childress, Lubbock y San Angelo; grandes incendios poco probables."
+        "en": "Monday in the High Plains, then Tuesday across the Trans-Pecos, Western Hill Country, Caprock and Rolling Plains. Moderate chance of new fires; large, hard-to-control fires stay unlikely. Cooler and dry after the front.",
+        "es": "El lunes en las Llanuras Altas, y el martes en el Trans-Pecos, el oeste del Hill Country, el Caprock y las Rolling Plains. Probabilidad moderada de incendios nuevos; los incendios grandes y difíciles de controlar siguen poco probables. Más fresco y seco tras el frente."
       },
       "window": {
         "start": "2026-12-21T06:00:00Z",
@@ -74,42 +74,20 @@
       "issued": "2026-12-18T18:52:38Z"
     },
     {
-      "id": "wpc-short-warmth",
-      "kind": "temperature",
-      "level": "low",
-      "title": {
-        "en": "Unusually warm Sunday through Tuesday",
-        "es": "Calor inusual de domingo a martes"
-      },
-      "body": {
-        "en": "Highs in the low 70s are expected across Texas from Sunday into Tuesday, well above average for late December.",
-        "es": "Se esperan máximas en los 70 grados bajos en todo Texas de domingo a martes, muy por encima del promedio para finales de diciembre."
-      },
-      "window": {
-        "start": "2026-12-20T00:00:00Z",
-        "end": "2026-12-22T00:00:00Z"
-      },
-      "source": {
-        "name": "NWS Weather Prediction Center",
-        "url": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=pmdspd"
-      },
-      "issued": "2026-12-19T20:07:00Z"
-    },
-    {
-      "id": "cpc-6-14-rain",
+      "id": "cpc-6-14-dry",
       "kind": "other",
       "level": "low",
       "title": {
-        "en": "Odds favor a drier than normal Christmas week",
-        "es": "Las probabilidades favorecen una semana de Navidad más seca de lo normal"
+        "en": "Odds favor a drier and mostly warmer pattern late December",
+        "es": "Las probabilidades favorecen un patrón más seco y mayormente cálido a fines de diciembre"
       },
       "body": {
-        "en": "For December 25 to 29, odds favor below normal rain across all of Texas, and above normal temperatures in North and West Texas. This is a tilt in the odds, not a forecast of exact weather.",
-        "es": "Del 25 al 29 de diciembre, las probabilidades favorecen menos lluvia de lo normal en todo Texas y temperaturas sobre lo normal en el norte y oeste. Es una inclinación de probabilidades, no un pronóstico exacto."
+        "en": "From Dec 25 into early January, odds favor below normal rain across Texas and above normal temperatures in north and west Texas, with South Texas near normal at first. This is a tilt in the odds, not a sure forecast.",
+        "es": "Del 25 de diciembre a principios de enero, las probabilidades favorecen menos lluvia de lo normal en todo Texas y temperaturas sobre lo normal en el norte y oeste, con el sur de Texas cerca de lo normal al inicio. Es una inclinación de probabilidades, no un pronóstico seguro."
       },
       "window": {
         "start": "2026-12-25T06:00:00Z",
-        "end": "2026-12-30T06:00:00Z"
+        "end": "2027-01-03T06:00:00Z"
       },
       "source": {
         "name": "NWS Climate Prediction Center",
@@ -126,8 +104,8 @@
         "es": "La sequía cubre cerca de un tercio de Texas"
       },
       "body": {
-        "en": "About 36 percent of Texas is in moderate drought or worse and about 12 percent in severe drought or worse, little changed from the week before.",
-        "es": "Cerca del 36 por ciento de Texas está en sequía moderada o peor y cerca del 12 por ciento en sequía severa o peor, casi igual que la semana anterior."
+        "en": "About 36 percent of Texas is in moderate drought or worse, 12 percent in severe drought or worse, and 4 percent in extreme drought or worse. This is little changed from the week before.",
+        "es": "Cerca del 36 por ciento de Texas está en sequía moderada o peor, el 12 por ciento en sequía severa o peor, y el 4 por ciento en sequía extrema o peor. Hay poco cambio respecto a la semana anterior."
       },
       "window": {
         "start": "2026-12-15T12:00:00Z",

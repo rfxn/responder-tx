@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T10:29:00Z",
+ "generated": "2026-12-21T10:29:00Z",
  "walked": 761,
  "failed": 0,
  "source": "NOAA NWPS flood.crests.historic (all-time crest of record at each gauge)",
@@ -747,8 +747,8 @@
   },
   "CTKT2": {
    "name": "Dry Devils River near Comstock",
-   "record_ft": 10.3,
-   "record_date": "1986-09-14"
+   "record_ft": 10.45,
+   "record_date": "2026-11-10"
   },
   "CTNT2": {
    "name": "North Bosque River near Clifton",

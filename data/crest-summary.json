@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-21T17:10:14Z",
+ "generated": "2026-12-21T18:10:17Z",
  "event": "July to December 2026",
  "window": {
   "first": "2026-07-05T00:00:00Z",
-  "last": "2026-12-21T17:08:00Z"
+  "last": "2026-12-21T18:08:00Z"
  },
  "source": "NOAA NWS/NWPS observed stages via committed gauges-snapshot.json archive; pre-archive window reconstructed from USGS/NWPS observed via the chunked playback archive under history/",
  "gauges": [
@@ -1716,7 +1716,7 @@
  ],
  "retained_gauges": 110,
  "skipped_commits": 0,
- "implausible_readings": 563,
+ "implausible_readings": 564,
  "backfill": {
   "from": "2026-07-05T00:00:00Z",
   "until": "2026-07-17T15:31:40Z",

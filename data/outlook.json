@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-21T15:11:54Z",
-  "validUntil": "2026-12-22T06:11:54Z",
+  "generated": "2026-12-21T17:11:43Z",
+  "validUntil": "2026-12-21T21:11:43Z",
   "author": "steward",
   "headline": {
-    "en": "Severe storms are possible Tuesday from the Panhandle to Southeast Texas, after fire weather in West Texas Monday and Tuesday, then a cooler, drier turn.",
-    "es": "Se esperan tormentas fuertes posibles el martes desde el Panhandle hasta el sureste de Texas, tras clima de riesgo de incendios en el oeste de Texas el lunes y martes."
+    "en": "Severe storms are possible Tuesday in parts of Texas, with fire weather concerns in West Texas Monday and Tuesday.",
+    "es": "Se esperan posibles tormentas severas el martes en partes de Texas, con riesgo de incendios en el oeste de Texas el lunes y el martes."
   },
   "items": [
     {
@@ -12,12 +12,12 @@
       "kind": "severe",
       "level": "elevated",
       "title": {
-        "en": "Slight risk of severe storms Tuesday into Tuesday night",
-        "es": "Riesgo ligero de tormentas fuertes el martes y la noche del martes"
+        "en": "Severe storms possible Tuesday into Tuesday night",
+        "es": "Posibles tormentas severas el martes y la noche del martes"
       },
       "body": {
-        "en": "Large hail, damaging wind and a few tornadoes are possible Tuesday afternoon and night from the Panhandle and west-central Texas to North Texas. Damaging gusts are possible late Tuesday night in south-central and Southeast Texas.",
-        "es": "Granizo grande, vientos dañinos y algunos tornados son posibles el martes por la tarde y noche del Panhandle y el centro-oeste de Texas al norte de Texas. Hay ráfagas dañinas posibles el martes en la madrugada en el centro-sur y sureste de Texas."
+        "en": "Slight risk (level 2 of 5) Tuesday afternoon and night. Large hail, damaging wind and a few tornadoes are possible from the Panhandle and west-central Texas to north and southeast Texas.",
+        "es": "Riesgo ligero (nivel 2 de 5) el martes por la tarde y noche. Posible granizo grande, viento dañino y unos pocos tornados desde el Panhandle y el centro-oeste de Texas hasta el norte y el sureste de Texas."
       },
       "window": {
         "start": "2026-12-22T12:00:00Z",
@@ -34,12 +34,12 @@
       "kind": "fire",
       "level": "elevated",
       "title": {
-        "en": "Elevated to critical fire weather in West Texas Monday and Tuesday",
-        "es": "Clima de incendios elevado a crítico en el oeste de Texas el lunes y martes"
+        "en": "Fire weather in West Texas Monday and Tuesday",
+        "es": "Clima de incendios en el oeste de Texas el lunes y el martes"
       },
       "body": {
-        "en": "Warm, dry, windy weather is expected Monday in the High Plains, shifting south Tuesday to the Trans-Pecos, Western Hill Country and Rolling Plains. Large fires that are hard to control are expected to stay unlikely.",
-        "es": "Se espera clima cálido, seco y con viento el lunes en las Llanuras Altas, y el martes se mueve al sur hacia Trans-Pecos, el oeste del Hill Country y Rolling Plains. Los incendios grandes y difíciles de controlar seguirían siendo poco probables."
+        "en": "Elevated to critical fire weather Monday in the High Plains, shifting south Tuesday to the Trans-Pecos, Western Hill Country and Rolling Plains. Large, hard-to-control fires are expected to stay unlikely.",
+        "es": "Clima de incendios elevado a crítico el lunes en las Planicies Altas, y el martes se desplaza al sur hacia Trans-Pecos, el oeste del Hill Country y las Planicies Rodantes. Los incendios grandes siguen poco probables."
       },
       "window": {
         "start": "2026-12-21T06:00:00Z",
@@ -56,12 +56,12 @@
       "kind": "temperature",
       "level": "low",
       "title": {
-        "en": "Odds favor a warm, drier-than-normal stretch after Christmas",
-        "es": "Las probabilidades favorecen un periodo cálido y más seco de lo normal tras Navidad"
+        "en": "Odds favor a warm, drier-than-normal late December",
+        "es": "Probable fin de diciembre cálido y más seco de lo normal"
       },
       "body": {
-        "en": "Odds favor above normal temperatures across Texas from Dec 26 into early January. For Dec 26 to 30, odds also favor below normal precipitation in North and West Texas. This is a tilt in the odds, not a sure forecast.",
-        "es": "Las probabilidades favorecen temperaturas arriba de lo normal en Texas del 26 de diciembre a principios de enero. Del 26 al 30 de diciembre, también favorecen menos lluvia de lo normal en el norte y oeste de Texas. Es una inclinación de probabilidades, no un pronóstico seguro."
+        "en": "Odds favor above normal temperatures across Texas from Dec 26 to Jan 3, and below normal rain in north and west Texas Dec 26 to 30. This is a tilt in the odds, not a sure forecast.",
+        "es": "Las probabilidades favorecen temperaturas sobre lo normal en Texas del 26 de dic. al 3 de ene., y menos lluvia de lo normal en el norte y oeste de Texas del 26 al 30 de dic. Es una tendencia, no un pronóstico seguro."
       },
       "window": {
         "start": "2026-12-26T06:00:00Z",
@@ -78,12 +78,12 @@
       "kind": "drought",
       "level": "low",
       "title": {
-        "en": "About one third of Texas is in drought",
-        "es": "Cerca de un tercio de Texas está en sequía"
+        "en": "Drought covers part of Texas, little changed",
+        "es": "La sequía cubre parte de Texas, casi sin cambios"
       },
       "body": {
-        "en": "About 36 percent of Texas is in drought (D1 or worse) and about 12 percent is in severe drought or worse (D2 or worse). Extreme to exceptional drought covers about 4 percent. Little change from the week before.",
-        "es": "Cerca del 36 por ciento de Texas está en sequía (D1 o peor) y cerca del 12 por ciento en sequía severa o peor (D2 o peor). La sequía extrema a excepcional cubre cerca del 4 por ciento. Poco cambio desde la semana anterior."
+        "en": "About 12 percent of Texas is in severe drought or worse and about 4 percent in extreme drought or worse on the Dec 15 map, little changed from the week before.",
+        "es": "Cerca del 12 por ciento de Texas está en sequía severa o peor y cerca del 4 por ciento en sequía extrema o peor en el mapa del 15 de dic., casi igual que la semana anterior."
       },
       "window": {
         "start": "2026-12-15T12:00:00Z",

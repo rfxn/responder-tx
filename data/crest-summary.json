@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-21T00:10:38Z",
+ "generated": "2026-12-21T12:11:17Z",
  "event": "July to December 2026",
  "window": {
   "first": "2026-07-05T00:00:00Z",
-  "last": "2026-12-21T00:08:00Z"
+  "last": "2026-12-21T12:08:00Z"
  },
  "source": "NOAA NWS/NWPS observed stages via committed gauges-snapshot.json archive; pre-archive window reconstructed from USGS/NWPS observed via the chunked playback archive under history/",
  "gauges": [
@@ -953,11 +953,11 @@
    "last_in_flood": "2026-11-10T22:38:00Z",
    "ongoing": false,
    "record": {
-    "record_ft": 10.3,
-    "record_date": "1986-09-14",
-    "peak_pct": 101.3,
-    "exceeded": true,
-    "approached": false
+    "record_ft": 10.45,
+    "record_date": "2026-11-10",
+    "peak_pct": 99.8,
+    "exceeded": false,
+    "approached": true
    },
    "stale": false
   },

@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-22T00:41:46Z",
-  "validUntil": "2026-12-22T04:41:46Z",
+  "generated": "2026-12-22T01:41:47Z",
+  "validUntil": "2026-12-22T05:41:47Z",
   "author": "steward",
   "headline": {
-    "en": "Strong to severe storms are possible in parts of Texas Tuesday into early Wednesday, with strong West Texas winds Tuesday and fire concerns through the week.",
-    "es": "Posibles tormentas fuertes a severas en partes de Texas del martes a la madrugada del miércoles, con vientos fuertes en el oeste el martes y riesgo de incendios en la semana."
+    "en": "Severe storms are possible in parts of Texas Tuesday into Wednesday, with strong winds out west and moderate fire potential in dry, windy areas through the week.",
+    "es": "Posibles tormentas severas en partes de Texas del martes al miércoles, con vientos fuertes en el oeste y potencial moderado de incendios en zonas secas y ventosas durante la semana."
   },
   "items": [
     {
@@ -12,12 +12,12 @@
       "kind": "severe",
       "level": "elevated",
       "title": {
-        "en": "Severe storms possible Tuesday and Tuesday night",
-        "es": "Posibles tormentas severas el martes y martes por la noche"
+        "en": "Severe storms Tuesday into early Wednesday",
+        "es": "Tormentas severas del martes a la madrugada del miércoles"
       },
       "body": {
-        "en": "North Texas: damaging wind and a few tornadoes possible Tuesday evening. East Texas: large hail, wind, tornadoes. Coastal Plain: storms likely with the front late Tuesday night, with wind and some tornado threat.",
-        "es": "Norte de Texas: vientos dañinos y algunos tornados el martes en la noche. Este: granizo grande, viento y tornados. Llanura costera: tormentas probables con el frente tarde el martes, con viento y posibles tornados."
+        "en": "Slight risk: large hail, damaging winds and tornadoes possible in parts of Texas, including North and East Texas Tuesday afternoon and night, and the Coastal Plain late Tuesday night.",
+        "es": "Riesgo leve (Slight): posible granizo grande, vientos dañinos y tornados en partes de Texas, incluidos el norte y este el martes por la tarde y noche, y la planicie costera tarde el martes por la noche."
       },
       "window": {
         "start": "2026-12-22T12:00:00Z",
@@ -38,8 +38,8 @@
         "es": "Potencial moderado de incendios esta semana"
       },
       "body": {
-        "en": "Wind, dry air and freeze-cured grass raise fire concerns, mainly west and central. Friday humidity may drop below 15% in the Caprock, Rolling Plains and Hill Country. Large fire potential stays low.",
-        "es": "Viento, aire seco y pasto curado por heladas elevan el riesgo, sobre todo en el oeste y centro. El viernes la humedad puede bajar de 15% en Caprock, Rolling Plains y Hill Country. Bajo potencial de grandes incendios."
+        "en": "Dry, windy weather and freeze-cured grass raise fire potential, mainly west and central. Friday: humidity under 15% in the Caprock, Rolling Plains and Hill Country. Large fire potential stays low.",
+        "es": "Tiempo seco, viento y pasto curado por heladas elevan el potencial, sobre todo al oeste y centro. Viernes: humedad bajo 15% en Caprock, Rolling Plains y Hill Country. Bajo potencial de incendios grandes."
       },
       "window": {
         "start": "2026-12-21T06:00:00Z",
@@ -56,16 +56,16 @@
       "kind": "other",
       "level": "elevated",
       "title": {
-        "en": "Strong winds in West Texas Tuesday",
-        "es": "Vientos fuertes en el oeste de Texas el martes"
+        "en": "Strong winds in the Panhandle and far West Texas",
+        "es": "Vientos fuertes en el Panhandle y el extremo oeste de Texas"
       },
       "body": {
-        "en": "Behind a cold front, strong gusty winds are likely. Gusts of 50 to 60 mph are possible in parts of the southern Texas Panhandle and far West Texas.",
-        "es": "Detrás de un frente frío son probables vientos fuertes con ráfagas. Se esperan posibles ráfagas de 50 a 60 mph en partes del sur del Panhandle y el extremo oeste de Texas."
+        "en": "Behind the cold front, strong winds are likely. Gusts of 50 to 60 mph are possible in parts of the southern Texas Panhandle and far West Texas.",
+        "es": "Detrás del frente frío son probables vientos fuertes. Posibles ráfagas de 50 a 60 mph en partes del sur del Panhandle y el extremo oeste de Texas."
       },
       "window": {
-        "start": "2026-12-22T06:00:00Z",
-        "end": "2026-12-23T06:00:00Z"
+        "start": "2026-12-22T00:00:00Z",
+        "end": "2026-12-24T00:00:00Z"
       },
       "source": {
         "name": "NWS Weather Prediction Center",
@@ -74,20 +74,20 @@
       "issued": "2026-12-21T20:42:00Z"
     },
     {
-      "id": "tfs-weather-midweek",
+      "id": "tfs-winter-d2",
       "kind": "winter",
       "level": "low",
       "title": {
-        "en": "Rain chances, possible wintry mix, then cooler",
-        "es": "Posible lluvia y mezcla invernal, luego más fresco"
+        "en": "Wintry mix possible on the High Plains Tuesday",
+        "es": "Posible precipitación invernal en High Plains el martes"
       },
       "body": {
-        "en": "Wintry precipitation is possible in the High Plains Tuesday. Rain chances start Tuesday afternoon, highest in the east. Cooler Wednesday and Thursday across the eastern two thirds, then above normal again Friday.",
-        "es": "Posible precipitación invernal en High Plains el martes. Lluvia posible desde la tarde del martes, más en el este. Más fresco miércoles y jueves en los dos tercios del este; el viernes vuelve sobre lo normal."
+        "en": "Wintry precipitation is possible in the High Plains on Tuesday.",
+        "es": "Es posible que haya precipitación invernal en la región de High Plains el martes."
       },
       "window": {
         "start": "2026-12-22T06:00:00Z",
-        "end": "2026-12-25T06:00:00Z"
+        "end": "2026-12-23T06:00:00Z"
       },
       "source": {
         "name": "Texas A&M Forest Service",
@@ -100,12 +100,12 @@
       "kind": "temperature",
       "level": "low",
       "title": {
-        "en": "Odds favor warmer than normal into early January",
-        "es": "Probable clima más cálido de lo normal hasta inicios de enero"
+        "en": "Warmer than normal favored into early January",
+        "es": "Se favorece calor sobre lo normal hasta inicios de enero"
       },
       "body": {
-        "en": "Odds favor above normal temperatures statewide Dec 27 to Jan 4. Odds also favor above normal precipitation in North and South Texas from Dec 27, and in West Texas too from Dec 29.",
-        "es": "Se favorecen temperaturas sobre lo normal en todo Texas del 27 dic al 4 ene. También más lluvia de lo normal en el norte y sur de Texas desde el 27 dic, y en el oeste desde el 29 dic."
+        "en": "Odds favor above normal temperatures Dec 27 to Jan 4. Wetter than normal is also favored in North and South Texas, and in West Texas from Dec 29.",
+        "es": "Las probabilidades favorecen temperaturas sobre lo normal del 27 dic al 4 ene. También más lluvia de lo normal en el norte y sur de Texas, y en el oeste desde el 29 dic."
       },
       "window": {
         "start": "2026-12-27T06:00:00Z",
@@ -126,8 +126,8 @@
         "es": "Sequía en partes de Texas"
       },
       "body": {
-        "en": "About 36% of Texas is in drought. About 12% is in severe drought or worse, including about 4% in extreme or exceptional drought. Little changed from the week before.",
-        "es": "Cerca del 36% de Texas está en sequía. Cerca del 12% está en sequía severa o peor, incluido un 4% en sequía extrema o excepcional. Cambió poco respecto a la semana anterior."
+        "en": "As of Dec 15, about 36% of Texas is in drought (D1 to D4), including 12% in severe or worse and 4% in extreme or exceptional. Another 24% is abnormally dry.",
+        "es": "Al 15 dic, cerca del 36% de Texas está en sequía (D1 a D4), incluido un 12% en sequía severa o peor y un 4% en extrema o excepcional. Otro 24% está anormalmente seco."
       },
       "window": {
         "start": "2026-12-15T12:00:00Z",

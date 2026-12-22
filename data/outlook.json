@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-22T22:41:49Z",
-  "validUntil": "2026-12-23T02:41:49Z",
+  "generated": "2026-12-22T23:41:46Z",
+  "validUntil": "2026-12-23T03:41:46Z",
   "author": "steward",
   "headline": {
-    "en": "Severe storms are possible in parts of Texas tonight and snow in the northern Panhandle, followed by dry, windy fire weather in parts of the state Wednesday into the weekend.",
-    "es": "Posibles tormentas severas en partes de Texas esta noche y nieve en el norte del Panhandle, seguidas de tiempo seco y ventoso con riesgo de incendios en partes del estado del miércoles al fin de semana."
+    "en": "Severe storms are possible in parts of Texas tonight and snow in the northern Panhandle, then dry, breezy weather brings fire concerns from Wednesday into the weekend.",
+    "es": "Esta noche son posibles tormentas severas en partes de Texas y nieve en el norte del Panhandle; luego, tiempo seco y ventoso traerá riesgo de incendios del miércoles al fin de semana."
   },
   "items": [
     {
@@ -12,12 +12,12 @@
       "kind": "severe",
       "level": "elevated",
       "title": {
-        "en": "Severe storms possible through tonight",
-        "es": "Posibles tormentas severas hasta esta noche"
+        "en": "Severe storms tonight",
+        "es": "Tormentas severas esta noche"
       },
       "body": {
-        "en": "Slight risk in coastal and Southeast Texas: damaging wind and tornadoes, a couple possibly strong. Northwest Texas may see damaging wind, hail and a couple of tornadoes; strong gusts possible in the Panhandle and South Plains.",
-        "es": "Riesgo leve en la costa y el sureste de Texas: vientos dañinos y tornados, quizá un par fuertes. En el noroeste: vientos dañinos, granizo y un par de tornados; posibles ráfagas fuertes en el Panhandle y South Plains."
+        "en": "Slight risk from coastal and Southeast Texas eastward: damaging wind and tornadoes, a couple possibly strong. Storms in the Panhandle, South Plains and northwest Texas may also bring strong winds or hail.",
+        "es": "Riesgo leve desde la costa y el sureste de Texas hacia el este: vientos dañinos y tornados, un par quizá fuertes. En el Panhandle, South Plains y noroeste de Texas también puede haber vientos fuertes o granizo."
       },
       "window": {
         "start": "2026-12-22T20:00:00Z",
@@ -34,12 +34,12 @@
       "kind": "fire",
       "level": "low",
       "title": {
-        "en": "Elevated fire weather Wednesday",
-        "es": "Condiciones elevadas para incendios el miércoles"
+        "en": "Wednesday fire weather: South Texas",
+        "es": "Miércoles: riesgo de incendios en el sur de Texas"
       },
       "body": {
-        "en": "South and south-central Texas, including the Rio Grande Plains: dry, breezy conditions Wednesday, northwest to north winds of 15 to 25 mph with higher gusts and very low humidity. Conditions improve late afternoon and evening.",
-        "es": "Sur y centro-sur de Texas, incluidas las Rio Grande Plains: miércoles seco y ventoso, vientos del noroeste al norte de 15 a 25 mph con ráfagas más fuertes y humedad muy baja. Mejora a finales de la tarde y por la noche."
+        "en": "Elevated fire weather in South and South-Central Texas, including the Rio Grande Plains: northwest to north winds of 15 to 25 mph, higher gusts and very dry air. Conditions improve late afternoon into evening.",
+        "es": "Riesgo elevado en el sur y centro-sur de Texas, incluidas las Rio Grande Plains: vientos del noroeste al norte de 15 a 25 mph, ráfagas más fuertes y aire muy seco. Mejora al final de la tarde y en la noche."
       },
       "window": {
         "start": "2026-12-23T12:00:00Z",
@@ -56,15 +56,15 @@
       "kind": "fire",
       "level": "elevated",
       "title": {
-        "en": "Moderate wildfire potential this week",
-        "es": "Potencial moderado de incendios esta semana"
+        "en": "Fire potential Thursday to Sunday",
+        "es": "Potencial de incendios de jueves a domingo"
       },
       "body": {
-        "en": "Moderate initial attack potential continues into the weekend, mainly where freeze-cured grass meets dry, windy weather. Friday is a focus in West and Central Texas, with humidity below 15%. Large fire potential stays low.",
-        "es": "El potencial moderado de ataque inicial sigue hasta el fin de semana, sobre todo con pasto seco por heladas y tiempo seco y ventoso. Atención el viernes en el oeste y centro, con humedad bajo 15%. Bajo potencial de incendios grandes."
+        "en": "Moderate potential for new fires, with a focus Friday in West and Central Texas: humidity below 15% and winds of 15 to 20 mph. Large fire potential stays low. Conditions improve Sunday.",
+        "es": "Potencial moderado de nuevos incendios, sobre todo el viernes en el oeste y centro de Texas: humedad bajo 15% y vientos de 15 a 20 mph. El potencial de incendios grandes sigue bajo. Mejora el domingo."
       },
       "window": {
-        "start": "2026-12-22T06:00:00Z",
+        "start": "2026-12-24T06:00:00Z",
         "end": "2026-12-28T06:00:00Z"
       },
       "source": {
@@ -78,12 +78,12 @@
       "kind": "winter",
       "level": "elevated",
       "title": {
-        "en": "Snow in the northern Panhandle tonight",
-        "es": "Nieve en el norte del Panhandle esta noche"
+        "en": "Snow in the northern Panhandle",
+        "es": "Nieve en el norte del Panhandle"
       },
       "body": {
-        "en": "Accumulating snow is expected from the northern Texas Panhandle into Kansas as a storm moves northeast. The forecast is 3 to 6 inches along that corridor, with locally higher amounts.",
-        "es": "Se espera acumulación de nieve desde el norte del Panhandle de Texas hasta Kansas mientras una tormenta avanza al noreste. Se pronostican de 3 a 6 pulgadas en esa franja, con cantidades mayores en algunos puntos."
+        "en": "Accumulating snow is forecast tonight from the northern Texas Panhandle northeastward into Kansas. Totals along that whole corridor are 3 to 6 inches, locally higher.",
+        "es": "Se pronostica acumulación de nieve esta noche desde el norte del Texas Panhandle hacia el noreste hasta Kansas. En todo ese corredor se esperan de 3 a 6 pulgadas, más en algunos puntos."
       },
       "window": {
         "start": "2026-12-23T00:00:00Z",
@@ -100,12 +100,12 @@
       "kind": "temperature",
       "level": "low",
       "title": {
-        "en": "Odds favor a warmer, wetter turn of the year",
-        "es": "Probable fin de año más cálido y lluvioso"
+        "en": "Warmer and wetter lean into early January",
+        "es": "Tendencia cálida y húmeda hasta inicios de enero"
       },
       "body": {
-        "en": "For Dec. 28 to Jan. 5, odds favor above normal temperatures and above normal precipitation across Texas. This is a tilt in the odds, not a forecast of any particular storm.",
-        "es": "Del 28 de diciembre al 5 de enero, las probabilidades favorecen temperaturas y precipitación por encima de lo normal en Texas. Es una tendencia en las probabilidades, no el pronóstico de una tormenta en particular."
+        "en": "From December 28 to January 5, odds favor above normal temperatures and above normal precipitation across Texas.",
+        "es": "Del 28 de diciembre al 5 de enero, las probabilidades favorecen temperaturas y precipitación por encima de lo normal en Texas."
       },
       "window": {
         "start": "2026-12-28T06:00:00Z",

@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-22T19:25:28Z",
+ "generated": "2026-12-22T20:25:43Z",
  "event": "July to December 2026",
  "window": {
   "first": "2026-07-05T00:00:00Z",
-  "last": "2026-12-22T19:23:00Z"
+  "last": "2026-12-22T20:23:00Z"
  },
  "source": "NOAA NWS/NWPS observed stages via committed gauges-snapshot.json archive; pre-archive window reconstructed from USGS/NWPS observed via the chunked playback archive under history/",
  "gauges": [
@@ -210,25 +210,6 @@
     "peak_pct": 99.7,
     "exceeded": false,
     "approached": true
-   },
-   "stale": false
-  },
-  {
-   "lid": "DLLT2",
-   "name": "Leon River near DeLeon",
-   "peak": 29.39,
-   "peak_time": "2026-12-22T18:23:00Z",
-   "peak_category": "major",
-   "unit": "ft",
-   "first_in_flood": "2026-12-22T18:23:00Z",
-   "last_in_flood": "2026-12-22T18:23:00Z",
-   "ongoing": false,
-   "record": {
-    "record_ft": 19.78,
-    "record_date": "2007-06-28",
-    "peak_pct": 148.6,
-    "exceeded": true,
-    "approached": false
    },
    "stale": false
   },
@@ -1733,9 +1714,9 @@
    "stale": false
   }
  ],
- "retained_gauges": 111,
+ "retained_gauges": 110,
  "skipped_commits": 0,
- "implausible_readings": 567,
+ "implausible_readings": 568,
  "backfill": {
   "from": "2026-07-05T00:00:00Z",
   "until": "2026-07-17T15:31:40Z",

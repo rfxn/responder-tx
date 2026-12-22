@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-22T01:41:47Z",
-  "validUntil": "2026-12-22T05:41:47Z",
+  "generated": "2026-12-22T02:41:48Z",
+  "validUntil": "2026-12-22T06:41:48Z",
   "author": "steward",
   "headline": {
-    "en": "Severe storms are possible in parts of Texas Tuesday into Wednesday, with strong winds out west and moderate fire potential in dry, windy areas through the week.",
-    "es": "Posibles tormentas severas en partes de Texas del martes al miércoles, con vientos fuertes en el oeste y potencial moderado de incendios en zonas secas y ventosas durante la semana."
+    "en": "Texas faces strong to severe storms Tuesday and Tuesday night, very gusty west winds in the west, and fire potential through the week as drier air follows a cold front.",
+    "es": "Texas enfrenta tormentas fuertes a severas el martes y la noche del martes, ráfagas muy fuertes en el oeste y potencial de incendios esta semana al entrar aire más seco tras un frente frío."
   },
   "items": [
     {
@@ -12,12 +12,12 @@
       "kind": "severe",
       "level": "elevated",
       "title": {
-        "en": "Severe storms Tuesday into early Wednesday",
-        "es": "Tormentas severas del martes a la madrugada del miércoles"
+        "en": "Severe storms Tuesday into Wednesday",
+        "es": "Tormentas severas del martes al miércoles"
       },
       "body": {
-        "en": "Slight risk: large hail, damaging winds and tornadoes possible in parts of Texas, including North and East Texas Tuesday afternoon and night, and the Coastal Plain late Tuesday night.",
-        "es": "Riesgo leve (Slight): posible granizo grande, vientos dañinos y tornados en partes de Texas, incluidos el norte y este el martes por la tarde y noche, y la planicie costera tarde el martes por la noche."
+        "en": "North, East and coastal plain Texas: storms may bring large hail, damaging winds and a few tornadoes, Tuesday afternoon through the night. Some may linger on the upper coast Wednesday morning.",
+        "es": "Norte, este y llanura costera de Texas: posible granizo grande, vientos dañinos y algunos tornados, del martes por la tarde a la noche. Algunas tormentas pueden seguir en la costa alta el miércoles temprano."
       },
       "window": {
         "start": "2026-12-22T12:00:00Z",
@@ -38,8 +38,8 @@
         "es": "Potencial moderado de incendios esta semana"
       },
       "body": {
-        "en": "Dry, windy weather and freeze-cured grass raise fire potential, mainly west and central. Friday: humidity under 15% in the Caprock, Rolling Plains and Hill Country. Large fire potential stays low.",
-        "es": "Tiempo seco, viento y pasto curado por heladas elevan el potencial, sobre todo al oeste y centro. Viernes: humedad bajo 15% en Caprock, Rolling Plains y Hill Country. Bajo potencial de incendios grandes."
+        "en": "Wind, dry air and frozen, cured grass raise fire potential, mainly west and central. Tuesday gusts may hit 50 to 60 mph in the Caprock and Southern Plains. Friday turns very dry. Large fire potential stays low.",
+        "es": "Viento, aire seco y pasto curado por heladas elevan el potencial, sobre todo en el oeste y centro. Martes: ráfagas de 50 a 60 mph posibles en el Caprock y Southern Plains. Viernes muy seco. Bajo potencial de incendios grandes."
       },
       "window": {
         "start": "2026-12-21T06:00:00Z",
@@ -52,38 +52,16 @@
       "issued": "2026-12-21T19:38:17Z"
     },
     {
-      "id": "wpc-short-wind",
-      "kind": "other",
-      "level": "elevated",
-      "title": {
-        "en": "Strong winds in the Panhandle and far West Texas",
-        "es": "Vientos fuertes en el Panhandle y el extremo oeste de Texas"
-      },
-      "body": {
-        "en": "Behind the cold front, strong winds are likely. Gusts of 50 to 60 mph are possible in parts of the southern Texas Panhandle and far West Texas.",
-        "es": "Detrás del frente frío son probables vientos fuertes. Posibles ráfagas de 50 a 60 mph en partes del sur del Panhandle y el extremo oeste de Texas."
-      },
-      "window": {
-        "start": "2026-12-22T00:00:00Z",
-        "end": "2026-12-24T00:00:00Z"
-      },
-      "source": {
-        "name": "NWS Weather Prediction Center",
-        "url": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=pmdspd"
-      },
-      "issued": "2026-12-21T20:42:00Z"
-    },
-    {
       "id": "tfs-winter-d2",
       "kind": "winter",
       "level": "low",
       "title": {
-        "en": "Wintry mix possible on the High Plains Tuesday",
-        "es": "Posible precipitación invernal en High Plains el martes"
+        "en": "Wintry mix possible in High Plains",
+        "es": "Posible precipitación invernal en High Plains"
       },
       "body": {
         "en": "Wintry precipitation is possible in the High Plains on Tuesday.",
-        "es": "Es posible que haya precipitación invernal en la región de High Plains el martes."
+        "es": "Es posible que caiga precipitación invernal en las High Plains el martes."
       },
       "window": {
         "start": "2026-12-22T06:00:00Z",
@@ -96,16 +74,38 @@
       "issued": "2026-12-21T19:38:17Z"
     },
     {
-      "id": "cpc-6-14",
+      "id": "cpc-6-14-rain",
+      "kind": "rain",
+      "level": "low",
+      "title": {
+        "en": "Wetter odds late December into early January",
+        "es": "Más probabilidad de lluvia a fin de año"
+      },
+      "body": {
+        "en": "Odds favor above normal precipitation in North and South Texas Dec. 27 to 31, with West Texas near normal. For Dec. 29 to Jan. 4, odds favor wetter than normal across Texas.",
+        "es": "Se favorece precipitación arriba de lo normal en el norte y sur de Texas del 27 al 31 de dic., y cerca de lo normal en el oeste. Del 29 de dic. al 4 de ene., se favorece más humedad de lo normal en todo Texas."
+      },
+      "window": {
+        "start": "2026-12-27T06:00:00Z",
+        "end": "2027-01-05T06:00:00Z"
+      },
+      "source": {
+        "name": "NWS Climate Prediction Center",
+        "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
+      },
+      "issued": "2026-12-21T20:00:00Z"
+    },
+    {
+      "id": "cpc-6-14-temp",
       "kind": "temperature",
       "level": "low",
       "title": {
-        "en": "Warmer than normal favored into early January",
-        "es": "Se favorece calor sobre lo normal hasta inicios de enero"
+        "en": "Warmer than normal favored",
+        "es": "Se favorecen temperaturas cálidas"
       },
       "body": {
-        "en": "Odds favor above normal temperatures Dec 27 to Jan 4. Wetter than normal is also favored in North and South Texas, and in West Texas from Dec 29.",
-        "es": "Las probabilidades favorecen temperaturas sobre lo normal del 27 dic al 4 ene. También más lluvia de lo normal en el norte y sur de Texas, y en el oeste desde el 29 dic."
+        "en": "Odds favor above normal temperatures across Texas from Dec. 27 through Jan. 4.",
+        "es": "Las probabilidades favorecen temperaturas arriba de lo normal en todo Texas del 27 de diciembre al 4 de enero."
       },
       "window": {
         "start": "2026-12-27T06:00:00Z",
@@ -122,12 +122,12 @@
       "kind": "drought",
       "level": "elevated",
       "title": {
-        "en": "Drought in parts of Texas",
-        "es": "Sequía en partes de Texas"
+        "en": "Drought persists in parts of Texas",
+        "es": "La sequía persiste en partes de Texas"
       },
       "body": {
-        "en": "As of Dec 15, about 36% of Texas is in drought (D1 to D4), including 12% in severe or worse and 4% in extreme or exceptional. Another 24% is abnormally dry.",
-        "es": "Al 15 dic, cerca del 36% de Texas está en sequía (D1 a D4), incluido un 12% en sequía severa o peor y un 4% en extrema o excepcional. Otro 24% está anormalmente seco."
+        "en": "As of Dec. 15, about 36% of Texas was in drought, including about 12% in severe or worse and 4% in extreme or exceptional. Another 24% or so was abnormally dry.",
+        "es": "Al 15 de dic., cerca del 36% de Texas estaba en sequía, incluido un 12% en nivel severo o peor y un 4% en extremo o excepcional. Otro 24% aproximadamente estaba anormalmente seco."
       },
       "window": {
         "start": "2026-12-15T12:00:00Z",

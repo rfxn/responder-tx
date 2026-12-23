@@ -1,1 +1,1 @@
-{"generated":"2026-12-23T01:24:22Z","source":{"name":"FEMA National Shelter System (ARC sync)","url":"https://gis.fema.gov/arcgis/rest/services/NSS/OpenShelters/MapServer/0"},"shelters":[{"name":"South Main Baptist Church","address":"200 Colquitt Street, Houston, TX 77002","lat":29.73722,"lon":-95.38185,"status":"OPEN","capacity":225,"occupancy":21}]}
+{"generated":"2026-12-23T02:24:28Z","source":{"name":"FEMA National Shelter System (ARC sync)","url":"https://gis.fema.gov/arcgis/rest/services/NSS/OpenShelters/MapServer/0"},"shelters":[]}

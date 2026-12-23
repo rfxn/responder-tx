@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-22T23:41:46Z",
-  "validUntil": "2026-12-23T03:41:46Z",
+  "generated": "2026-12-23T00:41:46Z",
+  "validUntil": "2026-12-23T04:41:46Z",
   "author": "steward",
   "headline": {
-    "en": "Severe storms are possible in parts of Texas tonight and snow in the northern Panhandle, then dry, breezy weather brings fire concerns from Wednesday into the weekend.",
-    "es": "Esta noche son posibles tormentas severas en partes de Texas y nieve en el norte del Panhandle; luego, tiempo seco y ventoso traerá riesgo de incendios del miércoles al fin de semana."
+    "en": "Severe storms are possible in parts of Texas tonight, with snow in the northern Panhandle, then cooler, dry and breezy weather that raises fire danger in parts of the state.",
+    "es": "Esta noche son posibles tormentas severas en partes de Texas, con nieve en el norte del Panhandle, y luego un tiempo más fresco, seco y ventoso que eleva el peligro de incendios en partes del estado."
   },
   "items": [
     {
@@ -12,12 +12,12 @@
       "kind": "severe",
       "level": "elevated",
       "title": {
-        "en": "Severe storms tonight",
-        "es": "Tormentas severas esta noche"
+        "en": "Severe storms possible tonight",
+        "es": "Posibles tormentas severas esta noche"
       },
       "body": {
-        "en": "Slight risk from coastal and Southeast Texas eastward: damaging wind and tornadoes, a couple possibly strong. Storms in the Panhandle, South Plains and northwest Texas may also bring strong winds or hail.",
-        "es": "Riesgo leve desde la costa y el sureste de Texas hacia el este: vientos dañinos y tornados, un par quizá fuertes. En el Panhandle, South Plains y noroeste de Texas también puede haber vientos fuertes o granizo."
+        "en": "Tuesday night: slight risk in Coastal and Southeast Texas, where a couple of strong tornadoes are possible. Storms in the Panhandle and northwest Texas may also bring damaging wind, hail or tornadoes.",
+        "es": "Martes por la noche: riesgo leve en la costa y el sureste de Texas, con posibles tornados fuertes. Las tormentas en el Panhandle y el noroeste de Texas también podrían traer vientos dañinos, granizo o tornados."
       },
       "window": {
         "start": "2026-12-22T20:00:00Z",
@@ -30,16 +30,38 @@
       "issued": "2026-12-22T19:45:00Z"
     },
     {
+      "id": "wpc-short-snow",
+      "kind": "winter",
+      "level": "elevated",
+      "title": {
+        "en": "Snow in the northern Panhandle",
+        "es": "Nieve en el norte del Panhandle"
+      },
+      "body": {
+        "en": "Accumulating snow is forecast from the northern Texas Panhandle into Kansas as a storm system moves northeast. Totals along that corridor are 3 to 6 inches, locally higher.",
+        "es": "Se pronostica acumulación de nieve desde el norte del Panhandle de Texas hasta Kansas mientras el sistema avanza al noreste. En esa franja se esperan de 3 a 6 pulgadas, con más en algunos puntos."
+      },
+      "window": {
+        "start": "2026-12-23T00:00:00Z",
+        "end": "2026-12-23T12:00:00Z"
+      },
+      "source": {
+        "name": "NWS Weather Prediction Center",
+        "url": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=pmdspd"
+      },
+      "issued": "2026-12-22T20:18:00Z"
+    },
+    {
       "id": "spc-fire-d2",
       "kind": "fire",
       "level": "low",
       "title": {
-        "en": "Wednesday fire weather: South Texas",
-        "es": "Miércoles: riesgo de incendios en el sur de Texas"
+        "en": "Wednesday fire weather in South Texas",
+        "es": "Condiciones de incendio el miércoles en el sur de Texas"
       },
       "body": {
-        "en": "Elevated fire weather in South and South-Central Texas, including the Rio Grande Plains: northwest to north winds of 15 to 25 mph, higher gusts and very dry air. Conditions improve late afternoon into evening.",
-        "es": "Riesgo elevado en el sur y centro-sur de Texas, incluidas las Rio Grande Plains: vientos del noroeste al norte de 15 a 25 mph, ráfagas más fuertes y aire muy seco. Mejora al final de la tarde y en la noche."
+        "en": "Elevated fire weather Wednesday in South and South-Central Texas: north to northwest winds of 15 to 25 mph, gusts up to 40 mph, and humidity of 15 to 20%, even lower along the Rio Grande.",
+        "es": "Riesgo elevado el miércoles en el sur y centro-sur de Texas: vientos del norte al noroeste de 15 a 25 mph, ráfagas de hasta 40 mph y humedad de 15 a 20%, aún más baja a lo largo del Río Grande."
       },
       "window": {
         "start": "2026-12-23T12:00:00Z",
@@ -56,15 +78,15 @@
       "kind": "fire",
       "level": "elevated",
       "title": {
-        "en": "Fire potential Thursday to Sunday",
-        "es": "Potencial de incendios de jueves a domingo"
+        "en": "Moderate fire potential through the weekend",
+        "es": "Potencial moderado de incendios hasta el fin de semana"
       },
       "body": {
-        "en": "Moderate potential for new fires, with a focus Friday in West and Central Texas: humidity below 15% and winds of 15 to 20 mph. Large fire potential stays low. Conditions improve Sunday.",
-        "es": "Potencial moderado de nuevos incendios, sobre todo el viernes en el oeste y centro de Texas: humedad bajo 15% y vientos de 15 a 20 mph. El potencial de incendios grandes sigue bajo. Mejora el domingo."
+        "en": "Moderate potential for new fires where dry, breezy weather meets freeze-cured grass. Friday is a focus in West and Central Texas. Large-fire potential stays low. Conditions improve Sunday.",
+        "es": "Potencial moderado de nuevos incendios donde el tiempo seco y ventoso coincide con pasto curado por heladas. Atención el viernes en el oeste y centro de Texas. Bajo potencial de incendios grandes. Mejora el domingo."
       },
       "window": {
-        "start": "2026-12-24T06:00:00Z",
+        "start": "2026-12-23T06:00:00Z",
         "end": "2026-12-28T06:00:00Z"
       },
       "source": {
@@ -74,38 +96,16 @@
       "issued": "2026-12-21T19:38:17Z"
     },
     {
-      "id": "wpc-short-snow",
-      "kind": "winter",
-      "level": "elevated",
-      "title": {
-        "en": "Snow in the northern Panhandle",
-        "es": "Nieve en el norte del Panhandle"
-      },
-      "body": {
-        "en": "Accumulating snow is forecast tonight from the northern Texas Panhandle northeastward into Kansas. Totals along that whole corridor are 3 to 6 inches, locally higher.",
-        "es": "Se pronostica acumulación de nieve esta noche desde el norte del Texas Panhandle hacia el noreste hasta Kansas. En todo ese corredor se esperan de 3 a 6 pulgadas, más en algunos puntos."
-      },
-      "window": {
-        "start": "2026-12-23T00:00:00Z",
-        "end": "2026-12-23T12:00:00Z"
-      },
-      "source": {
-        "name": "NWS Weather Prediction Center",
-        "url": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=pmdspd"
-      },
-      "issued": "2026-12-22T20:18:00Z"
-    },
-    {
       "id": "cpc-6-14",
-      "kind": "temperature",
+      "kind": "other",
       "level": "low",
       "title": {
-        "en": "Warmer and wetter lean into early January",
-        "es": "Tendencia cálida y húmeda hasta inicios de enero"
+        "en": "Odds favor a warmer, wetter turn of the year",
+        "es": "Se favorece un fin de año más cálido y húmedo"
       },
       "body": {
-        "en": "From December 28 to January 5, odds favor above normal temperatures and above normal precipitation across Texas.",
-        "es": "Del 28 de diciembre al 5 de enero, las probabilidades favorecen temperaturas y precipitación por encima de lo normal en Texas."
+        "en": "From Dec 28 to Jan 5, odds favor above-normal temperatures and above-normal precipitation across Texas. This is a tilt in the odds, not a forecast of any particular storm.",
+        "es": "Del 28 de diciembre al 5 de enero, las probabilidades favorecen temperaturas y precipitación por encima de lo normal en Texas. Es una tendencia, no el pronóstico de una tormenta en particular."
       },
       "window": {
         "start": "2026-12-28T06:00:00Z",

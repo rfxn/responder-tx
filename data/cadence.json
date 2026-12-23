@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-23T08:25:58Z",
+ "generated": "2026-12-23T09:25:43Z",
  "mode": "adverse",
  "intervalMin": 60,
  "since": "2026-12-22T18:23:08Z",
- "nextDueBy": "2026-12-23T09:23:00Z",
+ "nextDueBy": "2026-12-23T10:23:00Z",
  "reasons": [
-  "Severe Thunderstorm Warning (1)",
+  "Severe Thunderstorm Warning (2)",
   "Gauges in flood (3)"
  ],
  "reasonCodes": [
   {
    "code": "alert",
    "event": "Severe Thunderstorm Warning",
-   "n": 1
+   "n": 2
   },
   {
    "code": "gauges",

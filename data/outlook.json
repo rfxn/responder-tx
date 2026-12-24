@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-24T01:41:40Z",
-  "validUntil": "2026-12-24T05:41:40Z",
+  "generated": "2026-12-24T06:11:41Z",
+  "validUntil": "2026-12-24T10:11:41Z",
   "author": "steward",
   "headline": {
-    "en": "Dry air keeps fire potential up in parts of Texas into the weekend, especially Friday, and odds favor warmer than normal weather from Dec. 29 into early January.",
-    "es": "El aire seco mantiene el potencial de incendios en partes de Texas hasta el fin de semana, sobre todo el viernes, y se favorece un clima más cálido de lo normal del 29 de dic. a principios de enero."
+    "en": "Dry, breezy weather brings fire concerns to parts of Texas through the weekend, especially Friday, and odds favor warmer than normal days from Dec 29 into early January.",
+    "es": "El tiempo seco y con viento trae riesgo de incendios a partes de Texas hasta el fin de semana, sobre todo el viernes, y es probable calor sobre lo normal del 29 de diciembre a inicios de enero."
   },
   "items": [
     {
@@ -12,12 +12,12 @@
       "kind": "rain",
       "level": "none",
       "title": {
-        "en": "Friday: very low flash flood rain risk",
-        "es": "Viernes: riesgo muy bajo de lluvia para inundaciones repentinas"
+        "en": "Very low flash flood rain risk Friday",
+        "es": "Riesgo muy bajo de lluvia para inundación repentina el viernes"
       },
       "body": {
-        "en": "From Friday morning to Saturday morning, the chance of rain heavy enough to cause flash flooding is less than 5 percent.",
-        "es": "Del viernes por la mañana al sábado por la mañana, la probabilidad de lluvia capaz de causar inundaciones repentinas es menor del 5 por ciento."
+        "en": "From Friday morning to Saturday morning, the chance of rain heavy enough to exceed flash flood guidance is under 5 percent. This outlook does not describe river levels.",
+        "es": "Del viernes en la mañana al sábado en la mañana, la probabilidad de lluvia que supere la guía de inundación repentina es menor de 5 por ciento. Este pronóstico no describe el nivel de los ríos."
       },
       "window": {
         "start": "2026-12-25T12:00:00Z",
@@ -34,12 +34,12 @@
       "kind": "rain",
       "level": "low",
       "title": {
-        "en": "Wetter odds for West and North Texas",
-        "es": "Se favorece más lluvia en el oeste y norte de Texas"
+        "en": "Wetter odds for parts of Texas, Dec 29 to Jan 6",
+        "es": "Posible más lluvia en partes de Texas, 29 dic. a 6 ene."
       },
       "body": {
-        "en": "Odds favor above normal precipitation in West Texas from Dec. 29 to Jan. 6, and in North Texas from Dec. 31 to Jan. 6. This is a tilt in the odds, not a storm forecast.",
-        "es": "Se favorece precipitación sobre lo normal en el oeste de Texas del 29 de dic. al 6 de ene., y en el norte del 31 de dic. al 6 de ene. Es una inclinación en las probabilidades, no un pronóstico de tormenta."
+        "en": "Odds favor above normal precipitation in West Texas from Dec 29, and in West and North Texas from Dec 31 to Jan 6. South Texas leans near normal. This is a tilt in the odds, not a storm forecast.",
+        "es": "Es probable precipitación sobre lo normal en el oeste de Texas desde el 29 dic., y en el oeste y norte del 31 dic. al 6 ene. El sur estaría cerca de lo normal. Es una tendencia, no un pronóstico de tormenta."
       },
       "window": {
         "start": "2026-12-29T06:00:00Z",
@@ -52,16 +52,16 @@
       "issued": "2026-12-23T20:00:00Z"
     },
     {
-      "id": "spc-d3",
+      "id": "spc-d2",
       "kind": "severe",
       "level": "none",
       "title": {
-        "en": "Friday: severe storms unlikely",
-        "es": "Viernes: tormentas severas poco probables"
+        "en": "Severe storms unlikely Friday",
+        "es": "Tormentas severas poco probables el viernes"
       },
       "body": {
-        "en": "No severe thunderstorm areas are forecast. Severe storms are unlikely Friday and Friday night.",
-        "es": "No se pronostican áreas de tormentas severas. Son poco probables el viernes y el viernes por la noche."
+        "en": "No severe thunderstorm areas are forecast anywhere in the country from Friday morning to Saturday morning.",
+        "es": "No se pronostican áreas de tormentas severas en ninguna parte del país del viernes en la mañana al sábado en la mañana."
       },
       "window": {
         "start": "2026-12-25T12:00:00Z",
@@ -69,24 +69,24 @@
       },
       "source": {
         "name": "NWS Storm Prediction Center",
-        "url": "https://www.spc.noaa.gov/products/outlook/day3otlk.html"
+        "url": "https://www.spc.noaa.gov/products/outlook/day2otlk.html"
       },
-      "issued": "2026-12-23T18:30:00Z"
+      "issued": "2026-12-24T05:43:00Z"
     },
     {
       "id": "tfs-fire-week",
       "kind": "fire",
       "level": "elevated",
       "title": {
-        "en": "Moderate fire potential, Friday a focus",
-        "es": "Potencial moderado de incendios, atención al viernes"
+        "en": "Moderate fire potential, driest Friday",
+        "es": "Potencial moderado de incendios, viernes más seco"
       },
       "body": {
-        "en": "Moderate potential where dry, breezy weather meets freeze-cured grass. Friday: humidity under 15% in the Caprock, Rolling Plains and Hill Country, winds 15 to 20 mph. Large fire potential stays low.",
-        "es": "Potencial moderado donde el tiempo seco y ventoso coincida con pasto curado por heladas. Viernes: humedad bajo 15% en Caprock, Rolling Plains y Hill Country, vientos de 15 a 20 mph. Bajo potencial de incendios grandes."
+        "en": "Dry air, breezes and frozen, cured grass support moderate fire potential into the weekend. Friday: humidity under 15% in the Caprock, Rolling Plains and Hill Country. Large fire potential stays low.",
+        "es": "Aire seco, viento y pasto curado por heladas dan potencial moderado de incendios hasta el fin de semana. Viernes: humedad bajo 15% en Caprock, Rolling Plains y Hill Country. Riesgo de incendios grandes bajo."
       },
       "window": {
-        "start": "2026-12-24T06:00:00Z",
+        "start": "2026-12-21T06:00:00Z",
         "end": "2026-12-28T06:00:00Z"
       },
       "source": {
@@ -100,12 +100,12 @@
       "kind": "temperature",
       "level": "low",
       "title": {
-        "en": "Warmer than normal favored",
-        "es": "Se favorece calor sobre lo normal"
+        "en": "Warmer than normal favored into early January",
+        "es": "Probable calor sobre lo normal hasta inicios de enero"
       },
       "body": {
-        "en": "Odds favor above normal temperatures across Texas from Dec. 29 through Jan. 6.",
-        "es": "Se favorecen temperaturas sobre lo normal en todo Texas del 29 de dic. al 6 de ene."
+        "en": "Odds favor above normal temperatures across North, South and West Texas from Dec 29 through Jan 6.",
+        "es": "Es probable que las temperaturas estén sobre lo normal en el norte, sur y oeste de Texas del 29 de diciembre al 6 de enero."
       },
       "window": {
         "start": "2026-12-29T06:00:00Z",

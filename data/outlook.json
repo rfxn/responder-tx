@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-24T10:41:45Z",
-  "validUntil": "2026-12-24T14:41:45Z",
+  "generated": "2026-12-24T14:11:41Z",
+  "validUntil": "2026-12-24T18:11:41Z",
   "author": "steward",
   "headline": {
-    "en": "Dry, breezy weather brings grass fire concerns to parts of Texas through the weekend, especially Friday, and odds favor warmer than normal temperatures from Tuesday into early January.",
-    "es": "El tiempo seco y con viento trae riesgo de incendios de pasto a partes de Texas hasta el fin de semana, sobre todo el viernes, y se favorecen temperaturas más cálidas de lo normal desde el martes hasta principios de enero."
+    "en": "Fire weather is the main Texas concern on Christmas Day, especially in the Rolling Plains and Western Hill Country, with dry cold fronts expected Saturday and Monday.",
+    "es": "El clima propicio para incendios es la principal preocupación en Texas en Navidad, sobre todo en Rolling Plains y el oeste del Hill Country, con frentes fríos secos previstos el sábado y el lunes."
   },
   "items": [
     {
@@ -12,12 +12,12 @@
       "kind": "rain",
       "level": "low",
       "title": {
-        "en": "Wetter odds for parts of Texas next week and beyond",
-        "es": "Más probabilidad de lluvia en partes de Texas desde la próxima semana"
+        "en": "Wetter odds for parts of Texas into early January",
+        "es": "Más probabilidad de lluvia en partes de Texas hacia principios de enero"
       },
       "body": {
-        "en": "Odds favor above normal precipitation in West Texas Dec 29 to Jan 2, and in West and North Texas Dec 31 to Jan 6. South Texas leans near normal. This is a broad outlook, not a storm forecast.",
-        "es": "Se favorece precipitación sobre lo normal en el oeste de Texas del 29 dic al 2 ene, y en el oeste y norte del 31 dic al 6 ene. El sur de Texas se inclina a lo normal. Es una perspectiva general, no un pronóstico de tormenta."
+        "en": "Odds favor above normal precipitation in West Texas Dec 29 to Jan 2, and in West and North Texas Dec 31 to Jan 6. South Texas leans near normal. This is not a flood forecast.",
+        "es": "Se favorece precipitación sobre lo normal en el oeste de Texas del 29 dic al 2 ene, y en el oeste y norte del 31 dic al 6 ene. El sur se inclina a lo normal. No es un pronóstico de inundaciones."
       },
       "window": {
         "start": "2026-12-29T06:00:00Z",
@@ -30,19 +30,19 @@
       "issued": "2026-12-23T20:00:00Z"
     },
     {
-      "id": "spc-d3",
+      "id": "spc-d2-d3",
       "kind": "severe",
       "level": "none",
       "title": {
-        "en": "No severe storms expected Saturday",
-        "es": "No se esperan tormentas severas el sábado"
+        "en": "Severe storms unlikely Friday and Saturday",
+        "es": "Tormentas severas poco probables viernes y sábado"
       },
       "body": {
-        "en": "The Storm Prediction Center expects no severe weather Saturday and Saturday night, including in Texas.",
-        "es": "El Storm Prediction Center no espera tiempo severo el sábado ni el sábado por la noche, incluido Texas."
+        "en": "The Storm Prediction Center forecasts no severe thunderstorm areas anywhere in the country Friday through Saturday night.",
+        "es": "El Storm Prediction Center no pronostica áreas de tormentas severas en ninguna parte del país desde el viernes hasta el sábado por la noche."
       },
       "window": {
-        "start": "2026-12-26T12:00:00Z",
+        "start": "2026-12-25T12:00:00Z",
         "end": "2026-12-27T12:00:00Z"
       },
       "source": {
@@ -52,48 +52,48 @@
       "issued": "2026-12-24T08:08:00Z"
     },
     {
-      "id": "tfs-fire-week",
+      "id": "tfs-fire-fri-sat",
       "kind": "fire",
       "level": "elevated",
       "title": {
-        "en": "Moderate grass fire potential through the weekend",
-        "es": "Potencial moderado de incendios de pasto hasta el fin de semana"
+        "en": "Higher fire potential Friday and Saturday",
+        "es": "Mayor potencial de incendios viernes y sábado"
       },
       "body": {
-        "en": "Dry air, breezes and freeze-cured grass keep fire potential moderate through Friday, possibly Saturday, mainly west and central. Friday: humidity under 15% in the Caprock, Rolling Plains and Hill Country. Large fire potential is low.",
-        "es": "Aire seco, viento y pasto curado por heladas mantienen potencial moderado hasta el viernes, quizá sábado, sobre todo oeste y centro. Viernes: humedad bajo 15% en Caprock, Rolling Plains y Hill Country. Bajo potencial de incendios grandes."
+        "en": "Friday: elevated to near critical fire weather in the Rolling Plains, Western Hill Country and parts of the Cross Timbers, with gusts up to 40 mph possible near Abilene. Saturday stays windy. Large fire potential is low.",
+        "es": "Viernes: clima de incendios elevado a casi crítico en Rolling Plains, oeste del Hill Country y partes de Cross Timbers, con ráfagas de hasta 40 mph cerca de Abilene. Sábado sigue ventoso. Bajo potencial de incendios grandes."
       },
       "window": {
-        "start": "2026-12-24T06:00:00Z",
-        "end": "2026-12-28T06:00:00Z"
+        "start": "2026-12-25T06:00:00Z",
+        "end": "2026-12-27T06:00:00Z"
       },
       "source": {
         "name": "Texas A&M Forest Service",
         "url": "https://ticc.tamu.edu/Documents/PredictiveServices/Outlooks/texas_fire_potential_update.pdf"
       },
-      "issued": "2026-12-21T19:38:17Z"
+      "issued": "2026-12-24T12:41:22Z"
     },
     {
-      "id": "spc-fire-d2",
+      "id": "spc-fire-d1",
       "kind": "fire",
       "level": "low",
       "title": {
-        "en": "Elevated fire weather Friday in northwest Texas",
-        "es": "Condiciones elevadas de incendio el viernes en el noroeste de Texas"
+        "en": "Very dry air today in West and South-Central Texas",
+        "es": "Aire muy seco hoy en el oeste y centro-sur de Texas"
       },
       "body": {
-        "en": "Christmas Day brings southwest winds of 15 to 25 mph and humidity as low as 15 to 20% where little rain has fallen. With freeze-cured grass, fire weather risk is elevated in parts of northwest Texas.",
-        "es": "En Navidad habrá vientos del suroeste de 15 a 25 mph y humedad de apenas 15 a 20% donde ha llovido poco. Con pasto curado por heladas, el riesgo de incendio es elevado en partes del noroeste de Texas."
+        "en": "Humidity falls to 10 to 15% this afternoon. Fire concerns should stay low overall, but higher terrain with gusts up to 30 mph and dry grass may see localized higher fire danger.",
+        "es": "La humedad baja a 10 a 15% esta tarde. El riesgo de incendios debe ser bajo en general, pero zonas elevadas con ráfagas de hasta 30 mph y pasto seco pueden tener más peligro localmente."
       },
       "window": {
-        "start": "2026-12-25T12:00:00Z",
-        "end": "2026-12-26T12:00:00Z"
+        "start": "2026-12-24T12:00:00Z",
+        "end": "2026-12-25T12:00:00Z"
       },
       "source": {
         "name": "NWS Storm Prediction Center",
-        "url": "https://www.spc.noaa.gov/products/fire_wx/fwdy2.html"
+        "url": "https://www.spc.noaa.gov/products/fire_wx/fwdy1.html"
       },
-      "issued": "2026-12-24T05:27:00Z"
+      "issued": "2026-12-24T05:26:00Z"
     },
     {
       "id": "cpc-6-14-temp",
@@ -101,11 +101,11 @@
       "level": "low",
       "title": {
         "en": "Warmer than normal favored into early January",
-        "es": "Se favorece tiempo más cálido de lo normal hasta inicios de enero"
+        "es": "Se favorecen temperaturas sobre lo normal hasta principios de enero"
       },
       "body": {
         "en": "Odds favor above normal temperatures across Texas from Dec 29 through Jan 6.",
-        "es": "Se favorecen temperaturas sobre lo normal en todo Texas del 29 de diciembre al 6 de enero."
+        "es": "Las probabilidades favorecen temperaturas sobre lo normal en Texas del 29 de diciembre al 6 de enero."
       },
       "window": {
         "start": "2026-12-29T06:00:00Z",
@@ -116,6 +116,28 @@
         "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
       },
       "issued": "2026-12-23T20:00:00Z"
+    },
+    {
+      "id": "usdm-tx",
+      "kind": "drought",
+      "level": "elevated",
+      "title": {
+        "en": "Drought covers over a third of Texas",
+        "es": "La sequía cubre más de un tercio de Texas"
+      },
+      "body": {
+        "en": "About 37% of Texas is in drought, including 12% in severe or worse and about 5% in extreme or exceptional. Another 24% is abnormally dry. Coverage grew slightly from the week before.",
+        "es": "Cerca del 37% de Texas está en sequía, incluido 12% en severa o peor y cerca de 5% en extrema o excepcional. Otro 24% está anormalmente seco. La cobertura creció un poco desde la semana anterior."
+      },
+      "window": {
+        "start": "2026-12-22T12:00:00Z",
+        "end": "2026-12-29T12:00:00Z"
+      },
+      "source": {
+        "name": "U.S. Drought Monitor",
+        "url": "https://droughtmonitor.unl.edu/CurrentMap/StateDroughtMonitor.aspx?TX"
+      },
+      "issued": "2026-12-22T12:00:00Z"
     }
   ]
 }

@@ -1,26 +1,48 @@
 {
-  "generated": "2026-12-24T18:41:50Z",
-  "validUntil": "2026-12-24T22:41:50Z",
+  "generated": "2026-12-25T01:11:47Z",
+  "validUntil": "2026-12-25T05:11:47Z",
   "author": "steward",
   "headline": {
-    "en": "Elevated to near critical fire weather is expected Christmas Day in the Rolling Plains, Western Hill Country and parts of the Cross Timbers, with low rain amounts across Texas over the next 5 days.",
-    "es": "Se esperan condiciones de incendio elevadas a casi críticas en Navidad en Rolling Plains, el oeste del Hill Country y partes de Cross Timbers, con poca lluvia en Texas en los próximos 5 días."
+    "en": "Dry, breezy weather raises fire danger in parts of Texas on Christmas Day and Saturday, and odds favor a warmer, wetter than normal pattern from Dec. 30 into early January.",
+    "es": "El tiempo seco y ventoso eleva el peligro de incendios en partes de Texas en Navidad y el sábado, y es probable un patrón más cálido y lluvioso de lo normal del 30 de dic. a principios de enero."
   },
   "items": [
     {
-      "id": "tfs-fire-fri-mon",
+      "id": "tfs-fire-fri-sat",
       "kind": "fire",
       "level": "elevated",
       "title": {
-        "en": "Fire danger rises Christmas Day",
-        "es": "Sube el peligro de incendios en Navidad"
+        "en": "Fire danger Christmas Day and Saturday",
+        "es": "Peligro de incendios en Navidad y el sábado"
       },
       "body": {
-        "en": "Friday: moderate fire potential in Rolling Plains, Western Hill Country and parts of Cross Timbers. Gusts could reach 40 mph near Abilene. Large fire potential is low. Potential eases to limited or low statewide by Sunday.",
-        "es": "Viernes: potencial moderado en Rolling Plains, oeste del Hill Country y partes de Cross Timbers. Ráfagas de hasta 40 mph cerca de Abilene. Bajo potencial de incendio grande. El domingo baja a limitado o bajo en todo el estado."
+        "en": "Friday: near critical fire weather expected in the Rolling Plains, Western Hill Country and parts of the Cross Timbers, with gusts up to 40 mph possible near Abilene. Saturday stays windy in the Rolling Plains and Western Hill Country.",
+        "es": "Viernes: se esperan condiciones casi críticas en Rolling Plains, el oeste del Hill Country y partes de Cross Timbers, con ráfagas de hasta 40 mph cerca de Abilene. El sábado sigue ventoso en Rolling Plains y el oeste del Hill Country."
       },
       "window": {
         "start": "2026-12-25T06:00:00Z",
+        "end": "2026-12-27T06:00:00Z"
+      },
+      "source": {
+        "name": "Texas A&M Forest Service",
+        "url": "https://ticc.tamu.edu/Documents/PredictiveServices/Outlooks/texas_fire_potential_update.pdf"
+      },
+      "issued": "2026-12-24T12:41:22Z"
+    },
+    {
+      "id": "tfs-fire-sun-mon",
+      "kind": "fire",
+      "level": "low",
+      "title": {
+        "en": "Lower fire potential Sunday and Monday",
+        "es": "Menor potencial de incendios domingo y lunes"
+      },
+      "body": {
+        "en": "Sunday brings lighter winds and low fire potential statewide. A weak, dry cold front Monday reinforces dry air, with low fire potential in the Rolling Plains, Cross Timbers, North and Northeast Texas.",
+        "es": "El domingo habrá menos viento y bajo potencial de incendios en todo el estado. Un débil frente frío seco el lunes refuerza el aire seco, con bajo potencial en Rolling Plains, Cross Timbers, el norte y el noreste de Texas."
+      },
+      "window": {
+        "start": "2026-12-27T06:00:00Z",
         "end": "2026-12-29T06:00:00Z"
       },
       "source": {
@@ -30,104 +52,60 @@
       "issued": "2026-12-24T12:41:22Z"
     },
     {
-      "id": "spc-fire-d1",
-      "kind": "fire",
-      "level": "low",
-      "title": {
-        "en": "Dry air in West Texas today",
-        "es": "Aire seco hoy en el oeste de Texas"
-      },
-      "body": {
-        "en": "Very dry air in West Texas and northwest winds of 15 to 20 mph in parts of the southern High Plains may bring local fire weather concerns today. Cold temperatures and marginal fuels limit a wider threat.",
-        "es": "El aire muy seco en el oeste de Texas y vientos del noroeste de 15 a 20 mph en partes del sur de High Plains pueden causar riesgo local de incendios hoy. El frío y la vegetación poco propicia limitan una amenaza más amplia."
-      },
-      "window": {
-        "start": "2026-12-24T17:00:00Z",
-        "end": "2026-12-25T12:00:00Z"
-      },
-      "source": {
-        "name": "NWS Storm Prediction Center",
-        "url": "https://www.spc.noaa.gov/products/fire_wx/fwdy1.html"
-      },
-      "issued": "2026-12-24T16:15:00Z"
-    },
-    {
       "id": "cpc-6-14-rain",
       "kind": "rain",
       "level": "low",
       "title": {
-        "en": "Wetter odds for parts of Texas next week",
-        "es": "Posible tiempo más húmedo la próxima semana"
+        "en": "Wetter than normal odds Dec. 30 into early January",
+        "es": "Probable más lluvia de lo normal desde el 30 de dic."
       },
       "body": {
-        "en": "Odds favor above normal precipitation in West Texas from Dec. 29 to Jan. 6, and in North Texas from Dec. 31 to Jan. 6. South Texas is favored to be near normal.",
-        "es": "Las probabilidades favorecen precipitación sobre lo normal en el oeste de Texas del 29 de dic. al 6 de ene., y en el norte de Texas del 31 de dic. al 6 de ene. Para el sur de Texas se favorece lo cercano a lo normal."
+        "en": "Odds favor above normal precipitation in North, South and West Texas from Dec. 30 to Jan. 3. The Jan. 1 to 7 outlook also leans wetter across most of the country. This is a tilt in the odds, not a storm forecast.",
+        "es": "Es probable que haya precipitación sobre lo normal en el norte, sur y oeste de Texas del 30 de dic. al 3 de ene. Del 1 al 7 de ene. también se inclina a más humedad en casi todo el país. No es un pronóstico de una tormenta."
       },
       "window": {
-        "start": "2026-12-29T06:00:00Z",
-        "end": "2027-01-07T06:00:00Z"
+        "start": "2026-12-30T06:00:00Z",
+        "end": "2027-01-08T06:00:00Z"
       },
       "source": {
         "name": "NWS Climate Prediction Center",
         "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
       },
-      "issued": "2026-12-23T20:00:00Z"
-    },
-    {
-      "id": "spc-d2",
-      "kind": "severe",
-      "level": "none",
-      "title": {
-        "en": "Severe storms unlikely Friday",
-        "es": "Tormentas severas poco probables el viernes"
-      },
-      "body": {
-        "en": "The Storm Prediction Center forecasts no severe thunderstorm areas and says severe storms are unlikely Friday and Friday night.",
-        "es": "El Storm Prediction Center no pronostica áreas de tormentas severas e indica que son poco probables el viernes y el viernes por la noche."
-      },
-      "window": {
-        "start": "2026-12-25T12:00:00Z",
-        "end": "2026-12-26T12:00:00Z"
-      },
-      "source": {
-        "name": "NWS Storm Prediction Center",
-        "url": "https://www.spc.noaa.gov/products/outlook/day2otlk.html"
-      },
-      "issued": "2026-12-24T17:25:00Z"
+      "issued": "2026-12-24T20:00:00Z"
     },
     {
       "id": "cpc-6-14-temp",
       "kind": "temperature",
       "level": "low",
       "title": {
-        "en": "Warmer than normal odds into early January",
-        "es": "Probable calor sobre lo normal hasta enero"
+        "en": "Warmer than normal favored into early January",
+        "es": "Probable calor sobre lo normal a principios de enero"
       },
       "body": {
-        "en": "Odds favor above normal temperatures across North, South and West Texas from Dec. 29 through Jan. 6.",
-        "es": "Las probabilidades favorecen temperaturas sobre lo normal en el norte, sur y oeste de Texas del 29 de diciembre al 6 de enero."
+        "en": "Odds favor above normal temperatures in Texas from Dec. 30 to Jan. 3, with chances above 70 percent across the Plains. Warmer than normal is also favored for Jan. 1 to 7.",
+        "es": "Es probable que haya temperaturas sobre lo normal en Texas del 30 de dic. al 3 de ene., con más de 70 por ciento de probabilidad en las Grandes Llanuras. También se favorece más calor de lo normal del 1 al 7 de ene."
       },
       "window": {
-        "start": "2026-12-29T06:00:00Z",
-        "end": "2027-01-07T06:00:00Z"
+        "start": "2026-12-30T06:00:00Z",
+        "end": "2027-01-08T06:00:00Z"
       },
       "source": {
         "name": "NWS Climate Prediction Center",
         "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
       },
-      "issued": "2026-12-23T20:00:00Z"
+      "issued": "2026-12-24T20:00:00Z"
     },
     {
-      "id": "usdm-tx",
+      "id": "usdm-tx-drought",
       "kind": "drought",
       "level": "elevated",
       "title": {
-        "en": "Drought covers over a third of Texas",
-        "es": "La sequía cubre más de un tercio de Texas"
+        "en": "Drought expands slightly in Texas",
+        "es": "La sequía se extiende un poco en Texas"
       },
       "body": {
-        "en": "About 37% of Texas is in drought, up from 36% a week earlier. About 12% is in severe drought or worse, including about 5% in extreme or exceptional drought.",
-        "es": "Cerca del 37% de Texas está en sequía, frente al 36% una semana antes. Cerca del 12% está en sequía severa o peor, incluido un 5% aproximado en sequía extrema o excepcional."
+        "en": "About 37% of Texas is in drought, up from about 36% a week earlier. About 12% is in severe drought or worse, including about 5% in extreme or exceptional drought.",
+        "es": "Cerca del 37% de Texas está en sequía, frente a un 36% la semana anterior. Cerca del 12% está en sequía severa o peor, incluido un 5% en sequía extrema o excepcional."
       },
       "window": {
         "start": "2026-12-22T12:00:00Z",
@@ -138,6 +116,28 @@
         "url": "https://droughtmonitor.unl.edu/CurrentMap/StateDroughtMonitor.aspx?TX"
       },
       "issued": "2026-12-22T12:00:00Z"
+    },
+    {
+      "id": "spc-d2-d3",
+      "kind": "severe",
+      "level": "none",
+      "title": {
+        "en": "Severe storms unlikely Friday and Saturday",
+        "es": "Tormentas severas poco probables viernes y sábado"
+      },
+      "body": {
+        "en": "The national outlooks forecast no severe thunderstorm areas from Friday through Saturday night.",
+        "es": "Los pronósticos nacionales no señalan áreas de tormentas severas desde el viernes hasta la noche del sábado."
+      },
+      "window": {
+        "start": "2026-12-25T12:00:00Z",
+        "end": "2026-12-27T12:00:00Z"
+      },
+      "source": {
+        "name": "NWS Storm Prediction Center",
+        "url": "https://www.spc.noaa.gov/products/outlook/day3otlk.html"
+      },
+      "issued": "2026-12-24T19:26:00Z"
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-25T19:41:42Z",
-  "validUntil": "2026-12-26T10:41:42Z",
+  "generated": "2026-12-26T15:11:43Z",
+  "validUntil": "2026-12-27T06:11:43Z",
   "author": "steward",
   "headline": {
-    "en": "Dry cold fronts and fire danger in parts of Texas into Monday, especially Friday and Saturday. From Wednesday, odds favor warmer and wetter than normal weather.",
-    "es": "Frentes fríos secos y peligro de incendios en partes de Texas hasta el lunes, sobre todo viernes y sábado. Desde el miércoles, se favorece un tiempo más cálido y húmedo de lo normal."
+    "en": "Cold fronts that are mostly dry reach Texas today and Monday, with some fire potential in grasses today and a few lightning flashes possible from Southeast Texas northward this evening.",
+    "es": "Frentes fríos mayormente secos llegan a Texas hoy y el lunes, con algo de potencial de incendios en pastizales hoy y posibles relámpagos aislados desde el sureste de Texas hacia el norte esta tarde."
   },
   "items": [
     {
@@ -12,59 +12,59 @@
       "kind": "rain",
       "level": "low",
       "title": {
-        "en": "Wetter than normal odds, Dec 30 to Jan 7",
-        "es": "Se favorece más lluvia de lo normal, 30 dic a 7 ene"
+        "en": "Wetter than normal favored, Dec 31 to Jan 8",
+        "es": "Se favorece más lluvia de lo normal, 31 dic a 8 ene"
       },
       "body": {
-        "en": "Odds favor above normal precipitation across Texas from Wednesday, Dec 30 through Jan 3. A slight tilt toward wetter weather continues through Jan 7.",
-        "es": "Se favorece precipitación arriba de lo normal en Texas del miércoles 30 de diciembre al 3 de enero. Una leve tendencia a más humedad sigue hasta el 7 de enero."
+        "en": "Odds favor above normal precipitation across the Plains, including Texas, from Thursday Dec 31 into the following week. This is a tilt in the odds, not a forecast of a specific storm or of flooding.",
+        "es": "Las probabilidades favorecen precipitación sobre lo normal en las Planicies, incluido Texas, desde el jueves 31 de dic hasta la semana siguiente. Es una tendencia, no un pronóstico de una tormenta específica ni de inundaciones."
       },
       "window": {
-        "start": "2026-12-30T06:00:00Z",
-        "end": "2027-01-08T06:00:00Z"
+        "start": "2026-12-31T06:00:00Z",
+        "end": "2027-01-09T06:00:00Z"
       },
       "source": {
         "name": "NWS Climate Prediction Center",
         "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
       },
-      "issued": "2026-12-24T20:00:00Z"
+      "issued": "2026-12-25T20:00:00Z"
     },
     {
-      "id": "spc-d1-d3",
+      "id": "spc-d1",
       "kind": "severe",
       "level": "none",
       "title": {
-        "en": "Severe storms not expected this weekend",
-        "es": "No se esperan tormentas severas este fin de semana"
+        "en": "Severe storms unlikely today and tonight",
+        "es": "Tormentas severas poco probables hoy y esta noche"
       },
       "body": {
-        "en": "Severe thunderstorms are unlikely from Friday through Saturday night and are not expected on Sunday.",
-        "es": "Las tormentas severas son poco probables desde el viernes hasta la noche del sábado, y no se esperan el domingo."
+        "en": "Severe thunderstorms are unlikely Saturday and Saturday night. A few lightning flashes and isolated small hail are possible from Southeast Texas northward into Arkansas this evening.",
+        "es": "Las tormentas severas son poco probables el sábado y el sábado por la noche. Son posibles algunos relámpagos y granizo pequeño aislado desde el sureste de Texas hacia Arkansas esta tarde."
       },
       "window": {
-        "start": "2026-12-25T16:30:00Z",
-        "end": "2026-12-28T12:00:00Z"
+        "start": "2026-12-26T13:00:00Z",
+        "end": "2026-12-27T12:00:00Z"
       },
       "source": {
         "name": "NWS Storm Prediction Center",
-        "url": "https://www.spc.noaa.gov/products/outlook/day3otlk.html"
+        "url": "https://www.spc.noaa.gov/products/outlook/day1otlk.html"
       },
-      "issued": "2026-12-25T19:14:00Z"
+      "issued": "2026-12-26T12:34:00Z"
     },
     {
-      "id": "tfs-fire-fri-sat",
+      "id": "tfs-fire-d1",
       "kind": "fire",
       "level": "elevated",
       "title": {
-        "en": "Fire danger Friday and Saturday",
-        "es": "Peligro de incendios viernes y sábado"
+        "en": "Breezy and dry today: Rolling Plains, western Hill Country",
+        "es": "Viento y aire seco hoy: Rolling Plains y oeste del Hill Country"
       },
       "body": {
-        "en": "Rolling Plains, western Hill Country and parts of the Cross Timbers face fire weather Friday, with gusts to 40 mph possible near Abilene. Breezy, dry conditions linger Saturday. Large fire potential is low.",
-        "es": "Rolling Plains, el oeste del Hill Country y partes de Cross Timbers tienen clima de incendios el viernes, con ráfagas de hasta 40 mph cerca de Abilene. Sigue ventoso y seco el sábado. Bajo potencial de incendios grandes."
+        "en": "Saturday: low to moderate potential for new fires in freeze cured grasses in the Rolling Plains and western Hill Country as winds stay up. Potential for a large fire is low to limited. North and Northeast Texas: low.",
+        "es": "Sábado: potencial bajo a moderado de nuevos incendios en pasto curado por heladas en los Rolling Plains y el oeste del Hill Country, con viento. El potencial de un incendio grande es bajo o limitado. Norte y noreste de Texas: bajo."
       },
       "window": {
-        "start": "2026-12-25T06:00:00Z",
+        "start": "2026-12-26T06:00:00Z",
         "end": "2026-12-27T06:00:00Z"
       },
       "source": {
@@ -74,16 +74,16 @@
       "issued": "2026-12-24T12:41:22Z"
     },
     {
-      "id": "tfs-fire-sun-mon",
+      "id": "tfs-fire-d2-d3",
       "kind": "fire",
       "level": "low",
       "title": {
-        "en": "Lower fire potential Sunday and Monday",
-        "es": "Menor potencial de incendios domingo y lunes"
+        "en": "Low fire potential Sunday and Monday",
+        "es": "Bajo potencial de incendios domingo y lunes"
       },
       "body": {
-        "en": "Fire potential is low statewide Sunday with lighter winds. A weak, dry front Monday reinforces dry air, with low fire potential in the Rolling Plains, Cross Timbers, North and Northeast Texas.",
-        "es": "El domingo, con menos viento, el potencial de incendios es bajo en todo el estado. El lunes un frente débil y seco refuerza el aire seco: potencial bajo en Rolling Plains, Cross Timbers, el norte y el noreste de Texas."
+        "en": "Lighter winds Sunday keep fire potential limited to low statewide. A weak, dry front Monday brings low potential for new fires in the Rolling Plains, Cross Timbers, and North and Northeast Texas.",
+        "es": "Vientos más débiles el domingo mantienen el potencial de incendios limitado a bajo en todo el estado. Un frente débil y seco el lunes trae bajo potencial en Rolling Plains, Cross Timbers y el norte y noreste de Texas."
       },
       "window": {
         "start": "2026-12-27T06:00:00Z",
@@ -100,34 +100,34 @@
       "kind": "temperature",
       "level": "low",
       "title": {
-        "en": "Warmer than normal odds into early January",
-        "es": "Se favorece calor inusual hasta inicios de enero"
+        "en": "Warmer than normal favored, Dec 31 to Jan 8",
+        "es": "Se favorecen temperaturas sobre lo normal, 31 dic a 8 ene"
       },
       "body": {
-        "en": "Odds strongly favor above normal temperatures in Texas from Dec 30 to Jan 3, and warmer than normal weather remains favored through Jan 7.",
-        "es": "Se favorecen fuertemente temperaturas arriba de lo normal en Texas del 30 de diciembre al 3 de enero, y se sigue favoreciendo un tiempo más cálido de lo normal hasta el 7 de enero."
+        "en": "Odds favor above normal temperatures in Texas. For Dec 31 to Jan 4 the chance tops 70 percent across the Plains, and warmer than normal stays favored through Jan 8.",
+        "es": "Las probabilidades favorecen temperaturas sobre lo normal en Texas. Del 31 de dic al 4 de ene la probabilidad supera 70 por ciento en las Planicies, y se sigue favoreciendo calor sobre lo normal hasta el 8 de ene."
       },
       "window": {
-        "start": "2026-12-30T06:00:00Z",
-        "end": "2027-01-08T06:00:00Z"
+        "start": "2026-12-31T06:00:00Z",
+        "end": "2027-01-09T06:00:00Z"
       },
       "source": {
         "name": "NWS Climate Prediction Center",
         "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
       },
-      "issued": "2026-12-24T20:00:00Z"
+      "issued": "2026-12-25T20:00:00Z"
     },
     {
       "id": "usdm-tx",
       "kind": "drought",
       "level": "elevated",
       "title": {
-        "en": "Drought in parts of Texas",
-        "es": "Sequía en partes de Texas"
+        "en": "Drought covers over a third of Texas",
+        "es": "La sequía cubre más de un tercio de Texas"
       },
       "body": {
-        "en": "About 37% of Texas is in drought, including about 12% in severe or worse drought and nearly 5% in extreme or exceptional drought. Coverage grew slightly from the week before.",
-        "es": "Cerca del 37% de Texas está en sequía, incluido un 12% en sequía severa o peor y casi 5% en sequía extrema o excepcional. El área creció un poco respecto a la semana anterior."
+        "en": "As of Dec 22, 37% of Texas is in drought and about 61% is at least abnormally dry. About 12% is in severe drought or worse, including about 5% in extreme or exceptional drought. Coverage rose slightly in a week.",
+        "es": "Al 22 de dic, 37% de Texas está en sequía y cerca de 61% está al menos anormalmente seco. Cerca de 12% está en sequía severa o peor, incluido cerca de 5% en extrema o excepcional. La cobertura subió un poco en una semana."
       },
       "window": {
         "start": "2026-12-22T12:00:00Z",

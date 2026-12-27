@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-27T05:41:43Z",
-  "validUntil": "2026-12-27T09:41:43Z",
+  "generated": "2026-12-27T19:41:40Z",
+  "validUntil": "2026-12-28T10:41:40Z",
   "author": "steward",
   "headline": {
-    "en": "Texas turns cold tonight with freezing temperatures as far south as the Hill Country, fire potential stays low Sunday, and odds favor a warmer, wetter start to January.",
-    "es": "Texas tendrá frío esta noche con temperaturas bajo cero hasta el Hill Country, el potencial de incendios sigue bajo el domingo y es probable un inicio de enero más cálido y lluvioso."
+    "en": "Low fire potential in Texas early this week and no severe storm areas forecast Monday or Tuesday, then odds favor a warmer, wetter than normal stretch January 1 to 9.",
+    "es": "Bajo potencial de incendios en Texas al inicio de la semana y sin áreas de tormentas severas lunes ni martes; luego se favorece un periodo más cálido y lluvioso de lo normal del 1 al 9 de enero."
   },
   "items": [
     {
@@ -12,12 +12,12 @@
       "kind": "rain",
       "level": "low",
       "title": {
-        "en": "Wetter and warmer than normal favored, Jan. 1 to 9",
-        "es": "Se favorece más lluvia y calor de lo normal, del 1 al 9 de enero"
+        "en": "Wetter than normal favored January 1 to 9",
+        "es": "Se favorecen lluvias sobre lo normal del 1 al 9 de enero"
       },
       "body": {
-        "en": "Odds favor above normal precipitation and above normal temperatures across North, South and West Texas from Jan. 1 through Jan. 9. This is a tilt in the odds, not a forecast of a specific storm.",
-        "es": "Es más probable que haya lluvias y temperaturas por encima de lo normal en el norte, sur y oeste de Texas del 1 al 9 de enero. Es una tendencia en las probabilidades, no el pronóstico de una tormenta específica."
+        "en": "Odds favor above normal precipitation across North, South and West Texas from January 1 to 9, along with above normal temperatures. This is a tilt in the odds, not a forecast of a specific storm.",
+        "es": "Se favorece precipitación sobre lo normal en el norte, sur y oeste de Texas del 1 al 9 de enero, con temperaturas sobre lo normal. Es una inclinación en las probabilidades, no el pronóstico de una tormenta específica."
       },
       "window": {
         "start": "2027-01-01T06:00:00Z",
@@ -34,66 +34,44 @@
       "kind": "severe",
       "level": "none",
       "title": {
-        "en": "Severe storms not expected Monday",
-        "es": "No se esperan tormentas severas el lunes"
+        "en": "No severe storm areas Monday or Tuesday",
+        "es": "Sin áreas de tormentas severas lunes ni martes"
       },
       "body": {
-        "en": "The Storm Prediction Center does not expect severe thunderstorms anywhere in the country from Monday morning to Tuesday morning, including Texas.",
-        "es": "El Storm Prediction Center no espera tormentas severas en ninguna parte del país, incluido Texas, desde el lunes por la mañana hasta el martes por la mañana."
+        "en": "The Storm Prediction Center forecasts no severe thunderstorm areas anywhere in the country Monday or Tuesday, including Texas. Severe storms are unlikely Monday and not expected Tuesday.",
+        "es": "El centro de pronóstico de tormentas no marca áreas de tormentas severas en el país lunes ni martes, incluido Texas. Son poco probables el lunes y no se esperan el martes."
       },
       "window": {
         "start": "2026-12-28T12:00:00Z",
-        "end": "2026-12-29T12:00:00Z"
+        "end": "2026-12-30T12:00:00Z"
       },
       "source": {
         "name": "NWS Storm Prediction Center",
         "url": "https://www.spc.noaa.gov/products/outlook/day3otlk.html"
       },
-      "issued": "2026-12-26T19:13:00Z"
+      "issued": "2026-12-27T19:07:00Z"
     },
     {
       "id": "tfs-fire",
       "kind": "fire",
       "level": "low",
       "title": {
-        "en": "Low fire potential Sunday and Monday",
-        "es": "Potencial bajo de incendios domingo y lunes"
+        "en": "Low fire potential, with dry air Monday",
+        "es": "Bajo potencial de incendios, con aire seco el lunes"
       },
       "body": {
-        "en": "Fire potential should be limited to low statewide Sunday. A dry cold front Monday keeps low potential in the Rolling Plains, Cross Timbers, North Texas and Northeast Texas, where there are pockets of dryness.",
-        "es": "El domingo el potencial de incendios sería limitado a bajo en todo el estado. Un frente frío seco el lunes mantiene potencial bajo en Rolling Plains, Cross Timbers, el norte y noreste de Texas, donde hay zonas secas."
+        "en": "A weak, dry cold front Monday reinforces dry air. Low potential for new fires is expected in the Rolling Plains, Cross Timbers, North Texas and Northeast Texas, with more pockets of dry fuel in the first two.",
+        "es": "Un frente frío débil y seco el lunes refuerza el aire seco. Se espera bajo potencial de nuevos incendios en Rolling Plains, Cross Timbers, el norte y noreste de Texas, con más zonas de vegetación seca en las dos primeras."
       },
       "window": {
         "start": "2026-12-27T06:00:00Z",
-        "end": "2026-12-29T06:00:00Z"
+        "end": "2026-12-30T06:00:00Z"
       },
       "source": {
         "name": "Texas A&M Forest Service",
         "url": "https://ticc.tamu.edu/Documents/PredictiveServices/Outlooks/texas_fire_potential_update.pdf"
       },
       "issued": "2026-12-24T12:41:22Z"
-    },
-    {
-      "id": "spc-fire-d1-freeze",
-      "kind": "temperature",
-      "level": "low",
-      "title": {
-        "en": "Freezing temperatures overnight into Sunday",
-        "es": "Temperaturas bajo cero de la noche al domingo"
-      },
-      "body": {
-        "en": "Freezing temperatures are expected to reach as far south as the Texas Hill Country Saturday night into early Sunday.",
-        "es": "Se espera que las temperaturas de congelación lleguen hasta el Hill Country de Texas entre la noche del sábado y la madrugada del domingo."
-      },
-      "window": {
-        "start": "2026-12-26T17:00:00Z",
-        "end": "2026-12-27T12:00:00Z"
-      },
-      "source": {
-        "name": "NWS Storm Prediction Center",
-        "url": "https://www.spc.noaa.gov/products/fire_wx/fwdy1.html"
-      },
-      "issued": "2026-12-26T16:06:00Z"
     },
     {
       "id": "usdm-tx",
@@ -104,8 +82,8 @@
         "es": "La sequía cubre más de un tercio de Texas"
       },
       "body": {
-        "en": "As of Dec. 22, 37% of Texas is in drought and another 23% is abnormally dry. About 12% is in severe drought or worse, including nearly 5% in extreme or exceptional drought, slightly more than a week earlier.",
-        "es": "Al 22 de diciembre, 37% de Texas está en sequía y otro 23% está anormalmente seco. Cerca de 12% está en sequía severa o peor, incluido casi 5% en sequía extrema o excepcional, un poco más que la semana anterior."
+        "en": "As of December 22, 37% of Texas was in drought, about 12% in severe or worse and about 5% in extreme or exceptional drought. Coverage grew slightly from the week before.",
+        "es": "Al 22 de diciembre, el 37% de Texas estaba en sequía, cerca del 12% en sequía severa o peor y cerca del 5% en sequía extrema o excepcional. La cobertura creció un poco respecto a la semana anterior."
       },
       "window": {
         "start": "2026-12-22T12:00:00Z",

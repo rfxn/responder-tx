@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T10:29:00Z",
+ "generated": "2026-12-28T10:29:00Z",
  "walked": 761,
  "failed": 0,
  "source": "NOAA NWPS flood.crests.historic (all-time crest of record at each gauge)",
@@ -133,7 +133,7 @@
   "ASRT2": {
    "name": "Nueces River near Asherton",
    "record_ft": 33,
-   "record_date": "1935-06-17"
+   "record_date": "1913-06-30"
   },
   "ATBT2": {
    "name": "Attoyac Bayou near Chireno",
@@ -373,7 +373,7 @@
   "BMKT2": {
    "name": "Manadas Creek at Bristol Road nr Laredo",
    "record_ft": 7.9,
-   "record_date": "2020-05-26"
+   "record_date": "2021-08-06"
   },
   "BNBT2": {
    "name": "North Texas Lakes at Benbrook Lake",

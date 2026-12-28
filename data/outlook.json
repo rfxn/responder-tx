@@ -1,71 +1,71 @@
 {
-  "generated": "2026-12-27T19:41:40Z",
-  "validUntil": "2026-12-28T10:41:40Z",
+  "generated": "2026-12-28T19:11:45Z",
+  "validUntil": "2026-12-29T10:11:45Z",
   "author": "steward",
   "headline": {
-    "en": "Low fire potential in Texas early this week and no severe storm areas forecast Monday or Tuesday, then odds favor a warmer, wetter than normal stretch January 1 to 9.",
-    "es": "Bajo potencial de incendios en Texas al inicio de la semana y sin áreas de tormentas severas lunes ni martes; luego se favorece un periodo más cálido y lluvioso de lo normal del 1 al 9 de enero."
+    "en": "The Panhandle looks dry and breezy Tuesday, and heavy rain or severe storms may develop this weekend in parts of the Central and Southern Plains, which include areas of Texas.",
+    "es": "El Panhandle se ve seco y con viento el martes, y este fin de semana podrían desarrollarse lluvias fuertes o tormentas severas en partes de las Planicies del centro y sur, que incluyen zonas de Texas."
   },
   "items": [
     {
-      "id": "cpc-6-14-rain",
+      "id": "wpc-extended-weekend",
       "kind": "rain",
       "level": "low",
       "title": {
-        "en": "Wetter than normal favored January 1 to 9",
-        "es": "Se favorecen lluvias sobre lo normal del 1 al 9 de enero"
+        "en": "Weekend: possible heavy rain and severe storms",
+        "es": "Fin de semana: posibles lluvias fuertes y tormentas severas"
       },
       "body": {
-        "en": "Odds favor above normal precipitation across North, South and West Texas from January 1 to 9, along with above normal temperatures. This is a tilt in the odds, not a forecast of a specific storm.",
-        "es": "Se favorece precipitación sobre lo normal en el norte, sur y oeste de Texas del 1 al 9 de enero, con temperaturas sobre lo normal. Es una inclinación en las probabilidades, no el pronóstico de una tormenta específica."
+        "en": "Forecasters see an increasingly consistent signal for heavy rain and severe weather this weekend in parts of the Central and Southern Plains. The discussion does not name specific Texas areas.",
+        "es": "Los pronosticadores ven una señal cada vez más constante de lluvia fuerte y tiempo severo este fin de semana en partes de las Planicies del centro y sur. No se nombran zonas específicas de Texas."
       },
       "window": {
-        "start": "2027-01-01T06:00:00Z",
-        "end": "2027-01-10T06:00:00Z"
+        "start": "2027-01-02T06:00:00Z",
+        "end": "2027-01-04T06:00:00Z"
       },
       "source": {
-        "name": "NWS Climate Prediction Center",
-        "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
+        "name": "NWS Weather Prediction Center",
+        "url": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=pmdepd"
       },
-      "issued": "2026-12-26T20:00:00Z"
+      "issued": "2026-12-28T08:24:00Z"
     },
     {
-      "id": "spc-d3",
-      "kind": "severe",
-      "level": "none",
+      "id": "spc-fire-d2",
+      "kind": "fire",
+      "level": "low",
       "title": {
-        "en": "No severe storm areas Monday or Tuesday",
-        "es": "Sin áreas de tormentas severas lunes ni martes"
+        "en": "Dry and breezy in the Panhandle Tuesday",
+        "es": "Seco y con viento en el Panhandle el martes"
       },
       "body": {
-        "en": "The Storm Prediction Center forecasts no severe thunderstorm areas anywhere in the country Monday or Tuesday, including Texas. Severe storms are unlikely Monday and not expected Tuesday.",
-        "es": "El centro de pronóstico de tormentas no marca áreas de tormentas severas en el país lunes ni martes, incluido Texas. Son poco probables el lunes y no se esperan el martes."
+        "en": "Winds of 20 to 30 mph and humidity near 15 to 25 percent are expected in the Texas Panhandle. Vegetation there is not receptive to fire spread, and no critical fire areas are forecast.",
+        "es": "Se esperan vientos de 20 a 30 mph y humedad de 15 a 25 por ciento en el Panhandle de Texas. La vegetación allí no favorece la propagación del fuego y no se pronostican áreas críticas de incendio."
       },
       "window": {
-        "start": "2026-12-28T12:00:00Z",
+        "start": "2026-12-29T12:00:00Z",
         "end": "2026-12-30T12:00:00Z"
       },
       "source": {
         "name": "NWS Storm Prediction Center",
-        "url": "https://www.spc.noaa.gov/products/outlook/day3otlk.html"
+        "url": "https://www.spc.noaa.gov/products/fire_wx/fwdy2.html"
       },
-      "issued": "2026-12-27T19:07:00Z"
+      "issued": "2026-12-28T06:38:00Z"
     },
     {
-      "id": "tfs-fire",
+      "id": "tfs-fire-mon",
       "kind": "fire",
       "level": "low",
       "title": {
-        "en": "Low fire potential, with dry air Monday",
-        "es": "Bajo potencial de incendios, con aire seco el lunes"
+        "en": "Low fire potential Monday",
+        "es": "Bajo potencial de incendios el lunes"
       },
       "body": {
-        "en": "A weak, dry cold front Monday reinforces dry air. Low potential for new fires is expected in the Rolling Plains, Cross Timbers, North Texas and Northeast Texas, with more pockets of dry fuel in the first two.",
-        "es": "Un frente frío débil y seco el lunes refuerza el aire seco. Se espera bajo potencial de nuevos incendios en Rolling Plains, Cross Timbers, el norte y noreste de Texas, con más zonas de vegetación seca en las dos primeras."
+        "en": "The Dec. 24 forecast calls for a weak, dry cold front Monday, with low potential for new fires in the Rolling Plains, Cross Timbers, North Texas and Northeast Texas.",
+        "es": "El pronóstico del 24 de diciembre prevé un frente frío débil y seco el lunes, con bajo potencial de nuevos incendios en Rolling Plains, Cross Timbers, el norte y el noreste de Texas."
       },
       "window": {
-        "start": "2026-12-27T06:00:00Z",
-        "end": "2026-12-30T06:00:00Z"
+        "start": "2026-12-28T06:00:00Z",
+        "end": "2026-12-29T06:00:00Z"
       },
       "source": {
         "name": "Texas A&M Forest Service",
@@ -74,16 +74,38 @@
       "issued": "2026-12-24T12:41:22Z"
     },
     {
+      "id": "cpc-6-14-rain",
+      "kind": "rain",
+      "level": "low",
+      "title": {
+        "en": "Jan. 2 to 10: wetter and warmer odds",
+        "es": "2 al 10 de enero: probable más lluvia y calor"
+      },
+      "body": {
+        "en": "Odds favor above normal precipitation and above normal temperatures across North, South and West Texas from Jan. 2 to 10.",
+        "es": "Las probabilidades favorecen precipitación y temperaturas por encima de lo normal en el norte, sur y oeste de Texas del 2 al 10 de enero."
+      },
+      "window": {
+        "start": "2027-01-02T06:00:00Z",
+        "end": "2027-01-11T06:00:00Z"
+      },
+      "source": {
+        "name": "NWS Climate Prediction Center",
+        "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
+      },
+      "issued": "2026-12-27T20:00:00Z"
+    },
+    {
       "id": "usdm-tx",
       "kind": "drought",
       "level": "elevated",
       "title": {
-        "en": "Drought covers over a third of Texas",
-        "es": "La sequía cubre más de un tercio de Texas"
+        "en": "Drought in parts of Texas",
+        "es": "Sequía en partes de Texas"
       },
       "body": {
-        "en": "As of December 22, 37% of Texas was in drought, about 12% in severe or worse and about 5% in extreme or exceptional drought. Coverage grew slightly from the week before.",
-        "es": "Al 22 de diciembre, el 37% de Texas estaba en sequía, cerca del 12% en sequía severa o peor y cerca del 5% en sequía extrema o excepcional. La cobertura creció un poco respecto a la semana anterior."
+        "en": "As of Dec. 22, about 37 percent of Texas was in drought. About 12 percent was in severe drought or worse, including about 5 percent in extreme or exceptional drought.",
+        "es": "Al 22 de diciembre, cerca del 37 por ciento de Texas estaba en sequía. Cerca del 12 por ciento tenía sequía severa o peor, incluido un 5 por ciento en sequía extrema o excepcional."
       },
       "window": {
         "start": "2026-12-22T12:00:00Z",
@@ -94,6 +116,28 @@
         "url": "https://droughtmonitor.unl.edu/CurrentMap/StateDroughtMonitor.aspx?TX"
       },
       "issued": "2026-12-22T12:00:00Z"
+    },
+    {
+      "id": "spc-d1-d3",
+      "kind": "severe",
+      "level": "none",
+      "title": {
+        "en": "No severe storm areas through early Thursday",
+        "es": "Sin áreas de tormentas severas hasta el jueves temprano"
+      },
+      "body": {
+        "en": "Outlooks for Monday through early Thursday show no severe thunderstorm areas anywhere in the country, including Texas.",
+        "es": "Las perspectivas desde el lunes hasta el jueves temprano no muestran áreas de tormentas severas en ninguna parte del país, incluido Texas."
+      },
+      "window": {
+        "start": "2026-12-28T16:30:00Z",
+        "end": "2026-12-31T12:00:00Z"
+      },
+      "source": {
+        "name": "NWS Storm Prediction Center",
+        "url": "https://www.spc.noaa.gov/products/outlook/day3otlk.html"
+      },
+      "issued": "2026-12-28T18:23:00Z"
     }
   ]
 }

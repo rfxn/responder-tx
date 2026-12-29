@@ -1,45 +1,23 @@
 {
-  "generated": "2026-12-29T09:41:41Z",
-  "validUntil": "2026-12-29T13:41:41Z",
+  "generated": "2026-12-29T15:11:38Z",
+  "validUntil": "2026-12-30T06:11:38Z",
   "author": "steward",
   "headline": {
-    "en": "Texas turns warmer this week with limited rain and highs in the 60s early on, then a strong storm system is expected to bring stronger winds this weekend.",
-    "es": "Texas se pone más cálido esta semana, con poca lluvia y máximas en los 60 grados al principio, y luego se espera un fuerte sistema de tormenta con vientos más fuertes este fin de semana."
+    "en": "A mild, warming week for Texas with limited rain into the New Year, then a strong storm system expected this weekend with stronger winds Saturday and Sunday.",
+    "es": "Semana templada y cada vez más cálida en Texas, con poca lluvia hasta Año Nuevo, y luego un fuerte sistema de tormentas este fin de semana con más viento sábado y domingo."
   },
   "items": [
-    {
-      "id": "tfs-weekend-storm",
-      "kind": "other",
-      "level": "low",
-      "title": {
-        "en": "Strong storm system this weekend",
-        "es": "Fuerte sistema de tormenta este fin de semana"
-      },
-      "body": {
-        "en": "A strong storm system is expected to affect Texas, with windier conditions Saturday and Sunday. The forecast mentions precipitation Saturday night into Sunday for the High Plains and Rolling Plains. Details should become clearer.",
-        "es": "Se espera que un fuerte sistema afecte Texas, con más viento sábado y domingo. El pronóstico menciona precipitación del sábado en la noche al domingo en High Plains y Rolling Plains. Los detalles deben aclararse."
-      },
-      "window": {
-        "start": "2027-01-02T06:00:00Z",
-        "end": "2027-01-04T06:00:00Z"
-      },
-      "source": {
-        "name": "Texas A&M Forest Service",
-        "url": "https://ticc.tamu.edu/Documents/PredictiveServices/Outlooks/texas_fire_potential_update.pdf"
-      },
-      "issued": "2026-12-28T19:34:54Z"
-    },
     {
       "id": "cpc-6-14-rain",
       "kind": "rain",
       "level": "low",
       "title": {
         "en": "Wetter than normal odds, Jan. 3 to 11",
-        "es": "Probable tiempo más lluvioso, del 3 al 11 de enero"
+        "es": "Probable más lluvia de lo normal, 3 al 11 de enero"
       },
       "body": {
-        "en": "Odds favor above normal precipitation across North, South and West Texas from January 3 through 11. This is a tilt in the odds, not a forecast for any particular storm or day.",
-        "es": "Las probabilidades favorecen precipitación superior a lo normal en el norte, sur y oeste de Texas del 3 al 11 de enero. Es una tendencia, no un pronóstico de una tormenta o un día en particular."
+        "en": "Odds favor above normal rain or other precipitation across North, South and West Texas from Jan. 3 to 11. Warmer than normal temperatures are also favored. This is a tilt in the odds, not a storm forecast.",
+        "es": "Se favorece precipitación arriba de lo normal en el norte, sur y oeste de Texas del 3 al 11 de enero. También se favorecen temperaturas más cálidas. Es una probabilidad, no un pronóstico de tormenta."
       },
       "window": {
         "start": "2027-01-03T06:00:00Z",
@@ -56,37 +34,37 @@
       "kind": "severe",
       "level": "none",
       "title": {
-        "en": "No severe storms forecast Tuesday",
-        "es": "No se pronostican tormentas severas el martes"
+        "en": "No severe storms today or tonight",
+        "es": "Sin tormentas severas hoy ni esta noche"
       },
       "body": {
-        "en": "The Storm Prediction Center forecasts no severe thunderstorm threat anywhere in the country Tuesday and Tuesday night.",
-        "es": "El centro de predicción de tormentas no pronostica amenaza de tormentas severas en ninguna parte del país el martes ni el martes en la noche."
+        "en": "No severe storm threat is forecast today or tonight. Light precipitation and perhaps a lightning flash or two are possible in West Texas this evening.",
+        "es": "No se pronostica amenaza de tormentas severas hoy ni esta noche. Es posible precipitación ligera y quizás uno o dos relámpagos en el oeste de Texas al anochecer."
       },
       "window": {
-        "start": "2026-12-29T12:00:00Z",
+        "start": "2026-12-29T13:00:00Z",
         "end": "2026-12-30T12:00:00Z"
       },
       "source": {
         "name": "NWS Storm Prediction Center",
         "url": "https://www.spc.noaa.gov/products/outlook/day1otlk.html"
       },
-      "issued": "2026-12-29T05:47:00Z"
+      "issued": "2026-12-29T12:51:00Z"
     },
     {
-      "id": "tfs-fire",
+      "id": "tfs-fire-week",
       "kind": "fire",
       "level": "low",
       "title": {
-        "en": "Fire potential mostly low",
-        "es": "Potencial de incendios mayormente bajo"
+        "en": "Low fire potential, windy weekend ahead",
+        "es": "Bajo potencial de incendios, fin de semana ventoso"
       },
       "body": {
-        "en": "Low to limited fire potential statewide through New Year's Day. Sunday, elevated fire weather is possible in Southwest Texas, with low fire potential possible in the Western Hill Country.",
-        "es": "Potencial de incendios bajo a limitado en todo el estado hasta Año Nuevo. El domingo es posible clima propicio para incendios en el suroeste de Texas, con potencial bajo en el oeste del Hill Country."
+        "en": "Fire potential stays low to limited through New Year's Day. Winds increase this weekend, and elevated fire weather is possible Sunday in Southwest Texas, though moist fuels should reduce the risk of large fires.",
+        "es": "El potencial de incendios sigue bajo o limitado hasta Año Nuevo. El viento aumenta el fin de semana y el domingo es posible un tiempo propicio para incendios en el suroeste de Texas, pero la humedad reduce el riesgo de incendios grandes."
       },
       "window": {
-        "start": "2026-12-28T06:00:00Z",
+        "start": "2026-12-29T06:00:00Z",
         "end": "2027-01-04T06:00:00Z"
       },
       "source": {
@@ -96,48 +74,26 @@
       "issued": "2026-12-28T19:34:54Z"
     },
     {
-      "id": "cpc-6-14-temp",
+      "id": "tfs-temp-week",
       "kind": "temperature",
       "level": "low",
       "title": {
-        "en": "Warmer than normal odds, Jan. 3 to 11",
-        "es": "Probable calor sobre lo normal, del 3 al 11 de enero"
+        "en": "Warming well above average late this week",
+        "es": "Calor muy por arriba del promedio al final de la semana"
       },
       "body": {
-        "en": "Odds favor above normal temperatures across all of Texas from January 3 through 11.",
-        "es": "Las probabilidades favorecen temperaturas superiores a lo normal en todo Texas del 3 al 11 de enero."
+        "en": "South winds will bring a warming trend and more humidity. High temperatures are expected to be well above average by late this week.",
+        "es": "Los vientos del sur traerán un ascenso de temperaturas y más humedad. Se esperan máximas muy por arriba del promedio hacia el final de esta semana."
       },
       "window": {
-        "start": "2027-01-03T06:00:00Z",
-        "end": "2027-01-12T06:00:00Z"
+        "start": "2026-12-29T06:00:00Z",
+        "end": "2027-01-02T06:00:00Z"
       },
       "source": {
-        "name": "NWS Climate Prediction Center",
-        "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
+        "name": "Texas A&M Forest Service",
+        "url": "https://ticc.tamu.edu/Documents/PredictiveServices/Outlooks/texas_fire_potential_update.pdf"
       },
-      "issued": "2026-12-28T20:00:00Z"
-    },
-    {
-      "id": "usdm-tx",
-      "kind": "drought",
-      "level": "elevated",
-      "title": {
-        "en": "Drought in parts of Texas",
-        "es": "Sequía en partes de Texas"
-      },
-      "body": {
-        "en": "As of December 22, about 37% of Texas was in drought, including about 12% in severe or worse drought and nearly 5% in extreme or exceptional drought. All three rose slightly from the week before.",
-        "es": "Al 22 de diciembre, cerca del 37% de Texas estaba en sequía, incluido un 12% en sequía severa o peor y casi 5% en sequía extrema o excepcional. Las tres cifras subieron un poco frente a la semana anterior."
-      },
-      "window": {
-        "start": "2026-12-22T12:00:00Z",
-        "end": "2026-12-29T12:00:00Z"
-      },
-      "source": {
-        "name": "U.S. Drought Monitor",
-        "url": "https://droughtmonitor.unl.edu/CurrentMap/StateDroughtMonitor.aspx?TX"
-      },
-      "issued": "2026-12-22T12:00:00Z"
+      "issued": "2026-12-28T19:34:54Z"
     }
   ]
 }

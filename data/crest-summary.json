@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-29T04:10:24Z",
+ "generated": "2026-12-29T05:11:42Z",
  "event": "July to December 2026",
  "window": {
   "first": "2026-07-05T00:00:00Z",
-  "last": "2026-12-29T04:08:00Z"
+  "last": "2026-12-29T05:08:00Z"
  },
  "source": "NOAA NWS/NWPS observed stages via committed gauges-snapshot.json archive; pre-archive window reconstructed from USGS/NWPS observed via the chunked playback archive under history/",
  "gauges": [
@@ -537,25 +537,6 @@
     "record_ft": 5.04,
     "record_date": "2021-09-14",
     "peak_pct": 230.2,
-    "exceeded": true,
-    "approached": false
-   },
-   "stale": false
-  },
-  {
-   "lid": "GTOT2",
-   "name": "Tide Station (HGX) at NOS Station at Pier 21 Galveston",
-   "peak": 7.76,
-   "peak_time": "2026-12-29T04:08:00Z",
-   "peak_category": "major",
-   "unit": "ft",
-   "first_in_flood": "2026-12-29T04:08:00Z",
-   "last_in_flood": "ongoing",
-   "ongoing": true,
-   "record": {
-    "record_ft": 4.71,
-    "record_date": "2021-09-14",
-    "peak_pct": 164.8,
     "exceeded": true,
     "approached": false
    },
@@ -1744,9 +1725,9 @@
    "stale": false
   }
  ],
- "retained_gauges": 112,
+ "retained_gauges": 111,
  "skipped_commits": 0,
- "implausible_readings": 568,
+ "implausible_readings": 569,
  "backfill": {
   "from": "2026-07-05T00:00:00Z",
   "until": "2026-07-17T15:31:40Z",

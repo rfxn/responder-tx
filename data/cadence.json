@@ -1,9 +1,16 @@
 {
- "generated": "2026-12-29T00:10:44Z",
- "mode": "quiet",
- "intervalMin": 720,
- "since": "2026-12-27T07:08:05Z",
- "nextDueBy": "2026-12-29T12:08:00Z",
- "reasons": [],
- "reasonCodes": []
+ "generated": "2026-12-29T04:10:32Z",
+ "mode": "adverse",
+ "intervalMin": 60,
+ "since": "2026-12-29T04:08:07Z",
+ "nextDueBy": "2026-12-29T05:08:00Z",
+ "reasons": [
+  "Gauges in flood (1)"
+ ],
+ "reasonCodes": [
+  {
+   "code": "gauges",
+   "n": 1
+  }
+ ]
 }

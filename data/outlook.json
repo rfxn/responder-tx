@@ -1,70 +1,26 @@
 {
-  "generated": "2026-12-29T15:11:38Z",
-  "validUntil": "2026-12-30T06:11:38Z",
+  "generated": "2026-12-30T03:11:40Z",
+  "validUntil": "2026-12-30T18:11:40Z",
   "author": "steward",
   "headline": {
-    "en": "A mild, warming week for Texas with limited rain into the New Year, then a strong storm system expected this weekend with stronger winds Saturday and Sunday.",
-    "es": "Semana templada y cada vez más cálida en Texas, con poca lluvia hasta Año Nuevo, y luego un fuerte sistema de tormentas este fin de semana con más viento sábado y domingo."
+    "en": "Texas turns warmer late this week with low fire potential through New Year's Day, then a strong storm system is expected to affect the state this weekend.",
+    "es": "Texas se pone más cálido a fines de semana, con bajo potencial de incendios hasta Año Nuevo, y se espera que un fuerte sistema de tormentas afecte al estado este fin de semana."
   },
   "items": [
     {
-      "id": "cpc-6-14-rain",
-      "kind": "rain",
+      "id": "tfs-weekend-storm",
+      "kind": "other",
       "level": "low",
       "title": {
-        "en": "Wetter than normal odds, Jan. 3 to 11",
-        "es": "Probable más lluvia de lo normal, 3 al 11 de enero"
+        "en": "Strong storm system this weekend",
+        "es": "Fuerte sistema de tormentas este fin de semana"
       },
       "body": {
-        "en": "Odds favor above normal rain or other precipitation across North, South and West Texas from Jan. 3 to 11. Warmer than normal temperatures are also favored. This is a tilt in the odds, not a storm forecast.",
-        "es": "Se favorece precipitación arriba de lo normal en el norte, sur y oeste de Texas del 3 al 11 de enero. También se favorecen temperaturas más cálidas. Es una probabilidad, no un pronóstico de tormenta."
+        "en": "A strong storm system is expected to affect Texas, with stronger winds Saturday and Sunday and a cold front. The forecast notes precipitation Saturday night into Sunday for the High Plains and Rolling Plains.",
+        "es": "Se espera que un fuerte sistema afecte a Texas, con más viento sábado y domingo y un frente frío. El pronóstico señala precipitación del sábado en la noche al domingo en High Plains y Rolling Plains."
       },
       "window": {
-        "start": "2027-01-03T06:00:00Z",
-        "end": "2027-01-12T06:00:00Z"
-      },
-      "source": {
-        "name": "NWS Climate Prediction Center",
-        "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
-      },
-      "issued": "2026-12-28T20:00:00Z"
-    },
-    {
-      "id": "spc-d1",
-      "kind": "severe",
-      "level": "none",
-      "title": {
-        "en": "No severe storms today or tonight",
-        "es": "Sin tormentas severas hoy ni esta noche"
-      },
-      "body": {
-        "en": "No severe storm threat is forecast today or tonight. Light precipitation and perhaps a lightning flash or two are possible in West Texas this evening.",
-        "es": "No se pronostica amenaza de tormentas severas hoy ni esta noche. Es posible precipitación ligera y quizás uno o dos relámpagos en el oeste de Texas al anochecer."
-      },
-      "window": {
-        "start": "2026-12-29T13:00:00Z",
-        "end": "2026-12-30T12:00:00Z"
-      },
-      "source": {
-        "name": "NWS Storm Prediction Center",
-        "url": "https://www.spc.noaa.gov/products/outlook/day1otlk.html"
-      },
-      "issued": "2026-12-29T12:51:00Z"
-    },
-    {
-      "id": "tfs-fire-week",
-      "kind": "fire",
-      "level": "low",
-      "title": {
-        "en": "Low fire potential, windy weekend ahead",
-        "es": "Bajo potencial de incendios, fin de semana ventoso"
-      },
-      "body": {
-        "en": "Fire potential stays low to limited through New Year's Day. Winds increase this weekend, and elevated fire weather is possible Sunday in Southwest Texas, though moist fuels should reduce the risk of large fires.",
-        "es": "El potencial de incendios sigue bajo o limitado hasta Año Nuevo. El viento aumenta el fin de semana y el domingo es posible un tiempo propicio para incendios en el suroeste de Texas, pero la humedad reduce el riesgo de incendios grandes."
-      },
-      "window": {
-        "start": "2026-12-29T06:00:00Z",
+        "start": "2027-01-02T06:00:00Z",
         "end": "2027-01-04T06:00:00Z"
       },
       "source": {
@@ -74,26 +30,92 @@
       "issued": "2026-12-28T19:34:54Z"
     },
     {
-      "id": "tfs-temp-week",
-      "kind": "temperature",
+      "id": "cpc-6-10-rain",
+      "kind": "rain",
       "level": "low",
       "title": {
-        "en": "Warming well above average late this week",
-        "es": "Calor muy por arriba del promedio al final de la semana"
+        "en": "Wetter than normal odds, January 4 to 8",
+        "es": "Probabilidad de más lluvia de lo normal, 4 al 8 de enero"
       },
       "body": {
-        "en": "South winds will bring a warming trend and more humidity. High temperatures are expected to be well above average by late this week.",
-        "es": "Los vientos del sur traerán un ascenso de temperaturas y más humedad. Se esperan máximas muy por arriba del promedio hacia el final de esta semana."
+        "en": "Odds favor above normal precipitation in North and South Texas from Monday, January 4 through Friday, January 8. West Texas leans near normal.",
+        "es": "Las probabilidades favorecen precipitación sobre lo normal en el norte y sur de Texas del lunes 4 al viernes 8 de enero. El oeste de Texas se inclina a valores casi normales."
       },
       "window": {
-        "start": "2026-12-29T06:00:00Z",
-        "end": "2027-01-02T06:00:00Z"
+        "start": "2027-01-04T06:00:00Z",
+        "end": "2027-01-09T06:00:00Z"
+      },
+      "source": {
+        "name": "NWS Climate Prediction Center",
+        "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
+      },
+      "issued": "2026-12-29T20:00:00Z"
+    },
+    {
+      "id": "spc-d3",
+      "kind": "severe",
+      "level": "none",
+      "title": {
+        "en": "No severe storms forecast Thursday",
+        "es": "No se pronostican tormentas severas el jueves"
+      },
+      "body": {
+        "en": "Severe thunderstorms are not forecast anywhere in the country, including Texas, from early Thursday to early Friday.",
+        "es": "No se pronostican tormentas severas en ninguna parte del país, incluido Texas, desde la mañana del jueves hasta la mañana del viernes."
+      },
+      "window": {
+        "start": "2026-12-31T12:00:00Z",
+        "end": "2027-01-01T12:00:00Z"
+      },
+      "source": {
+        "name": "NWS Storm Prediction Center",
+        "url": "https://www.spc.noaa.gov/products/outlook/day3otlk.html"
+      },
+      "issued": "2026-12-29T18:34:00Z"
+    },
+    {
+      "id": "tfs-fire-week",
+      "kind": "fire",
+      "level": "low",
+      "title": {
+        "en": "Low fire potential, watch Sunday in Southwest Texas",
+        "es": "Bajo potencial de incendios, atención el domingo en el suroeste"
+      },
+      "body": {
+        "en": "Fire potential should stay low to limited statewide through New Year's Day. Sunday, elevated fire weather is possible in Southwest Texas, with low fire potential possible in the Western Hill Country.",
+        "es": "El potencial de incendios debe seguir bajo a limitado en el estado hasta Año Nuevo. El domingo es posible un tiempo propicio para incendios en el suroeste de Texas, con bajo potencial en el oeste del Hill Country."
+      },
+      "window": {
+        "start": "2026-12-28T06:00:00Z",
+        "end": "2027-01-04T06:00:00Z"
       },
       "source": {
         "name": "Texas A&M Forest Service",
         "url": "https://ticc.tamu.edu/Documents/PredictiveServices/Outlooks/texas_fire_potential_update.pdf"
       },
       "issued": "2026-12-28T19:34:54Z"
+    },
+    {
+      "id": "cpc-6-10-temp",
+      "kind": "temperature",
+      "level": "low",
+      "title": {
+        "en": "Warmer than normal odds, January 4 to 8",
+        "es": "Probabilidad de temperaturas sobre lo normal, 4 al 8 de enero"
+      },
+      "body": {
+        "en": "Odds favor above normal temperatures across Texas from January 4 through 8. Confidence is lower in the Rio Grande Valley.",
+        "es": "Las probabilidades favorecen temperaturas sobre lo normal en todo Texas del 4 al 8 de enero. La confianza es menor en el Valle del Río Grande."
+      },
+      "window": {
+        "start": "2027-01-04T06:00:00Z",
+        "end": "2027-01-09T06:00:00Z"
+      },
+      "source": {
+        "name": "NWS Climate Prediction Center",
+        "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
+      },
+      "issued": "2026-12-29T20:00:00Z"
     }
   ]
 }

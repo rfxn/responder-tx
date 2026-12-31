@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-31T00:10:30Z",
+ "generated": "2026-12-31T12:10:52Z",
  "mode": "quiet",
  "intervalMin": 720,
  "since": "2026-12-29T10:08:29Z",
- "nextDueBy": "2026-12-31T12:08:00Z",
+ "nextDueBy": "2027-01-01T00:08:00Z",
  "reasons": [],
  "reasonCodes": []
 }

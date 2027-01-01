@@ -1,9 +1,9 @@
 {
- "generated": "2027-01-01T20:10:32Z",
+ "generated": "2027-01-01T21:12:03Z",
  "event": "July 2026 to January 2027",
  "window": {
   "first": "2026-07-05T00:00:00Z",
-  "last": "2027-01-01T20:08:00Z"
+  "last": "2027-01-01T21:08:00Z"
  },
  "source": "NOAA NWS/NWPS observed stages via committed gauges-snapshot.json archive; pre-archive window reconstructed from USGS/NWPS observed via the chunked playback archive under history/",
  "gauges": [
@@ -36,25 +36,6 @@
    "first_in_flood": "2026-09-30T07:23:00Z",
    "last_in_flood": "2026-12-24T19:23:00Z",
    "ongoing": false,
-   "stale": false
-  },
-  {
-   "lid": "CODT2",
-   "name": "Sandy Creek near Cordele",
-   "peak": 64.25,
-   "peak_time": "2027-01-01T20:08:00Z",
-   "peak_category": "major",
-   "unit": "ft",
-   "first_in_flood": "2026-09-29T02:57:00Z",
-   "last_in_flood": "ongoing",
-   "ongoing": true,
-   "record": {
-    "record_ft": 32.72,
-    "record_date": "1998-10-19",
-    "peak_pct": 196.4,
-    "exceeded": true,
-    "approached": false
-   },
    "stale": false
   },
   {
@@ -265,6 +246,25 @@
     "record_ft": 36.11,
     "record_date": "2017-08-29",
     "peak_pct": 77.7,
+    "exceeded": false,
+    "approached": false
+   },
+   "stale": false
+  },
+  {
+   "lid": "CODT2",
+   "name": "Sandy Creek near Cordele",
+   "peak": 27.87,
+   "peak_time": "2026-09-29T16:53:00Z",
+   "peak_category": "major",
+   "unit": "ft",
+   "first_in_flood": "2026-09-29T02:57:00Z",
+   "last_in_flood": "2026-09-29T18:38:00Z",
+   "ongoing": false,
+   "record": {
+    "record_ft": 32.72,
+    "record_date": "1998-10-19",
+    "peak_pct": 85.2,
     "exceeded": false,
     "approached": false
    },
@@ -1727,7 +1727,7 @@
  ],
  "retained_gauges": 111,
  "skipped_commits": 0,
- "implausible_readings": 569,
+ "implausible_readings": 570,
  "backfill": {
   "from": "2026-07-05T00:00:00Z",
   "until": "2026-07-17T15:31:40Z",

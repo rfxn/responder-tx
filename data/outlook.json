@@ -1,27 +1,27 @@
 {
-  "generated": "2027-01-01T21:11:41Z",
-  "validUntil": "2027-01-02T01:11:41Z",
+  "generated": "2027-01-02T01:41:39Z",
+  "validUntil": "2027-01-02T05:41:39Z",
   "author": "steward",
   "headline": {
-    "en": "Strong storms are possible in the Texas Panhandle Saturday night and Northeast Texas on Sunday, with locally heavy rain possible Sunday, then mild weather next week with 70s likely.",
-    "es": "Posibles tormentas fuertes en el Panhandle el sábado por la noche y en el noreste de Texas el domingo, con posible lluvia fuerte local el domingo. La próxima semana será templada, con probables 70s."
+    "en": "Storms are possible in the Panhandle Saturday night and Northeast Texas on Sunday, with locally heavy rain Sunday, then 70s are likely in Texas next week.",
+    "es": "Posibles tormentas en el Panhandle el sábado en la noche y en el noreste de Texas el domingo, con lluvia fuerte local el domingo; luego son probables los 70s °F la próxima semana."
   },
   "items": [
     {
-      "id": "wpc-short-d3",
+      "id": "wpc-short-rain-sun",
       "kind": "rain",
       "level": "low",
       "title": {
         "en": "Locally heavy rain possible Sunday",
-        "es": "Posible lluvia fuerte local el domingo"
+        "es": "Posible lluvia fuerte en algunas zonas el domingo"
       },
       "body": {
-        "en": "A storm system moving into the Plains on Sunday may bring thunderstorms with strong storms and locally heavy rain, in a zone stretching from Texas to Iowa.",
-        "es": "Un sistema que llega a las Planicies el domingo podría traer tormentas eléctricas, algunas fuertes, y lluvia fuerte en algunos lugares, en una zona que va desde Texas hasta Iowa."
+        "en": "A storm system moving into the Plains on Sunday is expected to set off thunderstorms that could bring strong storms and locally heavy rain from Texas to Iowa.",
+        "es": "Se espera que un sistema que entra a las Llanuras el domingo genere tormentas que podrían ser fuertes y dejar lluvia intensa en algunas zonas, desde Texas hasta Iowa."
       },
       "window": {
         "start": "2027-01-03T06:00:00Z",
-        "end": "2027-01-04T06:00:00Z"
+        "end": "2027-01-04T00:00:00Z"
       },
       "source": {
         "name": "NWS Weather Prediction Center",
@@ -35,11 +35,11 @@
       "level": "low",
       "title": {
         "en": "Marginal severe storm risk: Panhandle, Saturday night",
-        "es": "Riesgo marginal de tormentas severas: Panhandle, sábado noche"
+        "es": "Riesgo marginal de tormentas severas: Panhandle, sábado en la noche"
       },
       "body": {
-        "en": "A broken line of storms may form Saturday evening and overnight, including in the Texas Panhandle. Damaging wind gusts are the most likely threat, and a few early storms may drop marginal hail.",
-        "es": "Podría formarse una línea discontinua de tormentas el sábado por la tarde y noche, incluso en el Panhandle. La amenaza más probable son ráfagas dañinas; algunas al inicio podrían dejar granizo marginal."
+        "en": "A broken line of storms may form Saturday evening and move east overnight, including over the Texas Panhandle. Strong to damaging wind gusts are the main threat, and a few early storms may bring marginal hail.",
+        "es": "Una línea irregular de tormentas podría formarse el sábado al anochecer y avanzar al este en la noche, incluso en el Panhandle. La principal amenaza son ráfagas fuertes o dañinas; al inicio puede caer algo de granizo."
       },
       "window": {
         "start": "2027-01-02T12:00:00Z",
@@ -60,8 +60,8 @@
         "es": "Riesgo marginal de tormentas severas: noreste de Texas, domingo"
       },
       "body": {
-        "en": "Strong to severe storms are possible Sunday. A line of storms may produce strong wind gusts, with at least a minimal tornado risk in the afternoon and evening.",
-        "es": "Son posibles tormentas fuertes a severas el domingo. Una línea de tormentas podría producir ráfagas fuertes, con al menos un riesgo mínimo de tornados por la tarde y noche."
+        "en": "Strong to severe storms are possible Sunday in Northeast Texas. A line of storms may produce damaging wind gusts, with at least a minimal tornado risk in the afternoon and evening.",
+        "es": "El domingo son posibles tormentas fuertes a severas en el noreste de Texas. Una línea de tormentas podría causar ráfagas dañinas, con al menos un riesgo mínimo de tornados en la tarde y noche."
       },
       "window": {
         "start": "2027-01-03T12:00:00Z",
@@ -74,19 +74,19 @@
       "issued": "2027-01-01T19:29:00Z"
     },
     {
-      "id": "tfs-fire-weekend",
+      "id": "tfs-fire-sun",
       "kind": "fire",
       "level": "low",
       "title": {
-        "en": "Windy weekend, limited fire potential",
-        "es": "Fin de semana ventoso, potencial de incendios limitado"
+        "en": "Some fire weather possible Sunday in Southwest Texas",
+        "es": "Posible tiempo propicio para incendios el domingo en el suroeste de Texas"
       },
       "body": {
-        "en": "Elevated fire weather is possible Sunday in Southwest Texas. Fire potential may be low in the Western Hill Country. Fuel moisture near to above normal should limit large fires.",
-        "es": "Es posible un tiempo propicio para incendios el domingo en el suroeste de Texas. El potencial puede ser bajo en el oeste del Hill Country. La humedad de la vegetación debe limitar incendios grandes."
+        "en": "Wind behind a cold front may bring elevated fire weather to Southwest Texas Sunday. Fire potential may be low in the Western Hill Country, and moist vegetation should limit the risk of large fires.",
+        "es": "El viento tras un frente frío podría elevar el peligro por tiempo de incendios el domingo en el suroeste de Texas. El potencial sería bajo en el oeste del Hill Country; la vegetación húmeda limitaría incendios grandes."
       },
       "window": {
-        "start": "2027-01-02T06:00:00Z",
+        "start": "2027-01-03T06:00:00Z",
         "end": "2027-01-04T06:00:00Z"
       },
       "source": {
@@ -96,29 +96,29 @@
       "issued": "2026-12-28T19:34:54Z"
     },
     {
-      "id": "cpc-6-14-temp",
+      "id": "wpc-extended-warm",
       "kind": "temperature",
       "level": "low",
       "title": {
-        "en": "Warmer than normal favored Jan. 7 to 15",
-        "es": "Se favorece más calor de lo normal del 7 al 15 de enero"
+        "en": "Unseasonably warm next week",
+        "es": "Calor fuera de temporada la próxima semana"
       },
       "body": {
-        "en": "Odds favor above normal temperatures across Texas from January 7 to 15. Odds favor near normal precipitation for the state over the same period.",
-        "es": "Las probabilidades favorecen temperaturas más altas de lo normal en Texas del 7 al 15 de enero. Para la lluvia, favorecen valores cercanos a lo normal en el mismo periodo."
+        "en": "The central U.S. is expected to be unseasonably warm from Monday into late next week, with temperatures in the 70s likely in Texas.",
+        "es": "Se espera que el centro del país esté más cálido de lo normal para la temporada desde el lunes hasta finales de la próxima semana, con temperaturas probables en los 70s °F en Texas."
       },
       "window": {
-        "start": "2027-01-07T06:00:00Z",
-        "end": "2027-01-16T06:00:00Z"
+        "start": "2027-01-04T12:00:00Z",
+        "end": "2027-01-08T12:00:00Z"
       },
       "source": {
-        "name": "NWS Climate Prediction Center",
-        "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
+        "name": "NWS Weather Prediction Center",
+        "url": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=pmdepd"
       },
-      "issued": "2027-01-01T20:00:00Z"
+      "issued": "2027-01-01T19:37:00Z"
     },
     {
-      "id": "usdm-tx",
+      "id": "usdm-tx-drought",
       "kind": "drought",
       "level": "elevated",
       "title": {
@@ -126,8 +126,8 @@
         "es": "La sequía se extendió en Texas"
       },
       "body": {
-        "en": "About 39% of Texas is in drought, up from 37% a week earlier. About 14% is in severe or worse drought, including 6% in extreme or exceptional drought.",
-        "es": "Cerca del 39% de Texas está en sequía, frente al 37% una semana antes. Cerca del 14% está en sequía severa o peor, incluido un 6% en sequía extrema o excepcional."
+        "en": "As of Dec. 29, about 39% of Texas was in drought, including 14% in severe drought or worse and 6% in extreme or exceptional drought. All three grew from the week before.",
+        "es": "Al 29 de diciembre, cerca del 39% de Texas estaba en sequía, incluido un 14% en sequía severa o peor y un 6% en sequía extrema o excepcional. Las tres cifras subieron en una semana."
       },
       "window": {
         "start": "2026-12-29T12:00:00Z",

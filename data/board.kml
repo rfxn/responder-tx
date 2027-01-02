@@ -52,7 +52,7 @@ Responder TX · respondertx.org. Sources: NOAA NWS and NWPS, TxDOT DriveTexas, I
     </Style>
     <ExtendedData>
       <Data name="generated">
-        <value>2027-01-02T02:10:18Z</value>
+        <value>2027-01-02T02:25:17Z</value>
       </Data>
       <Data name="features">
         <value>866</value>
@@ -2828,9 +2828,9 @@ Updated: 2027-01-02T01:00:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: West Central Texas Lakes at Lake Abilene</name>
-        <description>Observed: 1989.65 ft (no flooding)
+        <description>Observed: 1989.64 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/ABIT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -2840,7 +2840,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/ABIT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -2933,10 +2933,10 @@ Updated: 2027-01-02T01:00:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Colorado River (TX) at Austin</name>
-        <description>Observed: 12.13 ft (no flooding)
+        <description>Observed: 13.81 ft (no flooding)
 Forecast: 15.2 ft (no flooding) at 2027-01-02T20:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/ACRT2
-Updated: 2027-01-02T01:00:00Z</description>
+Updated: 2027-01-02T01:50:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -2946,7 +2946,7 @@ Updated: 2027-01-02T01:00:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/ACRT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:00:00Z</value>
+            <value>2027-01-02T01:50:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -2997,9 +2997,9 @@ Updated: 2027-01-02T00:45:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Langham Creek at Addicks Reservoir</name>
-        <description>Observed: 70.23 ft (no flooding)
+        <description>Observed: 70.22 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/ADDT2
-Updated: 2027-01-02T01:15:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -3009,7 +3009,7 @@ Updated: 2027-01-02T01:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/ADDT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:15:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -3018,9 +3018,9 @@ Updated: 2027-01-02T01:15:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Adams Bayou at SH 87</name>
-        <description>Observed: 0.6 ft (no flooding)
+        <description>Observed: 0.58 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/ADMT2
-Updated: 2027-01-02T01:15:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -3030,7 +3030,7 @@ Updated: 2027-01-02T01:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/ADMT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:15:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -3083,7 +3083,7 @@ Updated: 2027-01-02T01:15:00Z</description>
         <name>Gauge: North Texas Lakes at Aquilla Lake</name>
         <description>Observed: 534.1 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/ALAT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -3093,7 +3093,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/ALAT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -3146,7 +3146,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: Little Wichita River near Archer City</name>
         <description>Observed: 4.23 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/ALWT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -3156,7 +3156,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/ALWT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -3168,7 +3168,7 @@ Updated: 2027-01-02T00:30:00Z</description>
         <description>Observed: 1.1 ft (no flooding)
 Forecast: 1.1 ft (no flooding) at 2027-01-02T06:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/AMAT2
-Updated: 2027-01-02T01:15:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -3178,7 +3178,7 @@ Updated: 2027-01-02T01:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/AMAT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:15:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -3229,10 +3229,10 @@ Updated: 2027-01-02T01:15:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Tide Gauge above Aransas Pass</name>
-        <description>Observed: 1.24 ft (flood category not defined)
+        <description>Observed: 1.28 ft (flood category not defined)
 Forecast: 1.08 ft (flood category not defined) at 2027-01-03T22:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/ANPT2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:36:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -3242,7 +3242,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/ANPT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:36:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -3338,7 +3338,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: Salt Fork - Brazos River near Aspermont 13N</name>
         <description>Observed: 2.87 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/ARTT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -3348,7 +3348,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/ARTT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -3399,9 +3399,9 @@ Updated: 2027-01-02T01:30:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Attoyac Bayou near Chireno</name>
-        <description>Observed: 3 ft (no flooding)
+        <description>Observed: 3.01 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/ATBT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -3411,7 +3411,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/ATBT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -3443,7 +3443,7 @@ Updated: 2027-01-02T01:30:00Z</description>
         <name>Gauge: North Texas Lakes at Lake Athens</name>
         <description>Observed: 439.3 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/ATHT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -3453,7 +3453,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/ATHT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -3506,7 +3506,7 @@ Updated: 2027-01-02T01:15:00Z</description>
         <name>Gauge: Austin Bayou at SH 35 near Liverpool</name>
         <description>Observed: 9.19 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/AUST2
-Updated: 2027-01-02T01:25:00Z</description>
+Updated: 2027-01-02T01:35:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -3516,7 +3516,7 @@ Updated: 2027-01-02T01:25:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/AUST2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:25:00Z</value>
+            <value>2027-01-02T01:35:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -3548,7 +3548,7 @@ Updated: 2027-01-02T01:15:00Z</description>
         <name>Gauge: Tide Gauge at Baffin Bay</name>
         <description>Observed: -0.16 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BABT2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:36:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -3558,7 +3558,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BABT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:36:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -3568,7 +3568,7 @@ Updated: 2027-01-02T01:30:00Z</description>
       <Placemark>
         <name>Gauge: Colorado River (TX) near Bay City</name>
         <description>Observed: 3.09 ft (no flooding)
-Forecast: 3.6 ft (no flooding) at 2027-01-02T02:00:00Z
+Forecast: 3.6 ft (no flooding) at 2027-01-02T03:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BACT2
 Updated: 2027-01-02T01:15:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
@@ -3589,9 +3589,9 @@ Updated: 2027-01-02T01:15:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Buffalo Bayou at Barker Reservoir</name>
-        <description>Observed: 70.84 ft (no flooding)
+        <description>Observed: 70.83 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BAKT2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -3601,7 +3601,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BAKT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -3633,7 +3633,7 @@ Updated: 2027-01-02T01:30:00Z</description>
         <name>Gauge: Blanco River at Crabapple Road</name>
         <description>Observed: 0.61 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BAPT2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -3643,7 +3643,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BAPT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -3652,9 +3652,9 @@ Updated: 2027-01-02T01:30:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Brazos River above San Felipe</name>
-        <description>Observed: 93.11 ft (no flooding)
+        <description>Observed: 93.07 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BAWT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -3664,7 +3664,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BAWT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -3779,9 +3779,9 @@ Updated: 2027-01-02T01:20:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Bear Creek below Route 1826 at Driftwood</name>
-        <description>Observed: 3.25 ft (flood category not defined)
+        <description>Observed: 3.24 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BCDT2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -3791,7 +3791,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BCDT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -3821,9 +3821,9 @@ Updated: 2027-01-02T01:10:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Brushy Creek at I-35 Round Rock</name>
-        <description>Observed: 3.56 ft (flood category not defined)
+        <description>Observed: 3.55 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BCIT2
-Updated: 2027-01-02T01:20:00Z</description>
+Updated: 2027-01-02T01:50:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -3833,7 +3833,7 @@ Updated: 2027-01-02T01:20:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BCIT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:20:00Z</value>
+            <value>2027-01-02T01:50:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -3884,9 +3884,9 @@ Updated: 2027-01-02T01:15:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: West Central Texas Lakes at Brady Creek Reservoir</name>
-        <description>Observed: 1740.43 ft (no flooding)
+        <description>Observed: 1740.42 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BCRT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -3896,7 +3896,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BCRT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -3907,7 +3907,7 @@ Updated: 2027-01-02T00:45:00Z</description>
         <name>Gauge: Cow Bayou at I-10</name>
         <description>Observed: 0.55 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BCVT2
-Updated: 2027-01-02T01:40:00Z</description>
+Updated: 2027-01-02T01:55:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -3917,7 +3917,7 @@ Updated: 2027-01-02T01:40:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BCVT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:40:00Z</value>
+            <value>2027-01-02T01:55:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -3928,7 +3928,7 @@ Updated: 2027-01-02T01:40:00Z</description>
         <name>Gauge: Boggy Creek at Webberville Road</name>
         <description>Observed: 0.74 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BCWT2
-Updated: 2027-01-02T01:20:00Z</description>
+Updated: 2027-01-02T01:50:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -3938,7 +3938,7 @@ Updated: 2027-01-02T01:20:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BCWT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:20:00Z</value>
+            <value>2027-01-02T01:50:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -3947,9 +3947,9 @@ Updated: 2027-01-02T01:20:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Cypress Creek (E TX) at CR 725</name>
-        <description>Observed: 1.36 ft (no flooding)
+        <description>Observed: 1.35 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BCYT2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:50:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -3959,7 +3959,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BCYT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:50:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -3968,9 +3968,9 @@ Updated: 2027-01-02T01:30:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Medina River at Bandera</name>
-        <description>Observed: 4.02 ft (no flooding)
+        <description>Observed: 4.03 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BDAT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -3980,7 +3980,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BDAT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -4075,7 +4075,7 @@ Updated: 0001-01-01T00:00:00Z</description>
         <name>Gauge: Big Creek at TX 150 near Shepherd</name>
         <description>Observed: 133.11 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BEHT2
-Updated: 2027-01-02T01:25:00Z</description>
+Updated: 2027-01-02T01:35:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -4085,7 +4085,7 @@ Updated: 2027-01-02T01:25:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BEHT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:25:00Z</value>
+            <value>2027-01-02T01:35:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -4094,9 +4094,9 @@ Updated: 2027-01-02T01:25:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Sabine River near Beckville</name>
-        <description>Observed: 6.51 ft (no flooding)
+        <description>Observed: 6.52 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BEKT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -4106,7 +4106,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BEKT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -4117,7 +4117,7 @@ Updated: 2027-01-02T00:45:00Z</description>
         <name>Gauge: Mill Creek near Bellville</name>
         <description>Observed: 3.11 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BEMT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -4127,7 +4127,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BEMT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -4138,7 +4138,7 @@ Updated: 2027-01-02T00:30:00Z</description>
         <name>Gauge: South Wichita River near Benjamin</name>
         <description>Observed: 8.66 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BENT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -4148,7 +4148,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BENT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -4159,7 +4159,7 @@ Updated: 2027-01-02T00:45:00Z</description>
         <name>Gauge: Bear Creek at FM 2722 nr Sattler</name>
         <description>Observed: 1.68 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BEST2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -4169,7 +4169,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BEST2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -4201,7 +4201,7 @@ Updated: 2027-01-02T01:15:00Z</description>
         <name>Gauge: Blanco River at Fischer Store Rd near Fischer</name>
         <description>Observed: 3.61 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BFST2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -4211,7 +4211,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BFST2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -4241,9 +4241,9 @@ Updated: 2027-01-02T01:00:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Big Cypress Creek near Karnack</name>
-        <description>Observed: 3.84 ft (flood category not defined)
+        <description>Observed: 3.83 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BGKT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -4253,7 +4253,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BGKT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -4264,7 +4264,7 @@ Updated: 2027-01-02T00:45:00Z</description>
         <name>Gauge: Boggy Creek at Manor Road</name>
         <description>Observed: 1.14 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BGMT2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -4274,7 +4274,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BGMT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -4327,7 +4327,7 @@ Updated: 2027-01-02T01:15:00Z</description>
         <name>Gauge: Red River near Burkburnett</name>
         <description>Observed: 2.7 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BKBT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -4337,7 +4337,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BKBT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -4369,7 +4369,7 @@ Updated: 2027-01-02T01:15:00Z</description>
         <name>Gauge: Brushy Creek at Kenney Fort Blvd nr Round Rock</name>
         <description>Observed: 3.43 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BKFT2
-Updated: 2027-01-02T00:35:00Z</description>
+Updated: 2027-01-02T01:35:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -4379,7 +4379,7 @@ Updated: 2027-01-02T00:35:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BKFT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:35:00Z</value>
+            <value>2027-01-02T01:35:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -4390,7 +4390,7 @@ Updated: 2027-01-02T00:35:00Z</description>
         <name>Gauge: Sabine River at Toledo Bend Reservoir</name>
         <description>Observed: 167.6 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BKLT2
-Updated: 2027-01-02T01:15:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -4400,7 +4400,7 @@ Updated: 2027-01-02T01:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BKLT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:15:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -4495,7 +4495,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: West Central Texas Lakes at Oak Creek Reservoir</name>
         <description>Observed: 1973.25 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BLKT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -4505,7 +4505,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BLKT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -4535,10 +4535,10 @@ Updated: 2027-01-02T01:00:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Blue River (OK) near Blue</name>
-        <description>Observed: 5.48 ft (no flooding)
+        <description>Observed: 5.46 ft (no flooding)
 Forecast: 5.5 ft (no flooding) at 2027-01-02T06:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BLUO2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -4548,7 +4548,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BLUO2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -4557,9 +4557,9 @@ Updated: 2027-01-02T00:30:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Marys Creek near Benbrook</name>
-        <description>Observed: 1.17 ft (no flooding)
+        <description>Observed: 1.19 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BMCT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -4569,7 +4569,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BMCT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -4643,7 +4643,7 @@ Updated: 2027-01-02T01:15:00Z</description>
         <name>Gauge: Boggy Creek (E TX) at Park Road</name>
         <description>Observed: 0.13 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BOPT2
-Updated: 2027-01-02T01:35:00Z</description>
+Updated: 2027-01-02T01:50:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -4653,7 +4653,7 @@ Updated: 2027-01-02T01:35:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BOPT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:35:00Z</value>
+            <value>2027-01-02T01:50:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -4769,7 +4769,7 @@ Updated: 2027-01-02T01:30:00Z</description>
       <Placemark>
         <name>Gauge: Blanco River at Blanco</name>
         <description>Observed: 12.52 ft (no flooding)
-Forecast: 12.5 ft (no flooding) at 2027-01-02T02:00:00Z
+Forecast: 12.5 ft (no flooding) at 2027-01-02T03:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BRBT2
 Updated: 2027-01-02T01:00:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
@@ -4832,10 +4832,10 @@ Updated: 2027-01-02T01:15:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Colorado River (TX) at Bastrop</name>
-        <description>Observed: 3.04 ft (no flooding)
+        <description>Observed: 3.03 ft (no flooding)
 Forecast: 3.2 ft (no flooding) at 2027-01-05T03:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BRTT2
-Updated: 2027-01-02T01:00:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -4845,7 +4845,7 @@ Updated: 2027-01-02T01:00:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BRTT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:00:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -4876,9 +4876,9 @@ Updated: 2027-01-02T01:15:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: North Texas Lakes at Lake Mexia</name>
-        <description>Observed: 446 ft (flood category not defined)
+        <description>Observed: 446.01 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BSAT2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -4888,7 +4888,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BSAT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -4920,7 +4920,7 @@ Updated: 2027-01-02T01:30:00Z</description>
         <name>Gauge: Blanco River at San Marcos</name>
         <description>Observed: 7.69 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BSMT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -4930,7 +4930,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BSMT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -4962,7 +4962,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: Blue Spring 5 miles E of Whites City</name>
         <description>Observed: 4.02 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BSSN5
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -4972,7 +4972,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BSSN5</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -5023,9 +5023,9 @@ Updated: 2027-01-02T01:00:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Brushy Creek at FM 973 nr Coupland</name>
-        <description>Observed: 5.28 ft (flood category not defined)
+        <description>Observed: 5.3 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BSYT2
-Updated: 2027-01-02T00:40:00Z</description>
+Updated: 2027-01-02T01:40:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -5035,7 +5035,7 @@ Updated: 2027-01-02T00:40:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BSYT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:40:00Z</value>
+            <value>2027-01-02T01:40:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -5257,7 +5257,7 @@ Updated: 2027-01-02T01:15:00Z</description>
         <name>Gauge: Brushy Creek at Cedar Park</name>
         <description>Observed: 0.76 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/BYBT2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -5267,7 +5267,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/BYBT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -5276,9 +5276,9 @@ Updated: 2027-01-02T01:30:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Nueces River at Calallen</name>
-        <description>Observed: 3.74 ft (no flooding)
+        <description>Observed: 3.68 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/CAAT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -5288,7 +5288,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/CAAT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -5297,9 +5297,9 @@ Updated: 2027-01-02T00:30:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Carters Creek at FM 60 near College Station</name>
-        <description>Observed: 240.53 ft (no flooding)
+        <description>Observed: 240.52 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/CAKT2
-Updated: 2027-01-02T01:15:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -5309,7 +5309,7 @@ Updated: 2027-01-02T01:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/CAKT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:15:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -5424,9 +5424,9 @@ Updated: 2027-01-02T01:00:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Cypress Creek near Cypress</name>
-        <description>Observed: 102.42 ft (no flooding)
+        <description>Observed: 102.43 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/CCGT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -5436,7 +5436,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/CCGT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -5468,7 +5468,7 @@ Updated: 2027-01-02T01:15:00Z</description>
         <name>Gauge: North Texas Lakes at Lake Cisco</name>
         <description>Observed: 1501.93 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/CCST2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -5478,7 +5478,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/CCST2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -5489,7 +5489,7 @@ Updated: 2027-01-02T00:30:00Z</description>
         <name>Gauge: Coleto Creek at Highway 59</name>
         <description>Observed: 3.93 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/CCVT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -5499,7 +5499,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/CCVT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -5550,9 +5550,9 @@ Updated: 2027-01-02T01:00:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Canadian River at Canadian</name>
-        <description>Observed: 1.32 ft (no flooding)
+        <description>Observed: 1.33 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/CDNT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -5562,7 +5562,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/CDNT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -5655,9 +5655,9 @@ Updated: 0001-01-01T00:00:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: South Concho River at Christoval</name>
-        <description>Observed: 1.9 ft (no flooding)
+        <description>Observed: 1.89 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/CHVT2
-Updated: 2027-01-02T01:20:00Z</description>
+Updated: 2027-01-02T01:35:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -5667,7 +5667,7 @@ Updated: 2027-01-02T01:20:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/CHVT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:20:00Z</value>
+            <value>2027-01-02T01:35:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -5739,9 +5739,9 @@ Updated: 2027-01-02T01:00:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Cole Creek at I-10</name>
-        <description>Observed: 1.43 ft (no flooding)
+        <description>Observed: 1.42 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/CKET2
-Updated: 2027-01-02T01:15:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -5751,7 +5751,7 @@ Updated: 2027-01-02T01:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/CKET2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:15:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -5762,7 +5762,7 @@ Updated: 2027-01-02T01:15:00Z</description>
         <name>Gauge: North Concho River near Carlsbad</name>
         <description>Observed: 1.99 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/CLBT2
-Updated: 2027-01-02T01:20:00Z</description>
+Updated: 2027-01-02T01:35:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -5772,7 +5772,7 @@ Updated: 2027-01-02T01:20:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/CLBT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:20:00Z</value>
+            <value>2027-01-02T01:35:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -5783,7 +5783,7 @@ Updated: 2027-01-02T01:20:00Z</description>
         <name>Gauge: East Fork San Jacinto River at Cleveland</name>
         <description>Observed: 4.47 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/CLDT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -5793,7 +5793,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/CLDT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -5825,7 +5825,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: Moss Creek at Moss Creek Lake</name>
         <description>Observed: 2330.84 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/CMHT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -5835,7 +5835,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/CMHT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -5888,7 +5888,7 @@ Updated: 2027-01-02T01:15:00Z</description>
         <name>Gauge: Caney Creek at Hwy 21 near Madisonville</name>
         <description>Observed: 218.87 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/CMVT2
-Updated: 2027-01-02T01:20:00Z</description>
+Updated: 2027-01-02T01:35:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -5898,7 +5898,7 @@ Updated: 2027-01-02T01:20:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/CMVT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:20:00Z</value>
+            <value>2027-01-02T01:35:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -5909,7 +5909,7 @@ Updated: 2027-01-02T01:20:00Z</description>
         <name>Gauge: Frio River at Concan</name>
         <description>Observed: 3.77 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/CNCT2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -5919,7 +5919,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/CNCT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -5991,10 +5991,10 @@ Updated: 2027-01-02T01:15:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Guadalupe River at Comfort</name>
-        <description>Observed: 3.39 ft (no flooding)
-Forecast: 3.4 ft (no flooding) at 2027-01-02T02:00:00Z
+        <description>Observed: 3.38 ft (no flooding)
+Forecast: 3.4 ft (no flooding) at 2027-01-02T03:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/COMT2
-Updated: 2027-01-02T01:20:00Z</description>
+Updated: 2027-01-02T01:35:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -6004,7 +6004,7 @@ Updated: 2027-01-02T01:20:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/COMT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:20:00Z</value>
+            <value>2027-01-02T01:35:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -6077,9 +6077,9 @@ Updated: 2027-01-02T01:00:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Red River near Courtney</name>
-        <description>Observed: 11.66 ft (flood category not defined)
+        <description>Observed: 11.67 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/COUO2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -6089,7 +6089,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/COUO2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -6098,9 +6098,9 @@ Updated: 2027-01-02T00:30:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Cow Bayou at SH 87</name>
-        <description>Observed: 0.28 ft (no flooding)
+        <description>Observed: 0.27 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/COWT2
-Updated: 2027-01-02T01:15:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -6110,7 +6110,7 @@ Updated: 2027-01-02T01:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/COWT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:15:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -6122,7 +6122,7 @@ Updated: 2027-01-02T01:15:00Z</description>
         <description>Observed: -0.12 ft (no flooding)
 Forecast: 0.05 ft (flood category unknown) at 2027-01-03T05:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/CPNT2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:36:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -6132,7 +6132,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/CPNT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:36:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -6165,7 +6165,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: Hog Creek near Crawford</name>
         <description>Observed: 0.73 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/CRFT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -6175,7 +6175,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/CRFT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -6206,9 +6206,9 @@ Updated: 2027-01-02T01:15:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Cross Lake at Shreveport</name>
-        <description>Observed: 170.59 ft (no flooding)
+        <description>Observed: 170.6 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/CRLL1
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -6218,7 +6218,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/CRLL1</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -6545,7 +6545,7 @@ Updated: 2027-01-02T01:15:00Z</description>
         <name>Gauge: Crystal Creek at FM 1314 near Conroe</name>
         <description>Observed: 98.36 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/CYST2
-Updated: 2027-01-02T01:25:00Z</description>
+Updated: 2027-01-02T01:40:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -6555,7 +6555,7 @@ Updated: 2027-01-02T01:25:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/CYST2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:25:00Z</value>
+            <value>2027-01-02T01:40:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -6566,7 +6566,7 @@ Updated: 2027-01-02T01:25:00Z</description>
         <name>Gauge: Trinity River at Dallas</name>
         <description>Observed: 11.69 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/DALT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -6576,7 +6576,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/DALT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -6608,7 +6608,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: Frio River near Derby</name>
         <description>Observed: -0.82 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/DBYT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -6618,7 +6618,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/DBYT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -6735,7 +6735,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: East Yegua Creek near Dime Box</name>
         <description>Observed: 1.42 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/DEYT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -6745,7 +6745,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/DEYT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -6883,7 +6883,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: Dickinson Bayou at SH 517 near Alvin</name>
         <description>Observed: 12.34 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/DNBT2
-Updated: 2027-01-02T01:15:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -6893,7 +6893,7 @@ Updated: 2027-01-02T01:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/DNBT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:15:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -6904,7 +6904,7 @@ Updated: 2027-01-02T01:15:00Z</description>
         <name>Gauge: Brazos River near Dennis</name>
         <description>Observed: 1.92 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/DNNT2
-Updated: 2027-01-02T01:15:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -6914,7 +6914,7 @@ Updated: 2027-01-02T01:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/DNNT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:15:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -6944,9 +6944,9 @@ Updated: 2027-01-02T00:45:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Spring Branch at SH 242 near Splendora</name>
-        <description>Observed: 97.23 ft (no flooding)
+        <description>Observed: 97.24 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/DRAT2
-Updated: 2027-01-02T01:25:00Z</description>
+Updated: 2027-01-02T01:40:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -6956,7 +6956,7 @@ Updated: 2027-01-02T01:25:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/DRAT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:25:00Z</value>
+            <value>2027-01-02T01:40:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -6965,9 +6965,9 @@ Updated: 2027-01-02T01:25:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Onion Creek near Driftwood</name>
-        <description>Observed: 1.74 ft (no flooding)
+        <description>Observed: 1.73 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/DRWT2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -6977,7 +6977,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/DRWT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -6986,9 +6986,9 @@ Updated: 2027-01-02T01:30:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Sabana River near DeLeon</name>
-        <description>Observed: 2.11 ft (no flooding)
+        <description>Observed: 2.1 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/DSBT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -6998,7 +6998,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/DSBT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -7009,7 +7009,7 @@ Updated: 2027-01-02T00:30:00Z</description>
         <name>Gauge: South Side Canal near Dundee</name>
         <description>Observed: 3.65 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/DSCT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -7019,7 +7019,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/DSCT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -7407,10 +7407,10 @@ Updated: 2027-01-02T01:00:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Tide Station (HGX) at East Matagorda</name>
-        <description>Observed: 0.34 ft (no flooding)
+        <description>Observed: 0.47 ft (no flooding)
 Forecast: -0.06 ft (flood category unknown) at 2027-01-03T00:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/EMAT2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:36:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -7420,7 +7420,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/EMAT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:36:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -7494,10 +7494,10 @@ Updated: 2027-01-02T01:05:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Tide Station (HGX) at San Leon</name>
-        <description>Observed: 1.19 ft (no flooding)
+        <description>Observed: 1.14 ft (no flooding)
 Forecast: 0.81 ft (flood category unknown) at 2027-01-05T04:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/EPTT2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:36:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -7507,7 +7507,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/EPTT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:36:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -7645,7 +7645,7 @@ Updated: 2027-01-02T01:15:00Z</description>
         <name>Gauge: Rio Grande at Falcon Lake</name>
         <description>Observed: 263.45 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/FALT2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -7655,7 +7655,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/FALT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -7750,7 +7750,7 @@ Updated: 2027-01-02T00:45:00Z</description>
         <name>Gauge: North Texas Lakes at Richland-Chambers Lake</name>
         <description>Observed: 311.55 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/FFLT2
-Updated: 2027-01-02T01:15:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -7760,7 +7760,7 @@ Updated: 2027-01-02T01:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/FFLT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:15:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -7771,7 +7771,7 @@ Updated: 2027-01-02T01:15:00Z</description>
         <name>Gauge: Frio River at at Leakey</name>
         <description>Observed: 3.82 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/FILT2
-Updated: 2027-01-02T01:15:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -7781,7 +7781,7 @@ Updated: 2027-01-02T01:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/FILT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:15:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -7856,7 +7856,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: Berry Creek near Florence, TX</name>
         <description>Observed: 6.9 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/FMFT2
-Updated: 2027-01-02T01:20:00Z</description>
+Updated: 2027-01-02T01:35:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -7866,7 +7866,7 @@ Updated: 2027-01-02T01:20:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/FMFT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:20:00Z</value>
+            <value>2027-01-02T01:35:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -7875,10 +7875,10 @@ Updated: 2027-01-02T01:20:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Tide Station (HGX) at Freeport</name>
-        <description>Observed: 1.28 ft (no flooding)
+        <description>Observed: 1.27 ft (no flooding)
 Forecast: 1.38 ft (flood category unknown) at 2027-01-04T22:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/FPST2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:36:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -7888,7 +7888,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/FPST2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:36:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -7941,7 +7941,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: North Texas Lakes at Lake Ray Hubbard</name>
         <description>Observed: 430.82 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/FRHT2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -7951,7 +7951,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/FRHT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -7962,7 +7962,7 @@ Updated: 2027-01-02T01:30:00Z</description>
         <name>Gauge: Redgate Creek at Frelsburg</name>
         <description>Observed: 10.53 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/FRLT2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -7972,7 +7972,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/FRLT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -8004,7 +8004,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: Clear Fork Trinity River at Fort Worth</name>
         <description>Observed: 8.26 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/FWHT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -8014,7 +8014,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/FWHT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -8046,7 +8046,7 @@ Updated: 2027-01-02T01:15:00Z</description>
         <name>Gauge: Leon River at Gatesville</name>
         <description>Observed: 2.65 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/GAST2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -8056,7 +8056,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/GAST2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -8108,9 +8108,9 @@ Updated: 2027-01-02T01:00:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Greens Bayou at Houston</name>
-        <description>Observed: 39.03 ft (no flooding)
+        <description>Observed: 39.04 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/GBHT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -8120,7 +8120,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/GBHT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -8129,9 +8129,9 @@ Updated: 2027-01-02T00:30:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Greens Bayou near Houston</name>
-        <description>Observed: 1.66 ft (no flooding)
+        <description>Observed: 1.53 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/GBLT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -8141,7 +8141,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/GBLT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -8152,7 +8152,7 @@ Updated: 2027-01-02T00:45:00Z</description>
         <name>Gauge: North Texas Lakes at Lake Granbury</name>
         <description>Observed: 690.8 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/GBYT2
-Updated: 2027-01-02T01:20:00Z</description>
+Updated: 2027-01-02T01:35:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -8162,7 +8162,7 @@ Updated: 2027-01-02T01:20:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/GBYT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:20:00Z</value>
+            <value>2027-01-02T01:35:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -8215,7 +8215,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: Guadalupe River near Centerpoint</name>
         <description>Observed: 4.43 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/GCTT2
-Updated: 2027-01-02T01:25:00Z</description>
+Updated: 2027-01-02T01:40:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -8225,7 +8225,7 @@ Updated: 2027-01-02T01:25:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/GCTT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:25:00Z</value>
+            <value>2027-01-02T01:40:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -8297,9 +8297,9 @@ Updated: 2027-01-02T01:00:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: San Gabriel River at Georgetown South Fork</name>
-        <description>Observed: 2.07 ft (no flooding)
+        <description>Observed: 2.06 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/GETT2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -8309,7 +8309,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/GETT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -8425,7 +8425,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: Gail Creek at FM 1280 near Lovelady</name>
         <description>Observed: 183.22 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/GLYT2
-Updated: 2027-01-02T01:20:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -8435,7 +8435,7 @@ Updated: 2027-01-02T01:20:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/GLYT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:20:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -8446,7 +8446,7 @@ Updated: 2027-01-02T01:20:00Z</description>
         <name>Gauge: Goose Creek near McNair</name>
         <description>Observed: 15.3 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/GMKT2
-Updated: 2027-01-02T01:15:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -8456,7 +8456,7 @@ Updated: 2027-01-02T01:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/GMKT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:15:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -8510,7 +8510,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <description>Observed: 1.28 ft (no flooding)
 Forecast: 1.49 ft (flood category unknown) at 2027-01-04T22:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/GNJT2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:36:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -8520,7 +8520,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/GNJT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:36:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -8551,9 +8551,9 @@ Updated: 2027-01-02T01:45:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: North Fork San Gabriel River at Ronald Reagan Blvd near Leander 8N</name>
-        <description>Observed: 2.49 ft (flood category not defined)
+        <description>Observed: 2.5 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/GNRT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -8563,7 +8563,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/GNRT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -8593,9 +8593,9 @@ Updated: 2027-01-02T01:00:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Cowleech Fork Sabine River at Greenville</name>
-        <description>Observed: 5.05 ft (no flooding)
+        <description>Observed: 5.06 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/GNVT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -8605,7 +8605,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/GNVT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -8677,9 +8677,9 @@ Updated: 2027-01-02T01:00:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: West Fork Trinity River at Grand Prairie</name>
-        <description>Observed: 2.39 ft (no flooding)
+        <description>Observed: 2.33 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/GPRT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -8689,7 +8689,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/GPRT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -8698,9 +8698,9 @@ Updated: 2027-01-02T00:30:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: North Texas Lakes at Lake Grapevine</name>
-        <description>Observed: 531.46 ft (flood category not defined)
+        <description>Observed: 531.48 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/GPVT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -8710,7 +8710,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/GPVT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -8740,9 +8740,9 @@ Updated: 2027-01-02T01:00:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Salt Fork of the Red River at Greenbelt Lake</name>
-        <description>Observed: 2605.79 ft (no flooding)
+        <description>Observed: 2605.81 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/GRET2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -8752,7 +8752,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/GRET2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -8825,10 +8825,10 @@ Updated: 2027-01-02T01:00:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Tide Station (HGX) at Galveston Railroad Bridge</name>
-        <description>Observed: 1.16 ft (no flooding)
+        <description>Observed: 1.17 ft (no flooding)
 Forecast: 0.82 ft (flood category unknown) at 2027-01-04T00:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/GRRT2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:54:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -8838,7 +8838,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/GRRT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:54:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -8849,7 +8849,7 @@ Updated: 2027-01-02T01:30:00Z</description>
         <name>Gauge: Navasota River above Groesbeck</name>
         <description>Observed: 0.87 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/GRST2
-Updated: 2027-01-02T01:25:00Z</description>
+Updated: 2027-01-02T01:40:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -8859,7 +8859,7 @@ Updated: 2027-01-02T01:25:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/GRST2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:25:00Z</value>
+            <value>2027-01-02T01:40:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -8868,9 +8868,9 @@ Updated: 2027-01-02T01:25:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Guadalupe River at 3rd Crossing nr Sattler</name>
-        <description>Observed: 3.92 ft (flood category not defined)
+        <description>Observed: 3.93 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/GRTT2
-Updated: 2027-01-02T01:45:00Z</description>
+Updated: 2027-01-02T02:00:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -8880,7 +8880,7 @@ Updated: 2027-01-02T01:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/GRTT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:45:00Z</value>
+            <value>2027-01-02T02:00:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -8932,10 +8932,10 @@ Updated: 2027-01-02T01:00:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Tide Station (HGX) at NOS Station at Pier 21 Galveston</name>
-        <description>Observed: 1.14 ft (no flooding)
+        <description>Observed: 1.11 ft (no flooding)
 Forecast: 1.08 ft (flood category unknown) at 2027-01-03T23:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/GTOT2
-Updated: 2027-01-02T01:36:00Z</description>
+Updated: 2027-01-02T01:54:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -8945,7 +8945,7 @@ Updated: 2027-01-02T01:36:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/GTOT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:36:00Z</value>
+            <value>2027-01-02T01:54:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -8977,7 +8977,7 @@ Updated: 2027-01-02T01:30:00Z</description>
         <name>Gauge: Guadalupe River at FM474 near Bergheim</name>
         <description>Observed: 5.01 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/GUBT2
-Updated: 2027-01-02T01:45:00Z</description>
+Updated: 2027-01-02T02:00:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -8987,7 +8987,7 @@ Updated: 2027-01-02T01:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/GUBT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:45:00Z</value>
+            <value>2027-01-02T02:00:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -9059,9 +9059,9 @@ Updated: 0001-01-01T00:00:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Grassy Creek at TX 105 near Navasota</name>
-        <description>Observed: 218.11 ft (no flooding)
+        <description>Observed: 218.12 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/GYST2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -9071,7 +9071,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/GYST2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -9103,7 +9103,7 @@ Updated: 2027-01-02T01:15:00Z</description>
         <name>Gauge: Sandy Creek (E TX) at Jasper</name>
         <description>Observed: 1.02 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/HAJT2
-Updated: 2027-01-02T01:40:00Z</description>
+Updated: 2027-01-02T02:05:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -9113,7 +9113,7 @@ Updated: 2027-01-02T01:40:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/HAJT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:40:00Z</value>
+            <value>2027-01-02T02:05:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -9125,7 +9125,7 @@ Updated: 2027-01-02T01:40:00Z</description>
         <description>Observed: 4.46 ft (no flooding)
 Forecast: 4.5 ft (no flooding) at 2027-01-02T06:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/HAKT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -9135,7 +9135,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/HAKT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -9144,9 +9144,9 @@ Updated: 2027-01-02T00:45:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: West Central Texas Lakes at Lake Fort Phantom Hill</name>
-        <description>Observed: 1628.43 ft (no flooding)
+        <description>Observed: 1628.44 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/HAWT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -9156,7 +9156,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/HAWT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -9398,7 +9398,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: Highland Bayou at FM 646 near Santa Fe</name>
         <description>Observed: 10.15 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/HGLT2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -9408,7 +9408,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/HGLT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -9480,10 +9480,10 @@ Updated: 2027-01-02T01:15:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Tide Station (HGX) at High Island</name>
-        <description>Observed: 1.29 ft (no flooding)
+        <description>Observed: 1.3 ft (no flooding)
 Forecast: 0.87 ft (flood category unknown) at 2027-01-04T04:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/HIST2
-Updated: 2027-01-02T01:36:00Z</description>
+Updated: 2027-01-02T01:54:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -9493,7 +9493,7 @@ Updated: 2027-01-02T01:36:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/HIST2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:36:00Z</value>
+            <value>2027-01-02T01:54:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -9504,7 +9504,7 @@ Updated: 2027-01-02T01:36:00Z</description>
         <name>Gauge: Mayhaw Bayou at McCall Road</name>
         <description>Observed: 0 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/HJMT2
-Updated: 2027-01-02T01:50:00Z</description>
+Updated: 2027-01-02T02:00:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -9514,7 +9514,7 @@ Updated: 2027-01-02T01:50:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/HJMT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:50:00Z</value>
+            <value>2027-01-02T02:00:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -9523,9 +9523,9 @@ Updated: 2027-01-02T01:50:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Lelia Lake Creek at Hedley</name>
-        <description>Observed: 3.57 ft (no flooding)
+        <description>Observed: 3.41 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/HLCT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -9535,7 +9535,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/HLCT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -9630,7 +9630,7 @@ Updated: 2027-01-02T01:45:00Z</description>
         <name>Gauge: Little Cypress Creek (SE TX) at County Road 3114</name>
         <description>Observed: 0 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/HNLT2
-Updated: 2027-01-02T01:50:00Z</description>
+Updated: 2027-01-02T02:05:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -9640,7 +9640,7 @@ Updated: 2027-01-02T01:50:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/HNLT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:50:00Z</value>
+            <value>2027-01-02T02:05:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -9649,9 +9649,9 @@ Updated: 2027-01-02T01:50:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Guadalupe River at Hunt</name>
-        <description>Observed: 7.8 ft (no flooding)
+        <description>Observed: 7.79 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/HNTT2
-Updated: 2027-01-02T01:35:00Z</description>
+Updated: 2027-01-02T01:50:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -9661,7 +9661,7 @@ Updated: 2027-01-02T01:35:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/HNTT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:35:00Z</value>
+            <value>2027-01-02T01:50:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -9672,7 +9672,7 @@ Updated: 2027-01-02T01:35:00Z</description>
         <name>Gauge: Yellow Bayou at St. John Road</name>
         <description>Observed: 0 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/HNYT2
-Updated: 2027-01-02T01:50:00Z</description>
+Updated: 2027-01-02T02:00:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -9682,7 +9682,7 @@ Updated: 2027-01-02T01:50:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/HNYT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:50:00Z</value>
+            <value>2027-01-02T02:00:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -9712,9 +9712,9 @@ Updated: 2027-01-02T01:30:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Red River at Hosston</name>
-        <description>Observed: 8.06 ft (flood category not defined)
+        <description>Observed: 8.07 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/HOSL1
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -9724,7 +9724,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/HOSL1</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -9862,7 +9862,7 @@ Updated: 2027-01-02T01:15:00Z</description>
         <name>Gauge: Clear Fork Brazos River at Hawley</name>
         <description>Observed: 1.06 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/HWLT2
-Updated: 2027-01-02T01:00:00Z</description>
+Updated: 2027-01-02T02:00:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -9872,7 +9872,7 @@ Updated: 2027-01-02T01:00:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/HWLT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:00:00Z</value>
+            <value>2027-01-02T02:00:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -9904,7 +9904,7 @@ Updated: 2027-01-02T01:30:00Z</description>
         <name>Gauge: Hurricane Bayou at US 287 near Crockett</name>
         <description>Observed: 256.1 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/HYUT2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -9914,7 +9914,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/HYUT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -10051,7 +10051,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: Tide Gauge at Bird Island</name>
         <description>Observed: -0.07 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/IRDT2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:54:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -10061,7 +10061,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/IRDT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:54:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -10093,7 +10093,7 @@ Updated: 2027-01-02T01:45:00Z</description>
         <name>Gauge: West Fork Trinity River near Jacksboro</name>
         <description>Observed: 3.65 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/JAKT2
-Updated: 2027-01-02T01:00:00Z</description>
+Updated: 2027-01-02T02:00:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -10103,7 +10103,7 @@ Updated: 2027-01-02T01:00:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/JAKT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:00:00Z</value>
+            <value>2027-01-02T02:00:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -10154,9 +10154,9 @@ Updated: 2027-01-02T01:45:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Johnson Creek above Ingram</name>
-        <description>Observed: -0.06 ft (flood category not defined)
+        <description>Observed: -0.05 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/JCIT2
-Updated: 2027-01-02T01:45:00Z</description>
+Updated: 2027-01-02T02:00:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -10166,7 +10166,7 @@ Updated: 2027-01-02T01:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/JCIT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:45:00Z</value>
+            <value>2027-01-02T02:00:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -10175,9 +10175,9 @@ Updated: 2027-01-02T01:45:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: North Llano River near Junction</name>
-        <description>Observed: 8.71 ft (no flooding)
+        <description>Observed: 8.72 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/JCTT2
-Updated: 2027-01-02T01:35:00Z</description>
+Updated: 2027-01-02T01:50:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -10187,7 +10187,7 @@ Updated: 2027-01-02T01:35:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/JCTT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:35:00Z</value>
+            <value>2027-01-02T01:50:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -10199,7 +10199,7 @@ Updated: 2027-01-02T01:35:00Z</description>
         <description>Observed: 3.98 ft (no flooding)
 Forecast: 4 ft (no flooding) at 2027-01-02T06:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/JEFT2
-Updated: 2027-01-02T01:00:00Z</description>
+Updated: 2027-01-02T02:00:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -10209,7 +10209,7 @@ Updated: 2027-01-02T01:00:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/JEFT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:00:00Z</value>
+            <value>2027-01-02T02:00:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -10262,9 +10262,9 @@ Updated: 2027-01-02T01:15:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Mud Creek near Jacksonville</name>
-        <description>Observed: 2.1 ft (no flooding)
+        <description>Observed: 2.11 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/JKST2
-Updated: 2027-01-02T01:00:00Z</description>
+Updated: 2027-01-02T02:00:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -10274,7 +10274,7 @@ Updated: 2027-01-02T01:00:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/JKST2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:00:00Z</value>
+            <value>2027-01-02T02:00:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -10283,9 +10283,9 @@ Updated: 2027-01-02T01:00:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Llano River near Junction</name>
-        <description>Observed: 1.33 ft (no flooding)
+        <description>Observed: 1.34 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/JNCT2
-Updated: 2027-01-02T01:45:00Z</description>
+Updated: 2027-01-02T02:00:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -10295,7 +10295,7 @@ Updated: 2027-01-02T01:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/JNCT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:45:00Z</value>
+            <value>2027-01-02T02:00:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -10327,7 +10327,7 @@ Updated: 2027-01-02T01:15:00Z</description>
         <name>Gauge: Pedernales River at Johnson City</name>
         <description>Observed: 10.34 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/JOCT2
-Updated: 2027-01-02T01:00:00Z</description>
+Updated: 2027-01-02T02:00:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -10337,7 +10337,7 @@ Updated: 2027-01-02T01:00:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/JOCT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:00:00Z</value>
+            <value>2027-01-02T02:00:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -10409,9 +10409,9 @@ Updated: 2027-01-02T01:00:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Juanita Creek at SH 71 near Midfield</name>
-        <description>Observed: 32.76 ft (no flooding)
+        <description>Observed: 32.77 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/JUAT2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:50:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -10421,7 +10421,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/JUAT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:50:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -10430,9 +10430,9 @@ Updated: 2027-01-02T01:30:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Neches River at Downtown Beaumont</name>
-        <description>Observed: 0.99 ft (no flooding)
+        <description>Observed: 0.97 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/JYBT2
-Updated: 2027-01-02T01:50:00Z</description>
+Updated: 2027-01-02T02:05:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -10442,7 +10442,7 @@ Updated: 2027-01-02T01:50:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/JYBT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:50:00Z</value>
+            <value>2027-01-02T02:05:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -10472,9 +10472,9 @@ Updated: 2027-01-02T01:35:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Pine Island Bayou near Batson</name>
-        <description>Observed: 54.19 ft (no flooding)
+        <description>Observed: 54.2 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/JYKT2
-Updated: 2027-01-02T01:50:00Z</description>
+Updated: 2027-01-02T01:55:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -10484,7 +10484,7 @@ Updated: 2027-01-02T01:50:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/JYKT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:50:00Z</value>
+            <value>2027-01-02T01:55:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -10621,7 +10621,7 @@ Updated: 2027-01-02T01:25:00Z</description>
         <name>Gauge: Taylor Bayou at Labelle Road</name>
         <description>Observed: 1.08 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/JZYT2
-Updated: 2027-01-02T01:00:00Z</description>
+Updated: 2027-01-02T02:00:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -10631,7 +10631,7 @@ Updated: 2027-01-02T01:00:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/JZYT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:00:00Z</value>
+            <value>2027-01-02T02:00:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -10661,9 +10661,9 @@ Updated: 2027-01-02T01:30:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Lampasas River near Kempner</name>
-        <description>Observed: 1.42 ft (no flooding)
+        <description>Observed: 1.41 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/KEMT2
-Updated: 2027-01-02T01:45:00Z</description>
+Updated: 2027-01-02T02:00:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -10673,7 +10673,7 @@ Updated: 2027-01-02T01:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/KEMT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:45:00Z</value>
+            <value>2027-01-02T02:00:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -10684,7 +10684,7 @@ Updated: 2027-01-02T01:45:00Z</description>
         <name>Gauge: Cypress Creek near Hockley</name>
         <description>Observed: 145.65 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/KHOT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -10694,7 +10694,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/KHOT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -10726,7 +10726,7 @@ Updated: 2027-01-02T01:30:00Z</description>
         <name>Gauge: Rabbit Creek at Kilgore</name>
         <description>Observed: 3.49 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/KLGT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -10736,7 +10736,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/KLGT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -10789,7 +10789,7 @@ Updated: 2027-01-02T01:30:00Z</description>
         <name>Gauge: Sandy Creek near Kingsland</name>
         <description>Observed: 4.97 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/KNLT2
-Updated: 2027-01-02T01:00:00Z</description>
+Updated: 2027-01-02T02:00:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -10799,7 +10799,7 @@ Updated: 2027-01-02T01:00:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/KNLT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:00:00Z</value>
+            <value>2027-01-02T02:00:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -10833,7 +10833,7 @@ Updated: 2027-01-02T01:30:00Z</description>
         <description>Observed: 1.34 ft (no flooding)
 Forecast: 1.4 ft (no flooding) at 2027-01-02T03:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/KRRT2
-Updated: 2027-01-02T01:35:00Z</description>
+Updated: 2027-01-02T01:50:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -10843,7 +10843,7 @@ Updated: 2027-01-02T01:35:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/KRRT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:35:00Z</value>
+            <value>2027-01-02T01:50:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -10852,9 +10852,9 @@ Updated: 2027-01-02T01:35:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Sweetwater Creek at Kelton</name>
-        <description>Observed: 7.96 ft (no flooding)
+        <description>Observed: 7.95 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/KTNT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -10864,7 +10864,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/KTNT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -10896,7 +10896,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: Blanco River near Kyle</name>
         <description>Observed: 2.97 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/KYET2
-Updated: 2027-01-02T01:45:00Z</description>
+Updated: 2027-01-02T02:00:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -10906,7 +10906,7 @@ Updated: 2027-01-02T01:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/KYET2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:45:00Z</value>
+            <value>2027-01-02T02:00:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -10917,7 +10917,7 @@ Updated: 2027-01-02T01:45:00Z</description>
         <name>Gauge: Medina River near La Coste</name>
         <description>Observed: 6.32 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/LACT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -10927,7 +10927,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/LACT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -10957,9 +10957,9 @@ Updated: 2027-01-02T01:15:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Little Blanco River at FM32 near Fischer</name>
-        <description>Observed: 2.86 ft (no flooding)
+        <description>Observed: 2.85 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/LBFT2
-Updated: 2027-01-02T01:45:00Z</description>
+Updated: 2027-01-02T02:00:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -10969,7 +10969,7 @@ Updated: 2027-01-02T01:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/LBFT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:45:00Z</value>
+            <value>2027-01-02T02:00:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -10978,9 +10978,9 @@ Updated: 2027-01-02T01:45:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Linnville Bayou at FM 521 near Cedar Lane</name>
-        <description>Observed: 1.32 ft (no flooding)
+        <description>Observed: 1.31 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/LBUT2
-Updated: 2027-01-02T01:40:00Z</description>
+Updated: 2027-01-02T01:55:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -10990,7 +10990,7 @@ Updated: 2027-01-02T01:40:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/LBUT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:40:00Z</value>
+            <value>2027-01-02T01:55:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -11042,9 +11042,9 @@ Updated: 2027-01-02T01:15:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Wolf Creek at Lipscomb</name>
-        <description>Observed: 5.7 ft (no flooding)
+        <description>Observed: 5.69 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/LCBT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -11054,7 +11054,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/LCBT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -11065,7 +11065,7 @@ Updated: 2027-01-02T00:45:00Z</description>
         <name>Gauge: Leon Creek at I-10 and Loop 1604</name>
         <description>Observed: 982.6 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/LCFT2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -11075,7 +11075,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/LCFT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -11105,9 +11105,9 @@ Updated: 2027-01-02T01:15:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Lost Creek at Lost Creek Blvd</name>
-        <description>Observed: 1.9 ft (flood category not defined)
+        <description>Observed: 1.89 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/LCKT2
-Updated: 2027-01-02T01:45:00Z</description>
+Updated: 2027-01-02T02:00:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -11117,7 +11117,7 @@ Updated: 2027-01-02T01:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/LCKT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:45:00Z</value>
+            <value>2027-01-02T02:00:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -11169,9 +11169,9 @@ Updated: 2027-01-01T10:40:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Plum Creek at Lockhart</name>
-        <description>Observed: 2.21 ft (no flooding)
+        <description>Observed: 2.2 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/LCPT2
-Updated: 2027-01-02T01:00:00Z</description>
+Updated: 2027-01-02T02:00:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -11181,7 +11181,7 @@ Updated: 2027-01-02T01:00:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/LCPT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:00:00Z</value>
+            <value>2027-01-02T02:00:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -11192,7 +11192,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: Cherokee Bayou at Lake Cherokee</name>
         <description>Observed: 277.7 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/LCRT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -11202,7 +11202,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/LCRT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -11213,7 +11213,7 @@ Updated: 2027-01-02T00:45:00Z</description>
         <name>Gauge: West Fork San Jacinto River at Lake Conroe</name>
         <description>Observed: 199.14 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/LCTT2
-Updated: 2027-01-02T01:45:00Z</description>
+Updated: 2027-01-02T02:00:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -11223,7 +11223,7 @@ Updated: 2027-01-02T01:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/LCTT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:45:00Z</value>
+            <value>2027-01-02T02:00:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -11256,7 +11256,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: Mill Creek (E TX) at Brownlea Road</name>
         <description>Observed: 0 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/LEAT2
-Updated: 2027-01-02T01:50:00Z</description>
+Updated: 2027-01-02T02:05:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -11266,7 +11266,7 @@ Updated: 2027-01-02T01:50:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/LEAT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:50:00Z</value>
+            <value>2027-01-02T02:05:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -11277,7 +11277,7 @@ Updated: 2027-01-02T01:50:00Z</description>
         <name>Gauge: Little Bernard Creek at I-10 near Sealy</name>
         <description>Observed: 181.05 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/LEBT2
-Updated: 2027-01-02T01:30:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -11287,7 +11287,7 @@ Updated: 2027-01-02T01:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/LEBT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:30:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -11381,9 +11381,9 @@ Updated: 2027-01-02T01:25:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: South Fork San Gabriel River at SH 1869 near Liberty Hill</name>
-        <description>Observed: 4.66 ft (flood category not defined)
+        <description>Observed: 4.65 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/LHGT2
-Updated: 2027-01-02T01:35:00Z</description>
+Updated: 2027-01-02T01:50:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -11393,7 +11393,7 @@ Updated: 2027-01-02T01:35:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/LHGT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:35:00Z</value>
+            <value>2027-01-02T01:50:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -11570,9 +11570,9 @@ Updated: 2027-01-02T01:45:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: North Texas Lakes at Lake Limestone</name>
-        <description>Observed: 358.88 ft (flood category not defined)
+        <description>Observed: 358.87 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/LLST2
-Updated: 2027-01-02T01:45:00Z</description>
+Updated: 2027-01-02T02:00:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -11582,7 +11582,7 @@ Updated: 2027-01-02T01:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/LLST2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:45:00Z</value>
+            <value>2027-01-02T02:00:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -11698,7 +11698,7 @@ Updated: 2027-01-02T01:30:00Z</description>
         <name>Gauge: Murvaul Bayou at Lake Murvaul</name>
         <description>Observed: 265.37 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/LMVT2
-Updated: 2027-01-02T01:00:00Z</description>
+Updated: 2027-01-02T02:00:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -11708,7 +11708,7 @@ Updated: 2027-01-02T01:00:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/LMVT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:00:00Z</value>
+            <value>2027-01-02T02:00:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -16177,7 +16177,7 @@ Updated: 2027-01-02T01:40:00Z</description>
         <name>Gauge: Barrilla Draw 13 miles ESE of Saragosa</name>
         <description>Observed: 1.95 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/SGAT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -16187,7 +16187,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/SGAT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -16217,9 +16217,9 @@ Updated: 2027-01-02T01:00:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Guadalupe River at FM 1117 near Seguin</name>
-        <description>Observed: 11.1 ft (flood category not defined)
+        <description>Observed: 11.52 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/SGGT2
-Updated: 2027-01-02T00:15:00Z</description>
+Updated: 2027-01-02T01:15:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -16229,7 +16229,7 @@ Updated: 2027-01-02T00:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/SGGT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:15:00Z</value>
+            <value>2027-01-02T01:15:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -16240,7 +16240,7 @@ Updated: 2027-01-02T00:15:00Z</description>
         <name>Gauge: San Geronimo Creek near Helotes, TX</name>
         <description>Observed: 2.34 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/SGHT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -16250,7 +16250,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/SGHT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -16259,10 +16259,10 @@ Updated: 2027-01-02T00:30:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Tide Station (HGX) at Sargent</name>
-        <description>Observed: 0.59 ft (no flooding)
+        <description>Observed: 0.54 ft (no flooding)
 Forecast: 0.3 ft (flood category unknown) at 2027-01-04T00:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/SGNT2
-Updated: 2027-01-02T01:06:00Z</description>
+Updated: 2027-01-02T01:36:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -16272,7 +16272,7 @@ Updated: 2027-01-02T01:06:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/SGNT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:06:00Z</value>
+            <value>2027-01-02T01:36:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -16283,7 +16283,7 @@ Updated: 2027-01-02T01:06:00Z</description>
         <name>Gauge: Pecan Creek (Concho River Basin) near San Angelo</name>
         <description>Observed: -0.05 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/SGOT2
-Updated: 2027-01-02T01:05:00Z</description>
+Updated: 2027-01-02T01:35:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -16293,7 +16293,7 @@ Updated: 2027-01-02T01:05:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/SGOT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:05:00Z</value>
+            <value>2027-01-02T01:35:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -16323,9 +16323,9 @@ Updated: 2027-01-02T00:45:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Rowlette Creek near Sachse</name>
-        <description>Observed: 4.78 ft (no flooding)
+        <description>Observed: 4.82 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/SHCT2
-Updated: 2027-01-02T01:00:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -16335,7 +16335,7 @@ Updated: 2027-01-02T01:00:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/SHCT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:00:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -16410,7 +16410,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: Olmos Creek at Dresden Drive</name>
         <description>Observed: 1.85 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/SIOT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -16420,7 +16420,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/SIOT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -16431,7 +16431,7 @@ Updated: 2027-01-02T00:45:00Z</description>
         <name>Gauge: Sabine River at International Paper</name>
         <description>Observed: 1.99 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/SIPT2
-Updated: 2027-01-02T01:00:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -16441,7 +16441,7 @@ Updated: 2027-01-02T01:00:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/SIPT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:00:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -16537,7 +16537,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: Guadalupe River at Canyon Lake</name>
         <description>Observed: 907.27 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/SMCT2
-Updated: 2027-01-02T00:15:00Z</description>
+Updated: 2027-01-02T01:15:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -16547,7 +16547,7 @@ Updated: 2027-01-02T00:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/SMCT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:15:00Z</value>
+            <value>2027-01-02T01:15:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -16580,7 +16580,7 @@ Updated: 2027-01-02T01:10:00Z</description>
         <name>Gauge: Millers Creek at Millers Creek Reservoir near Bomarton</name>
         <description>Observed: 1327.82 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/SMKT2
-Updated: 2027-01-02T00:00:00Z</description>
+Updated: 2027-01-02T01:00:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -16590,7 +16590,7 @@ Updated: 2027-01-02T00:00:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/SMKT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:00:00Z</value>
+            <value>2027-01-02T01:00:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -16622,7 +16622,7 @@ Updated: 2027-01-02T00:45:00Z</description>
         <name>Gauge: San Marcos River near Martindale</name>
         <description>Observed: 7.36 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/SMRT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -16632,7 +16632,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/SMRT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -16664,7 +16664,7 @@ Updated: 2027-01-02T00:45:00Z</description>
         <name>Gauge: Colorado River (TX) near San Saba</name>
         <description>Observed: 2.25 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/SNBT2
-Updated: 2027-01-02T00:35:00Z</description>
+Updated: 2027-01-02T01:35:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -16674,7 +16674,7 @@ Updated: 2027-01-02T00:35:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/SNBT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:35:00Z</value>
+            <value>2027-01-02T01:35:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -16685,7 +16685,7 @@ Updated: 2027-01-02T00:35:00Z</description>
         <name>Gauge: San Antonio River at Loop 410</name>
         <description>Observed: 3.74 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/SNPT2
-Updated: 2027-01-02T00:15:00Z</description>
+Updated: 2027-01-02T01:15:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -16695,7 +16695,7 @@ Updated: 2027-01-02T00:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/SNPT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:15:00Z</value>
+            <value>2027-01-02T01:15:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -16747,9 +16747,9 @@ Updated: 2027-01-02T01:00:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Brazos River near South Bend</name>
-        <description>Observed: 3.61 ft (no flooding)
+        <description>Observed: 3.6 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/SOUT2
-Updated: 2027-01-02T01:10:00Z</description>
+Updated: 2027-01-02T01:40:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -16759,7 +16759,7 @@ Updated: 2027-01-02T01:10:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/SOUT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:10:00Z</value>
+            <value>2027-01-02T01:40:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -16833,7 +16833,7 @@ Updated: 2027-01-02T00:45:00Z</description>
         <name>Gauge: Palo Duro Creek at Spearman</name>
         <description>Observed: 4.01 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/SPMT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -16843,7 +16843,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/SPMT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -16852,9 +16852,9 @@ Updated: 2027-01-02T00:30:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Spring Creek near Spring</name>
-        <description>Observed: 73.31 ft (no flooding)
+        <description>Observed: 73.3 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/SPNT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -16864,7 +16864,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/SPNT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -16873,9 +16873,9 @@ Updated: 2027-01-02T00:45:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Palo Duro Creek at Palo Duro Reservoir</name>
-        <description>Observed: 2826.5 ft (no flooding)
+        <description>Observed: 2826.51 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/SPRT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -16885,7 +16885,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/SPRT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -16916,7 +16916,7 @@ Updated: 2027-01-02T01:00:00Z</description>
       <Placemark>
         <name>Gauge: Guadalupe River near Spring Branch</name>
         <description>Observed: 2.54 ft (no flooding)
-Forecast: 2.5 ft (no flooding) at 2027-01-02T02:00:00Z
+Forecast: 2.5 ft (no flooding) at 2027-01-02T03:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/SRGT2
 Updated: 2027-01-02T01:00:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
@@ -16939,7 +16939,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: Sabinal River below Mill Creek near Vanderpool</name>
         <description>Observed: 0.45 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/SRMT2
-Updated: 2027-01-02T01:15:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -16949,7 +16949,7 @@ Updated: 2027-01-02T01:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/SRMT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:15:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -17065,7 +17065,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: California Creek (Clear Fk Brazos) near Stamford</name>
         <description>Observed: 6.64 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/STFT2
-Updated: 2027-01-02T00:15:00Z</description>
+Updated: 2027-01-02T01:15:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -17075,7 +17075,7 @@ Updated: 2027-01-02T00:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/STFT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:15:00Z</value>
+            <value>2027-01-02T01:15:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -17108,7 +17108,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <description>Observed: 4.53 ft (no flooding)
 Forecast: 4.5 ft (no flooding) at 2027-01-02T06:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/STLT2
-Updated: 2027-01-02T01:05:00Z</description>
+Updated: 2027-01-02T01:35:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -17118,7 +17118,7 @@ Updated: 2027-01-02T01:05:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/STLT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:05:00Z</value>
+            <value>2027-01-02T01:35:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -17129,7 +17129,7 @@ Updated: 2027-01-02T01:05:00Z</description>
         <name>Gauge: Colorado River (TX) at Stacy</name>
         <description>Observed: 3.62 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/STYT2
-Updated: 2027-01-02T00:15:00Z</description>
+Updated: 2027-01-02T01:15:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -17139,7 +17139,7 @@ Updated: 2027-01-02T00:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/STYT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:15:00Z</value>
+            <value>2027-01-02T01:15:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -17192,7 +17192,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: Sycamore Creek near Del Rio 12SE</name>
         <description>Observed: 1.29 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/SYCT2
-Updated: 2027-01-02T00:15:00Z</description>
+Updated: 2027-01-02T01:15:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -17202,7 +17202,7 @@ Updated: 2027-01-02T00:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/SYCT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:15:00Z</value>
+            <value>2027-01-02T01:15:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -17253,10 +17253,10 @@ Updated: 2027-01-02T01:15:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Tide Gauge at Texas State Aquarium</name>
-        <description>Observed: -0.13 ft (no flooding)
+        <description>Observed: -0.07 ft (no flooding)
 Forecast: -0.45 ft (flood category unknown) at 2027-01-03T02:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/TAQT2
-Updated: 2027-01-02T01:06:00Z</description>
+Updated: 2027-01-02T01:36:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -17266,7 +17266,7 @@ Updated: 2027-01-02T01:06:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/TAQT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:06:00Z</value>
+            <value>2027-01-02T01:36:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -17296,9 +17296,9 @@ Updated: 2027-01-02T01:00:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Neches River at Steinhagen Lake</name>
-        <description>Observed: 82.63 ft (flood category not defined)
+        <description>Observed: 82.62 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/TBLT2
-Updated: 2027-01-02T01:00:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -17308,7 +17308,7 @@ Updated: 2027-01-02T01:00:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/TBLT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:00:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -17445,7 +17445,7 @@ Updated: 2027-01-02T01:15:00Z</description>
         <name>Gauge: Nueces River near Tilden</name>
         <description>Observed: 4.48 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/TILT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -17455,7 +17455,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/TILT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -17466,7 +17466,7 @@ Updated: 2027-01-02T00:30:00Z</description>
         <name>Gauge: North Fork of the Red River near Tipton</name>
         <description>Observed: 5.1 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/TIPO2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -17476,7 +17476,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/TIPO2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -17487,7 +17487,7 @@ Updated: 2027-01-02T00:30:00Z</description>
         <name>Gauge: Guadalupe River near Tivoli</name>
         <description>Observed: 4.15 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/TIVT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -17497,7 +17497,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/TIVT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -17506,9 +17506,9 @@ Updated: 2027-01-02T00:30:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Spring Creek (Concho River Basin) above Tankersley</name>
-        <description>Observed: 2.28 ft (no flooding)
+        <description>Observed: 2.27 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/TKLT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -17518,7 +17518,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/TKLT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -17529,7 +17529,7 @@ Updated: 2027-01-02T00:45:00Z</description>
         <name>Gauge: Middle Concho River above Tankersley</name>
         <description>Observed: 5.03 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/TKST2
-Updated: 2027-01-02T00:15:00Z</description>
+Updated: 2027-01-02T01:15:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -17539,7 +17539,7 @@ Updated: 2027-01-02T00:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/TKST2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:15:00Z</value>
+            <value>2027-01-02T01:15:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -17548,10 +17548,10 @@ Updated: 2027-01-02T00:15:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Sulphur River near Talco</name>
-        <description>Observed: 1.32 ft (no flooding)
+        <description>Observed: 1.33 ft (no flooding)
 Forecast: 1.3 ft (no flooding) at 2027-01-02T06:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/TLCT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -17561,7 +17561,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/TLCT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -17612,9 +17612,9 @@ Updated: 2027-01-02T01:00:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Sabine River at I-10</name>
-        <description>Observed: 0.6 ft (no flooding)
+        <description>Observed: 0.58 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/TMYT2
-Updated: 2027-01-02T01:00:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -17624,7 +17624,7 @@ Updated: 2027-01-02T01:00:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/TMYT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:00:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -17656,7 +17656,7 @@ Updated: 2027-01-02T01:15:00Z</description>
         <name>Gauge: San Miguel Creek near Tilden</name>
         <description>Observed: 1.12 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/TNLT2
-Updated: 2027-01-02T00:15:00Z</description>
+Updated: 2027-01-02T01:15:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -17666,7 +17666,7 @@ Updated: 2027-01-02T00:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/TNLT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:15:00Z</value>
+            <value>2027-01-02T01:15:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -17720,7 +17720,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: North Texas Lakes at Cedar Creek Lake</name>
         <description>Observed: 314.26 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/TRNT2
-Updated: 2027-01-02T01:15:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -17730,7 +17730,7 @@ Updated: 2027-01-02T01:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/TRNT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:15:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -17760,9 +17760,9 @@ Updated: 2027-01-02T00:45:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Guadalupe River above Tivoli</name>
-        <description>Observed: 10.37 ft (flood category not defined)
+        <description>Observed: 10.44 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/TVLT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -17772,7 +17772,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/TVLT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -17781,10 +17781,10 @@ Updated: 2027-01-02T00:45:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Tide Station (LCH) at Texas Point</name>
-        <description>Observed: 1.39 ft (no flooding)
+        <description>Observed: 1.49 ft (no flooding)
 Forecast: 2.51 ft (no flooding) at 2027-01-03T21:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/TXPT2
-Updated: 2027-01-02T01:00:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -17794,7 +17794,7 @@ Updated: 2027-01-02T01:00:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/TXPT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:00:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -17805,7 +17805,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: Frio River below Dry Frio near Uvalde</name>
         <description>Observed: 0.95 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/UDET2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -17815,7 +17815,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/UDET2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -17868,7 +17868,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: Palo Duro Creek 6NNW Umbarger</name>
         <description>Observed: 2.27 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/UMRT2
-Updated: 2027-01-02T01:00:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -17878,7 +17878,7 @@ Updated: 2027-01-02T01:00:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/UMRT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:00:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -17887,9 +17887,9 @@ Updated: 2027-01-02T01:00:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Nueces River at Laguna</name>
-        <description>Observed: 1.87 ft (no flooding)
+        <description>Observed: 1.88 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/UVAT2
-Updated: 2027-01-02T01:15:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -17899,7 +17899,7 @@ Updated: 2027-01-02T01:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/UVAT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:15:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -17910,7 +17910,7 @@ Updated: 2027-01-02T01:15:00Z</description>
         <name>Gauge: Nueces River below Uvalde</name>
         <description>Observed: 1.37 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/UVLT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -17920,7 +17920,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/UVLT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -17929,10 +17929,10 @@ Updated: 2027-01-02T00:30:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Tide Gauge at Port Lavaca</name>
-        <description>Observed: -0.12 ft (no flooding)
+        <description>Observed: -0.1 ft (no flooding)
 Forecast: -0.59 ft (flood category unknown) at 2027-01-04T04:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/VCAT2
-Updated: 2027-01-02T01:06:00Z</description>
+Updated: 2027-01-02T01:36:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -17942,7 +17942,7 @@ Updated: 2027-01-02T01:06:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/VCAT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:06:00Z</value>
+            <value>2027-01-02T01:36:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -17953,7 +17953,7 @@ Updated: 2027-01-02T01:06:00Z</description>
         <name>Gauge: Middle Verde Creek at Hwy 173N near Hondo</name>
         <description>Observed: 3.17 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/VCKT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -17963,7 +17963,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/VCKT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -18038,7 +18038,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: North Bosque River at Valley Mills</name>
         <description>Observed: 4.62 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/VMAT2
-Updated: 2027-01-02T00:45:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -18048,7 +18048,7 @@ Updated: 2027-01-02T00:45:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/VMAT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:45:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -18057,10 +18057,10 @@ Updated: 2027-01-02T00:45:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Tide Gauge above Viola Turning Basin</name>
-        <description>Observed: 0.69 ft (flood category not defined)
+        <description>Observed: 0.75 ft (flood category not defined)
 Forecast: 0.5 ft (flood category unknown) at 2027-01-04T04:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/VTBT2
-Updated: 2027-01-02T01:06:00Z</description>
+Updated: 2027-01-02T01:36:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -18070,7 +18070,7 @@ Updated: 2027-01-02T01:06:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/VTBT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:06:00Z</value>
+            <value>2027-01-02T01:36:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -18081,7 +18081,7 @@ Updated: 2027-01-02T01:06:00Z</description>
         <name>Gauge: Walnut Creek at Dessau Rd near Austin</name>
         <description>Observed: 5.79 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/WADT2
-Updated: 2027-01-02T01:15:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -18091,7 +18091,7 @@ Updated: 2027-01-02T01:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/WADT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:15:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -18121,9 +18121,9 @@ Updated: 2027-01-02T01:00:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Waller Creek at Red River Street</name>
-        <description>Observed: 3.42 ft (flood category not defined)
+        <description>Observed: 3.41 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/WART2
-Updated: 2027-01-02T00:35:00Z</description>
+Updated: 2027-01-02T01:35:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -18133,7 +18133,7 @@ Updated: 2027-01-02T00:35:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/WART2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:35:00Z</value>
+            <value>2027-01-02T01:35:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -18186,7 +18186,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: Beals Creek 11 miles S of Westbrook</name>
         <description>Observed: 0.81 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/WBRT2
-Updated: 2027-01-02T00:15:00Z</description>
+Updated: 2027-01-02T01:15:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -18196,7 +18196,7 @@ Updated: 2027-01-02T00:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/WBRT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:15:00Z</value>
+            <value>2027-01-02T01:15:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -18247,10 +18247,10 @@ Updated: 2027-01-02T01:15:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Brazos River near West Columbia</name>
-        <description>Observed: 1.64 ft (no flooding)
+        <description>Observed: 1.44 ft (no flooding)
 Forecast: 1.3 ft (no flooding) at 2027-01-03T03:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/WCBT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -18260,7 +18260,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/WCBT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -18376,7 +18376,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: Holliday Creek at Wichita Falls</name>
         <description>Observed: 1.42 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/WFHT2
-Updated: 2027-01-02T01:15:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -18386,7 +18386,7 @@ Updated: 2027-01-02T01:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/WFHT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:15:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -18481,9 +18481,9 @@ Updated: 2027-01-02T00:45:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Williamson Creek at Jimmy Clay Road near Austin 6SE</name>
-        <description>Observed: 4.95 ft (flood category not defined)
+        <description>Observed: 4.96 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/WJCT2
-Updated: 2027-01-02T01:15:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -18493,7 +18493,7 @@ Updated: 2027-01-02T01:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/WJCT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:15:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -18525,7 +18525,7 @@ Updated: 2027-01-02T01:00:00Z</description>
         <name>Gauge: Waller Creek at Koenig Lane</name>
         <description>Observed: 0.84 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/WLCT2
-Updated: 2027-01-02T00:25:00Z</description>
+Updated: 2027-01-02T01:25:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -18535,7 +18535,7 @@ Updated: 2027-01-02T00:25:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/WLCT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:25:00Z</value>
+            <value>2027-01-02T01:25:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -18568,7 +18568,7 @@ Updated: 0001-01-01T00:00:00Z</description>
         <description>Observed: 4.55 ft (no flooding)
 Forecast: 4.5 ft (no flooding) at 2027-01-02T06:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/WLTO2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -18578,7 +18578,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/WLTO2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -18588,9 +18588,9 @@ Updated: 2027-01-02T00:30:00Z</description>
       <Placemark>
         <name>Gauge: Blanco River at Wimberley</name>
         <description>Observed: 3.59 ft (no flooding)
-Forecast: 3.6 ft (no flooding) at 2027-01-02T02:00:00Z
+Forecast: 3.6 ft (no flooding) at 2027-01-02T03:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/WMBT2
-Updated: 2027-01-02T01:15:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -18600,7 +18600,7 @@ Updated: 2027-01-02T01:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/WMBT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:15:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -18612,7 +18612,7 @@ Updated: 2027-01-02T01:15:00Z</description>
         <description>Observed: 1.61 ft (no flooding)
 Forecast: 1.6 ft (no flooding) at 2027-01-02T06:00:00Z
 Source: NOAA NWPS · https://water.noaa.gov/gauges/WOCT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -18622,7 +18622,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/WOCT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -18633,7 +18633,7 @@ Updated: 2027-01-02T00:30:00Z</description>
         <name>Gauge: West Prong Medina River at Carpenter Creek Road</name>
         <description>Observed: 1.3 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/WPMT2
-Updated: 2027-01-02T01:10:00Z</description>
+Updated: 2027-01-02T01:40:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -18643,7 +18643,7 @@ Updated: 2027-01-02T01:10:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/WPMT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:10:00Z</value>
+            <value>2027-01-02T01:40:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -18694,9 +18694,9 @@ Updated: 2027-01-02T01:00:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Buffalo Bayou at West Belt Drive</name>
-        <description>Observed: 35.69 ft (no flooding)
+        <description>Observed: 35.67 ft (no flooding)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/WSBT2
-Updated: 2027-01-02T00:30:00Z</description>
+Updated: 2027-01-02T01:30:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -18706,7 +18706,7 @@ Updated: 2027-01-02T00:30:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/WSBT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:30:00Z</value>
+            <value>2027-01-02T01:30:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -18717,7 +18717,7 @@ Updated: 2027-01-02T00:30:00Z</description>
         <name>Gauge: San Gabriel River near Weir, TX</name>
         <description>Observed: 6.8 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/WSGT2
-Updated: 2027-01-02T01:15:00Z</description>
+Updated: 2027-01-02T01:45:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -18727,7 +18727,7 @@ Updated: 2027-01-02T01:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/WSGT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T01:15:00Z</value>
+            <value>2027-01-02T01:45:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -18736,9 +18736,9 @@ Updated: 2027-01-02T01:15:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: Main Floodway South of Weslaco</name>
-        <description>Observed: 52.74 ft (flood category not defined)
+        <description>Observed: 52.73 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/WSLT2
-Updated: 2027-01-02T00:15:00Z</description>
+Updated: 2027-01-02T01:15:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -18748,7 +18748,7 @@ Updated: 2027-01-02T00:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/WSLT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:15:00Z</value>
+            <value>2027-01-02T01:15:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -18778,9 +18778,9 @@ Updated: 2027-01-02T01:15:00Z</description>
       </Placemark>
       <Placemark>
         <name>Gauge: North Texas Lakes at Whitney Lake</name>
-        <description>Observed: 529.75 ft (flood category not defined)
+        <description>Observed: 529.76 ft (flood category not defined)
 Source: NOAA NWPS · https://water.noaa.gov/gauges/WTYT2
-Updated: 2027-01-02T00:15:00Z</description>
+Updated: 2027-01-02T01:15:00Z</description>
         <styleUrl>#mk-ff818789-small</styleUrl>
         <ExtendedData>
           <Data name="folder">
@@ -18790,7 +18790,7 @@ Updated: 2027-01-02T00:15:00Z</description>
             <value>NOAA NWPS · https://water.noaa.gov/gauges/WTYT2</value>
           </Data>
           <Data name="updated">
-            <value>2027-01-02T00:15:00Z</value>
+            <value>2027-01-02T01:15:00Z</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -18931,28 +18931,6 @@ Updated: 2026-12-01T07:57:00-06:00</description>
         </Point>
       </Placemark>
       <Placemark>
-        <name>Damage: FM1065</name>
-        <description>All traffic reduced to one lane, two-way traffic control in place, be prepared to stop. - One-way traffic control signal. - Travel discouraged. Significate bridge damage. Traffic reduced to one lane…
-From: 2026-12-02T17:00:00-06:00
-Source: TxDOT DriveTexas · https://drivetexas.org
-Updated: 2026-12-02T17:00:00-06:00</description>
-        <styleUrl>#mk-ff5a83ec-medium</styleUrl>
-        <ExtendedData>
-          <Data name="folder">
-            <value>Road closures (TxDOT)</value>
-          </Data>
-          <Data name="source">
-            <value>TxDOT DriveTexas · https://drivetexas.org</value>
-          </Data>
-          <Data name="updated">
-            <value>2026-12-02T17:00:00-06:00</value>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>-101.0588,34.2939</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
         <name>Damage: FM0244</name>
         <description>All traffic reduced to one lane, two-way traffic control in place, be prepared to stop. - One-way traffic control signal.
 From: 2026-11-30T10:20:00-06:00
@@ -19060,6 +19038,28 @@ Updated: 2026-12-18T11:51:00-06:00</description>
         </ExtendedData>
         <Point>
           <coordinates>-100.4739,31.4158</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Damage: FM1065</name>
+        <description>All traffic reduced to one lane, two-way traffic control in place, be prepared to stop. - One-way traffic control signal. - Travel discouraged. Significate bridge damage. Traffic reduced to one lane…
+From: 2026-12-02T17:00:00-06:00
+Source: TxDOT DriveTexas · https://drivetexas.org
+Updated: 2026-12-02T17:00:00-06:00</description>
+        <styleUrl>#mk-ff5a83ec-medium</styleUrl>
+        <ExtendedData>
+          <Data name="folder">
+            <value>Road closures (TxDOT)</value>
+          </Data>
+          <Data name="source">
+            <value>TxDOT DriveTexas · https://drivetexas.org</value>
+          </Data>
+          <Data name="updated">
+            <value>2026-12-02T17:00:00-06:00</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-101.0588,34.2939</coordinates>
         </Point>
       </Placemark>
     </Folder>

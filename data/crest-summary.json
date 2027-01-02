@@ -1,9 +1,9 @@
 {
- "generated": "2027-01-02T02:10:16Z",
+ "generated": "2027-01-02T02:25:16Z",
  "event": "July 2026 to January 2027",
  "window": {
   "first": "2026-07-05T00:00:00Z",
-  "last": "2027-01-02T02:08:00Z"
+  "last": "2027-01-02T02:23:00Z"
  },
  "source": "NOAA NWS/NWPS observed stages via committed gauges-snapshot.json archive; pre-archive window reconstructed from USGS/NWPS observed via the chunked playback archive under history/",
  "gauges": [

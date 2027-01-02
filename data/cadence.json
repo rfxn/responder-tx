@@ -1,15 +1,9 @@
 {
- "generated": "2027-01-02T02:10:23Z",
- "mode": "adverse",
- "intervalMin": 60,
- "since": "2027-01-01T20:08:15Z",
- "nextDueBy": "2027-01-02T03:08:00Z",
- "reasons": [
-  "Alerts active in the last 6 hours"
- ],
- "reasonCodes": [
-  {
-   "code": "recent"
-  }
- ]
+ "generated": "2027-01-02T02:25:23Z",
+ "mode": "quiet",
+ "intervalMin": 720,
+ "since": "2027-01-02T02:23:04Z",
+ "nextDueBy": "2027-01-02T14:23:00Z",
+ "reasons": [],
+ "reasonCodes": []
 }
